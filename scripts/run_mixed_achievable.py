@@ -8,9 +8,10 @@ What it does
   * takes the SAME angle set as the paper's Fig. 3(b) / Table I point
     (20 000 grid angles u in Z_Q, Q = Q_eps = 7 853 981 633 at eps = 1e-10;
     angle = 2*pi*u/Q), or any list of angles you give it;
-  * runs gridsynth at the word accuracy of two-word mixing,
-        d_proj <= sqrt(eps/r)  with r = 2  ->  7.0710678e-06
-    (and, optionally, sqrt(eps/4) = 5e-06 as a spare point);
+  * runs gridsynth at the word accuracies of the mixing constructions, as targets for d_proj:
+        sqrt(eps/r) with r = 2 -> 7.0710678e-06 (two-word mixing), sqrt(eps/4) = 5e-06 (spare point),
+        sqrt(eps/(5r)) with r = 2 -> 3.1622777e-06 (the word accuracy of the four-word program of
+        Prop. S2, measured here for a single call);
   * reports mean / s.d. / range of the T-count, the per-bit ratio
     tau / log2(K_eps), and the comparison numbers of Table S3.
 
@@ -24,11 +25,17 @@ Usage
   python3 run_mixed_achievable.py --angles angles.txt             # radians, one per line
   python3 run_mixed_achievable.py --regen 20000 --seed 20260912   # fresh uniform u (only if the
                                                                   # original file is lost; then say so in the paper)
+Accuracy convention: --dproj gives target values of d_proj = inf_phi ||W - e^{i phi} R_z||.  pygridsynth's
+parameter e is not d_proj: its words satisfy d_proj <= e/2 (see scripts/gridsynth_run.py), so we call it
+with e = 2 * dproj, and re-synthesize 200 angles per accuracy to record the worst d_proj achieved.
+
 Options
-  --eps 7.0710678e-06 5e-06     accuracies (d_proj, = gridsynth's -e)
-  --backend cli|pygridsynth     default cli (the Haskell `gridsynth` binary on PATH)
+  --dproj 7.0710678e-06 5e-06 3.1622777e-06   target d_proj values (default as listed)
+  --backend pygridsynth|cli     default pygridsynth.  `cli` calls the Haskell `gridsynth` binary with
+                                -e = 2 * dproj as well; its convention has not been checked here, and the
+                                numbers in the paper use pygridsynth.
   --jobs N                      parallel workers (default: all cores)
-  --cache cache.json            content-addressed cache (angle string, eps) -> T-count
+  --cache cache.json            content-addressed cache (angle string, pygridsynth e) -> T-count
 Runtime: gridsynth at 7e-6 is fast (well under 0.1 s per angle); 20 000 angles
 with 10 workers is a few minutes on the M5.
 """
@@ -66,12 +73,26 @@ def work(args):
     f = gridsynth_cli if backend == "cli" else gridsynth_py
     return angle_str, eps, f(angle_str, eps)
 
+def dproj_check(args):
+    """achieved d_proj of the pygridsynth word for one angle at pygridsynth parameter e"""
+    angle_str, e = args
+    import mpmath
+    from pygridsynth import GridsynthConfig, gridsynth_gates, get_synthesized_unitary
+    with mpmath.workdps(60):
+        th = mpmath.mpf(angle_str)
+        g = gridsynth_gates(th, mpmath.mpf(repr(e)), cfg=GridsynthConfig(up_to_phase=True))
+        W = get_synthesized_unitary(g, dps=60)
+        V = mpmath.matrix([[mpmath.exp(-1j * th / 2), 0], [0, mpmath.exp(1j * th / 2)]])
+        M = V.H * W
+        return float(mpmath.sqrt(abs(2 - abs(M[0, 0] + M[1, 1]))))
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--u-file"); ap.add_argument("--angles")
     ap.add_argument("--regen", type=int); ap.add_argument("--seed", type=int, default=20260912)
-    ap.add_argument("--eps", type=float, nargs="+", default=[math.sqrt(EPS_PAPER / 2), math.sqrt(EPS_PAPER / 4)])
-    ap.add_argument("--backend", default="cli", choices=["cli", "pygridsynth"])
+    ap.add_argument("--dproj", type=float, nargs="+",
+                    default=[math.sqrt(EPS_PAPER / 2), math.sqrt(EPS_PAPER / 4), math.sqrt(EPS_PAPER / 10)])
+    ap.add_argument("--backend", default="pygridsynth", choices=["cli", "pygridsynth"])
     ap.add_argument("--jobs", type=int, default=os.cpu_count())
     ap.add_argument("--cache", default=_d("mixed_cache.json"))
     ap.add_argument("--out", default=_d("mixed_achievable_results.json"))
@@ -95,8 +116,9 @@ def main():
         sys.exit("give --u-file, --angles or --regen")
 
     cache = json.load(open(a.cache)) if os.path.exists(a.cache) else {}
-    todo = [(s, e, a.backend) for e in a.eps for s in angles if f"{s}|{e!r}" not in cache]
-    print(f"{len(angles)} angles x {len(a.eps)} accuracies; {len(todo)} to compute, {len(cache)} cached")
+    gs_e = {d: 2 * d for d in a.dproj}          # pygridsynth parameter for each target d_proj
+    todo = [(s, gs_e[d], a.backend) for d in a.dproj for s in angles if f"{s}|{gs_e[d]!r}" not in cache]
+    print(f"{len(angles)} angles x {len(a.dproj)} accuracies; {len(todo)} to compute, {len(cache)} cached")
     t0 = time.time(); done = 0
     with ProcessPoolExecutor(max_workers=a.jobs) as ex:
         futs = [ex.submit(work, t) for t in todo]
@@ -107,20 +129,38 @@ def main():
                 print(f"  {done}/{len(todo)}  {time.time()-t0:.0f}s", flush=True)
     json.dump(cache, open(a.cache, "w"))
 
+    # Ross-Selinger scaling E tau = 3 log2(1/d_proj) + c_RS, calibrated on the deterministic runs
+    import statistics
+    c_rs = []
+    for f in ("gridsynth_tau.json", "gridsynth_tau_dproj_eps.json"):
+        if os.path.exists(_d(f)):
+            g = json.load(open(_d(f))); c_rs.append(g["tau_mean"] - 3 * math.log2(1 / float(g["dproj"])))
+    c_rs = statistics.mean(c_rs) if c_rs else float("nan")
+    print(f"Ross-Selinger scaling constant from the deterministic runs: c_RS = {c_rs:+.3f}")
+
     results = {}
-    for e in a.eps:
+    for d in a.dproj:
+        e = gs_e[d]
         tcs = [cache[f"{s}|{e!r}"] for s in angles]
         n = len(tcs); mean = sum(tcs) / n
         sd = math.sqrt(sum((x - mean) ** 2 for x in tcs) / (n - 1))
-        L_word = math.log2(1 / e)
-        results[repr(e)] = dict(n=n, mean=mean, sd=sd, sem=sd / math.sqrt(n), min=min(tcs), max=max(tcs),
-                                per_bit=mean / LOG2K, word_bits=L_word, rs_pred=3 * L_word + 2.7)
-        delta = 2 * e * e   # diamond budget of the two-word mixture: 2 d_proj^2
-        print(f"\neps_word = {e:.4e}  (log2(1/eps_word) = {L_word:.2f}; two-word mixture diamond error <= {delta:.2e})")
+        L_word = math.log2(1 / d)
+        worst = None
+        if a.backend == "pygridsynth":
+            import random
+            sample = random.Random(1).sample(angles, min(200, len(angles)))
+            with ProcessPoolExecutor(max_workers=a.jobs) as ex:
+                worst = max(ex.map(dproj_check, [(s, e) for s in sample]))
+            assert worst <= d, "achieved d_proj exceeds the target"
+        results[repr(d)] = dict(dproj=d, gridsynth_e=e, worst_dproj=worst, n=n, mean=mean, sd=sd,
+                                sem=sd / math.sqrt(n), min=min(tcs), max=max(tcs), per_bit=mean / LOG2K,
+                                word_bits=L_word, rs_pred=3 * L_word + c_rs)
+        delta = 2 * d * d   # diamond budget of the two-word mixture: 2 d_proj^2
+        print(f"\nd_proj target = {d:.4e} (pygridsynth e = {e:.4e}; worst achieved d_proj on 200 angles = {worst}); "
+              f"log2(1/d_proj) = {L_word:.2f}; two-word mixture diamond error <= {delta:.2e}")
         print(f"  gridsynth T-count: mean {mean:.2f} +- {sd/math.sqrt(n):.2f} (s.d. {sd:.2f}, range {min(tcs)}-{max(tcs)}, n={n})")
-        print(f"  per bit of the share: {mean/LOG2K:.3f}   [Ross-Selinger scaling estimate 3 log2(1/eta) + 2.7: {3*L_word+2.7:.2f}]")
+        print(f"  per bit of the share: {mean/LOG2K:.3f}   [Ross-Selinger scaling 3 log2(1/d_proj) {c_rs:+.2f}: {3*L_word+c_rs:.2f}]")
         print(f"  reference: mixed-diagonal formula of Kliuchnikov et al. (Quantum 7, 1208) at delta={delta:.1e}: {1.52*math.log2(1/delta)-0.01:.2f}")
-        print(f"  -> Table S3 entry: 'two-word gridsynth mixing: {mean:.1f} T per share at eps=1e-10, r=2' (plus O(1) for the partner word)")
     json.dump(results, open(a.out, "w"), indent=2)
     print(f"\nwritten {os.path.relpath(a.out)}")
 

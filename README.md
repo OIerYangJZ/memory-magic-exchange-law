@@ -14,9 +14,9 @@ the prefix `S:` or `M:`), so build them in the same directory in the order
 unconditional rate 17/7; version 2, the present sources, proves every rate below 5/2.
 
 **Status.** Not yet peer reviewed. All results are proven except Theorem 8 and Corollary S3, which are
-conditional on Conjecture 1 (H), and the achievable rates of Corollary 4 and Proposition S2, which
+conditional on Conjecture 1, and the achievable rates of Corollary 4 and Proposition S2, which
 are conditional on the synthesis hypotheses stated there (Eq. (S11) for Proposition S2). Numbers that
-need a value of `c` assume `(c0, c1, c) = (8, 2, 256)`. The constant `c` of Conjecture H is deliberately left unspecified: the
+need a value of `c` assume `(c0, c1, c) = (8, 2, 256)`. The constant `c` of Conjecture 1 is deliberately left unspecified: the
 enumeration bounds it from below (`c >= 163.9`, see `astra1.py`) and a finite scan cannot
 bound it from above.
 
@@ -27,10 +27,11 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 ```
 
 `numpy` and `mpmath` carry everything except the figures (`matplotlib`), the
-Ross–Selinger synthesis and the SMT check. `gridsynth_run.py` needs `pygridsynth`;
-`run_mixed_achievable.py` needs either `pygridsynth` (`--backend pygridsynth`) or the Haskell
-`gridsynth` binary on `PATH` (`--backend cli`, the default); `research/uniform52/verify_z3.py`
-needs `z3-solver`. All three are in `requirements.txt`. The C++ example of Remark S2,
+Ross–Selinger synthesis and the SMT check. `gridsynth_run.py` and `run_mixed_achievable.py` need
+`pygridsynth` (the latter can also call the Haskell `gridsynth` binary, `--backend cli`, whose accuracy
+convention has not been checked here); `research/uniform52/verify_z3.py`
+needs `z3-solver`, and `research/uniform52/check_cvc5.py` (the same SMT formula under a second solver) needs
+`cvc5`. All of them are in `requirements.txt`. The C++ example of Remark S2,
 `research/conditional3/ballpts.cpp`, needs a C++17 compiler; the build lines (with optional
 OpenMP, including macOS with Homebrew `libomp`) are at the top of the file.
 
@@ -53,16 +54,17 @@ current directory and must be run from inside `data/`.
 | Fig. 1 (schematic) | — (drawn by hand, `fig0_schematic.pdf`) | — |
 | Table S1, Fig. 2 (coset counts to `t = 22`) | `enum_arith.py`, `arith_analysis.py`, `fig1_fig.py` | `enum_arith.pkl`, `enum_res2.pkl` |
 | Table S2 (low-cost words per frame) | `lowcost_counts.py` | `lowcost_counts.json` |
-| Table I (the bounds at `eps = 1e-10`) | `thm_numbers.py` | — |
+| Table I (the bounds at `eps = 1e-10`, including Corollary 4, the finite form of Theorem 3: 37.40) | `thm_numbers.py` | `gridsynth_tau.json`, `gridsynth_tau_dproj_eps.json` (read for the achievable row) |
 | Fig. 3(a) (exact optima, both error budgets) | `frontier_eps_half.py`, `make_fig2.py` | `taumin_eps_half.json`, `frontier_L{5,6}_eps2.json` |
-| Fig. 3(b), Table I (Ross–Selinger at chemistry scale) | `gridsynth_run.py` (20 000 angles at `eps`), then `gridsynth_run.py --eps 5e-11 --Q 7853981633 --out gridsynth_tau_epsover2.json` (the same angles at `eps/2`), then `make_fig2.py` | `gridsynth_tau.json`, `gridsynth_tau_epsover2.json`, `gridsynth_cache.json` |
+| Fig. 3(b), Table I (Ross–Selinger at chemistry scale) | `gridsynth_run.py` (20 000 angles at `d_proj <= eps/2`, the certified share accuracy: 102.32), then `gridsynth_run.py --dproj 1e-10 --out gridsynth_tau_dproj_eps.json` (the same angles at `d_proj <= eps`, the calibration: 99.28), then `make_fig2.py` | `gridsynth_tau.json`, `gridsynth_tau_dproj_eps.json`, `gridsynth_cache.json` |
 | Sec. S1, exact `tau_min` for `L <= 6` | `taumin.py` | `taumin.pkl`, `taumin_exact.json` |
 | Sec. S1, axis cosets: first scan (25 frames x 4 accuracies, `tau <= 15`) | `conj1_scan.py 15` | `conj1_scan_output.txt` |
 | Sec. S1, axis cosets: second scan (272 frames x 5 accuracies, 1360 cells) | `scan2.py`, then `scan2_report.py` | `scan2.jsonl`, `scan2_summary.txt` |
 | Sec. S1, required-`c` profiles to `t = 17` | `ht_profile.py`, `profile2.py` | `ht_profile_output.txt`, `profile2_{a,b}.txt` |
 | Sec. S1, the identity-coset step (232 words, `c >= 163.9`) | `astra1.py` | `astra1_output.txt` |
+| Sec. IV, Sec. S1, the non-dyadic HT-axis step (69 words at `eps = 0.0265`, `Q = 29`, `c >= 119.6`) | `ht_axis_step.py` | `ht_axis_step_output.txt` |
 | Sec. S4, all constants (Thm. S3, Cor. S2/S3, Prop. S2) | `mixing_bounds.py` | `mixing_bounds_output.txt` |
-| Sec. S4, single-word `gridsynth` means at the mixing accuracies | `run_mixed_achievable.py` | `u_20000.txt`, `mixed_cache.json`, `mixed_achievable_results.json` |
+| Sec. S4, Table S3, single-word `gridsynth` means at the mixing accuracies `d_proj <= sqrt(eps/2), sqrt(eps/4), sqrt(eps/10)` | `run_mixed_achievable.py --u-file data/u_20000.txt` (log in `mixed_achievable_log.txt`) | `u_20000.txt`, `mixed_cache.json`, `mixed_achievable_results.json` |
 | Lemma 8 and its `tau_0 >= 1` hypothesis | `check_lem_cost.py` | — (stdout) |
 | Base enumeration (Matsumoto–Amano normal forms, resumable) | `cd data && ../.venv/bin/python ../scripts/enum2.py 0 22` | `enum_res2.pkl` |
 | Thm. 9/10 (elementary tube bound, rate 11/5; proof in App. G): exact rational certificate | `research/cert/certificate.py 9/5` | `research/cert/certificate_output.txt` |
@@ -70,7 +72,7 @@ current directory and must be run from inside `data/`.
 | Thm. 11/12 (height dichotomy, rate 17/7; proof in App. H, research notes D0–D7 in `research/dioph/DIOPH_NOTES.md`): exact rational certificate | `research/dioph/cert_dioph.py 28/17 28/17 157/100 11183/6800 400 100 12` (needs numpy; use `.venv/bin/python`) | `research/dioph/cert_17_7_output.txt` |
 | Rate 12/5, same method, larger margin (research only, superseded by Thm. 4; needs the relaxed level-1 bound D1 of the notes) | `research/dioph/cert_dioph.py 5/3 5/3 31/20 41/25 400 100` | `research/dioph/cert_12_5_output.txt` |
 | App. I (rational projections): exact certificate of the finite instance, rate 249/100 (proofs and review in `research/annulus/`) | `research/annulus/cert_proj.py 400/249 400/249 1192747/747000 319751/199200 400 100 12` | `research/annulus/cert_249_100_output.txt` |
-| Thm. 4 (every rate below 5/2; proof in App. J, notes and review in `research/uniform52/`): continuum model and exact SMT check for all `0 < mu <= 1/10` | `research/uniform52/verify_z3.py 1/10 10/33` (needs `z3-solver`); model `research/uniform52/cont_model.py` | `research/uniform52/z3_outputs.txt`, `research/uniform52/z3_version.txt` |
+| Thm. 4 (every rate below 5/2; proof in App. J, notes and review in `research/uniform52/`): continuum model and exact SMT check for all `0 < mu <= 1/10` | `research/uniform52/verify_z3.py 1/10 10/33` (needs `z3-solver`); model `research/uniform52/cont_model.py`; `verify_z3.py --facts` and `check_cvc5.py` (second solver) as in `research/uniform52/CERTIFICATE.md` | `research/uniform52/z3_outputs.txt`, `z3_facts_output.txt`, `cvc5_outputs.txt`, `CERTIFICATE.md` (hashes, versions, outputs) |
 | Remark S2 (ball example: 126 words of T-count 25 within radius 0.0025 of g/\|g\|, g = ((3+2√2)+i+j−k)/2, all on one sphere section; notes and review in `research/conditional3/`) | `research/conditional3/ballpts.cpp` (`ballpts 25 5.828427 1 1 -1 0.0025`, C++17, build line in the file; prints the stored 126 words, possibly in another order) and `research/conditional3/review/check_sections.py` (needs numpy) | `research/conditional3/review/bp_25_0.0025.txt`, `research/conditional3/review/known_output.txt` |
 
 `scan2_report.py` recomputes, from the stored `scan2.jsonl`, every count quoted in the
@@ -106,8 +108,8 @@ Expensive, and only needed to rebuild the cached data:
 | `lowcost_counts.py` | ~20 s |
 | `ht_profile.py`, `profile2.py 0`, `profile2.py 1` | ~20 s each |
 | `frontier_eps_half.py 6 24` | ~17 s, ~2 GB |
-| `gridsynth_run.py` (both runs) | seconds with the stored `gridsynth_cache.json`; without it, 40 000 Ross–Selinger syntheses |
-| `run_mixed_achievable.py --u-file data/u_20000.txt --backend pygridsynth` | seconds with the stored `mixed_cache.json` |
+| `gridsynth_run.py` (both runs) | seconds with the stored `gridsynth_cache.json`; without it about 2 min per run on 10 cores |
+| `run_mixed_achievable.py --u-file data/u_20000.txt` | seconds with the stored `mixed_cache.json`; without it about 3 min |
 
 Times measured on a 10-core Apple-silicon laptop (Python 3.14, numpy 2.5).
 
@@ -136,15 +138,20 @@ tie-breaking.
 
 ## Conventions worth knowing before reading the scripts
 
-- Accuracy is the up-to-phase operator norm, `d_proj(A,B) = inf_phi ||A - e^{i phi} B||`,
-  which is what `gridsynth` measures and what the paper calls `eps`. With `pygridsynth`
-  this is `up_to_phase=True`; passing the default instead measures a different quantity.
+- Accuracy is the up-to-phase operator norm, `d_proj(A,B) = inf_phi ||A - e^{i phi} B||`, which is
+  what the paper calls `eps`. `pygridsynth` 2.0.0 (with `up_to_phase=True`) does **not** take `d_proj`:
+  it accepts a candidate when `Re(conj(z) u) >= sqrt(1 - e^2/4)`, so the word it returns for parameter
+  `e` has `d_proj <= e/2` (measured worst case 0.499 e to 0.4999 e). Both synthesis scripts therefore
+  take the target `d_proj` (`--dproj`) and call pygridsynth with `e = 2 d_proj`, and each run
+  re-synthesizes a subsample and records the worst `d_proj` achieved (`worst_dproj`, which must not
+  exceed the target). Earlier versions passed `d_proj` itself, so their "eps/2" numbers (105.34, and
+  the mixing values 53.43 and 54.96) were really at `d_proj <= eps/4` and `sqrt(eps/8)`, `sqrt(eps/16)`.
 - `L := log2(1/eps)`, and the tuned modulus is `Q_eps = floor(pi / (2 arcsin 2 eps))`.
 - The frontier slope is `E_u tau / log2 K` with `u` uniform on all of `Z_Q`, the zero share
   costing nothing — not the mean over nonzero shares, which is larger by `Q/(Q-1)`.
 - Fig. 3(a) reports two error budgets. The certified `r = 2` point of Theorem 5 synthesizes
   each committed share at `eps/2`; evaluating at `eps` instead is a single-rotation
-  calibration and not a point of the family. The two sequences approach 3 from opposite
-  sides (2.478, 2.721, 3.113 against 3.333, 3.334, 3.205).
+  calibration and not a point of the family. Both sequences approach 3 (calibration 2.478,
+  2.721, 3.020; certified family 3.333, 3.334, 3.113, the last at `eps = 1e-10` with gridsynth).
 
 `data/enum_res2.pkl.bak-t19` is the `t <= 19` enumeration, kept for comparison.

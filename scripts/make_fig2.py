@@ -1,7 +1,8 @@
 """make_fig2.py -- Fig. 3: the fractional-passthrough tradeoff family against the lower bounds.
 (a) exact optimal synthesis from data/taumin_eps_half.json (L = 5, 6, m = 64, r = 2),
     at both error budgets: eps/2 (the certified r = 2 point of Thm. 5) and eps (a calibration);
-(b) Ross-Selinger (gridsynth) calibration at eps = 1e-10, m = 1e4, r = 2, against Theorems 1, 3, 8
+(b) Ross-Selinger (gridsynth) calibration at eps = 1e-10, m = 1e4, r = 2, against Theorem 1, Corollary 4
+    (the finite form of Theorem 3, lambda chosen pointwise) and Theorem 8
     (Theorem 8 assuming Conjecture 1 with (c0, c1, c) = (8, 2, 256), see thm_numbers.py).
 
 Called from the repository root, like the other scripts:  .venv/bin/python scripts/make_fig2.py"""
@@ -59,16 +60,20 @@ m = 1e4; k = tn.k; Q = tn.Q
 bs = np.linspace(0, k, 400)
 B = m * bs
 ax2.plot(B, m * np.array([tn.thm1(b) for b in bs]), ':', color='tab:red', label='Thm. 1 (uncond., slope 1)')
-ax2.plot(B, m * np.array([tn.thm3(b) for b in bs]), '--', color='tab:red', label='Thm. 3 (given (R), slope 2)')
+ax2.plot(B, m * np.array([tn.cor4_best(b) for b in bs]), '--', color='tab:red',
+         label='Cor. 4 (finite form of Thm. 3, given (R))')
 ax2.plot(B, m * np.array([tn.thm8(b) for b in bs]), '-', color='tab:red',
-         label=r'Thm. 8 (Conj. H with $c=%d$, slope $\kappa=%.2f$)' % (tn.c, tn.kappa))
+         label=r'Thm. 8 (Conj. 1 with $c=%d$, slope $\kappa=%.2f$)' % (tn.c, tn.kappa))
 ax2.plot(B, 3 * B, '-', color='0.6', lw=1, label='slope 3 (leading order)')
-Etau = 105.34   # gridsynth mean at eps/2, the certified share accuracy for r = 2 (102.32 at eps)
+# gridsynth (pygridsynth, called with e = 2 d_proj): shares at d_proj <= eps/2, the certified accuracy for r = 2
+GS = json.load(open('data/gridsynth_tau.json'))
+Etau = GS['tau_mean']                                    # 102.32
+CAL = json.load(open('data/gridsynth_tau_dproj_eps.json'))   # d_proj <= eps: partial-commitment crosses
 q = np.linspace(0, m, 200); S = q * np.log2(Q); Bp = m * k - S; ok = Bp >= 0
 ax2.plot(Bp[ok], (m - q[ok]) * Etau, '-', color='tab:blue', lw=2,
-         label=r'$\mathbb{E}\tau=105.34$ at $\varepsilon/2$, slope %.3f' % (Etau / np.log2(Q)))
-per_bit = [61, 46, 35, 28, 22, 19, 16, 14]
-ax2.plot([l * m for l in range(1, 9)], [l * c * m for l, c in enumerate(per_bit, 1)], 'x', color='tab:blue', ms=7, mew=1.5,
+         label=r'$\mathbb{E}\tau=%.2f$ at $d_{\rm proj}\leq\varepsilon/2$, slope %.3f' % (Etau, Etau / np.log2(Q)))
+partial = [CAL['partial'][str(l)] for l in range(1, 9)]  # mean cost of committing the low l bits, at d_proj <= eps
+ax2.plot([l * m for l in range(1, 9)], [p * m for p in partial], 'x', color='tab:blue', ms=7, mew=1.5,
          ls='none', label=r'partial commitment, low $\ell\leq8$ bits')
 ax2.plot([2 * m], [0], marker='*', mfc='none', mec='k', ms=11, ls='none', label=r'$S^k$ commitment (2 bits, free)')
 ax2.plot([3 * m], [0.5 * m], 'k*', ms=11, label=r'$T^j$ commitment (3 bits, half a gate)')

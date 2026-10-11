@@ -1,6 +1,6 @@
-enumerated shells t<=TMAX=12: sizes [24, 72, 144, 288, 576, 1152, 2304, 4608, 9216, 18432, 36864, 73728, 147456]  (0.2s)
+enumerated shells t<=TMAX=12: sizes [24, 72, 144, 288, 576, 1152, 2304, 4608, 9216, 18432, 36864, 73728, 147456]  (0.0s)
 MA normal form unique for t<=6; max unitarity error 4.00e-15
-distinct rotation axes of words with t<=3: 219
+distinct rotation axes of words with t<=3: 213
 Q_eps = 32
 identity frame, eps=0.024532, Q=32: grid shells [4, 4, 0, 0, 0, 0, 0, 0, 0, 0, 64, 160, 128] cum@11 = 232 ; tube shells [4, 4, 0, 0, 0, 0, 0, 0, 0, 0, 64, 160, 128]
 allowance c=48: 89.16121733529602  c=96: 148.32243467059203  required c: 163.89115093842562

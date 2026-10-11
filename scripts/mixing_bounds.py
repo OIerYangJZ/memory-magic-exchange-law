@@ -195,7 +195,7 @@ for name, key, rad in [("rate one (Thm S3(a))", "thm8a", RADIUS_FREE), ("rate tw
     print(f"{name}: first positive at L = {onset}")
 
 # comparison with the deterministic CW bounds at the same accuracy (Table I of the paper)
-print("\nDeterministic CW reference at eps=1e-10 (paper): Thm1 21.75, Thm3 25.72, Thm8 51.3 (c=256), achievable 105.34 (T per coordinate per round)")
+print("\nDeterministic CW reference at eps=1e-10 (paper): Thm1 21.75, Thm3 25.72 (37.40 in the finite form of Cor 4), Thm8 51.3 (c=256), achievable 102.32 (shares at d_proj <= eps/2; T per coordinate per round)")
 n = numbers(1e-10)
 print(f"Mixed model at eps=1e-10, gamma=1/4: coarse bits {n['bits1']:.2f}, ThmS3(a) {n['thm8a']:.2f}, ThmS3(b) {n['thm8b']:.2f} (vacuous)")
 
@@ -283,13 +283,21 @@ print(f"max dproj(nearest shifted-grid rotation)/eps = {worst:.4f}  (must be <= 
 
 # ---------------------------------------------------------------- Part F
 print("\n=== Part F: achievable numbers used in Table S3 (Kliuchnikov et al., Quantum 7, 1208, as quoted in Bothe et al., Eqs. (9),(13)) ===")
+# Ross-Selinger scaling E tau = 3 log2(1/d_proj) + c_RS, with c_RS calibrated on the two deterministic gridsynth
+# runs (data/gridsynth_tau.json at d_proj <= eps/2, data/gridsynth_tau_dproj_eps.json at d_proj <= eps).
+import json, os
+_D = os.path.join(os.path.dirname(os.path.abspath(__file__)), os.pardir, 'data')
+_runs = [json.load(open(os.path.join(_D, f))) for f in ('gridsynth_tau.json', 'gridsynth_tau_dproj_eps.json')]
+C_RS = float(np.mean([g['tau_mean'] - 3 * log2(1 / float(g['dproj'])) for g in _runs]))
+print(f"Ross-Selinger scaling constant (d_proj convention) c_RS = {C_RS:+.3f}, from E tau = "
+      + ", ".join(f"{g['tau_mean']:.2f} at d_proj <= {float(g['dproj']):.0e}" for g in _runs))
 print("Proposition S2 with Campbell Thm 2 (full diamond <= 10 eta^2): word accuracy eta = sqrt(eps/(5 r)):")
 for eps_, r_ in [(1e-10, 2), (1e-10, 4)]:
-    eta_ = np.sqrt(eps_ / (5 * r_)); print(f"  eps={eps_:.0e}, r={r_}: eta = {eta_:.3e}, RS estimate 3 log2(1/eta) + 2.7 = {3*log2(1/eta_)+2.7:.2f} T per share  (1.5 L + 1.5 log2(5r) = {1.5*log2(1/eps_)+1.5*log2(5*r_):.2f})")
+    eta_ = np.sqrt(eps_ / (5 * r_)); print(f"  eps={eps_:.0e}, r={r_}: eta = {eta_:.3e}, RS scaling 3 log2(1/eta) {C_RS:+.2f} = {3*log2(1/eta_)+C_RS:.2f} T per call  (1.5 L + 1.5 log2(5r) = {1.5*log2(1/eps_)+1.5*log2(5*r_):.2f}); measured single calls: data/mixed_achievable_results.json")
 for delta in [1e-10, 5e-11]:
     print(f"delta={delta:.0e}: mixed-diagonal 1.52 log2(1/delta) - 0.01 = {1.52*log2(1/delta)-0.01:6.2f};  "
           f"mixed-fallback 0.53 log2(1/delta) + 4.86 = {0.53*log2(1/delta)+4.86:6.2f};  "
-          f"two-word RS mixing estimate 3 log2(1/sqrt(delta/2)) + 2.7 = {3*log2(1/np.sqrt(delta/2))+2.7:6.2f}")
+          f"two-word RS scaling at d_proj = sqrt(delta/2): 3 log2(1/sqrt(delta/2)) {C_RS:+.2f} = {3*log2(1/np.sqrt(delta/2))+C_RS:6.2f}")
 # Corollary S2 boundary from Bothe et al., Eq. (10), with their convention R_Z(theta) = e^{i theta Z} (theta = half our angle)
 def T_small(theta, delta):
     Kc = (2 * np.sqrt(2 * np.e ** 3) / 3) ** (2 / 3)

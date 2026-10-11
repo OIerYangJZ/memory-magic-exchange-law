@@ -1,4 +1,4 @@
-"""Fig. 2 (fig1_tube_counts.png): Conjecture 1 (H) test from the exhaustive enumeration (data/enum_res2.pkl).
+"""Fig. 2 (fig1_tube_counts.png): Conjecture 1 test from the exhaustive enumeration (data/enum_res2.pkl).
 
 (a) raw counts against the Haar prediction 12*2^(t-2L);
 (b) the same counts normalized by that prediction, which is what the conjecture

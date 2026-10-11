@@ -19,7 +19,7 @@ rate one (Thm S3(a)): first positive at L = 20
 rate two (Thm S3(b)) FREE: first positive at L = 56
 rate two (Thm S3(b)) SUPP: first positive at L = 45
 
-Deterministic CW reference at eps=1e-10 (paper): Thm1 21.75, Thm3 25.72, Thm8 51.3 (c=256), achievable 105.34 (T per coordinate per round)
+Deterministic CW reference at eps=1e-10 (paper): Thm1 21.75, Thm3 25.72 (37.40 in the finite form of Cor 4), Thm8 51.3 (c=256), achievable 102.32 (shares at d_proj <= eps/2; T per coordinate per round)
 Mixed model at eps=1e-10, gamma=1/4: coarse bits 14.81, ThmS3(a) 4.12, ThmS3(b) -13.25 (vacuous)
 L=200: ThmS3(b)/L = 0.510  (-> 1-gamma = 0.75)
 L=400: ThmS3(b)/L = 0.622  (-> 1-gamma = 0.75)
@@ -59,11 +59,12 @@ n=2: first positive at L = 34; asymptotic slope (1-gamma)/(2n+2)/2 = 0.0625 per 
 max dproj(nearest shifted-grid rotation)/eps = 0.4653  (must be <= 1, so tube radius eps -> grid radius 2 eps)
 
 === Part F: achievable numbers used in Table S3 (Kliuchnikov et al., Quantum 7, 1208, as quoted in Bothe et al., Eqs. (9),(13)) ===
+Ross-Selinger scaling constant (d_proj convention) c_RS = -0.361, from E tau = 102.32 at d_proj <= 5e-11, 99.28 at d_proj <= 1e-10
 Proposition S2 with Campbell Thm 2 (full diamond <= 10 eta^2): word accuracy eta = sqrt(eps/(5 r)):
-  eps=1e-10, r=2: eta = 3.162e-06, RS estimate 3 log2(1/eta) + 2.7 = 57.51 T per share  (1.5 L + 1.5 log2(5r) = 54.81)
-  eps=1e-10, r=4: eta = 2.236e-06, RS estimate 3 log2(1/eta) + 2.7 = 59.01 T per share  (1.5 L + 1.5 log2(5r) = 56.31)
-delta=1e-10: mixed-diagonal 1.52 log2(1/delta) - 0.01 =  50.48;  mixed-fallback 0.53 log2(1/delta) + 4.86 =  22.47;  two-word RS mixing estimate 3 log2(1/sqrt(delta/2)) + 2.7 =  54.03
-delta=5e-11: mixed-diagonal 1.52 log2(1/delta) - 0.01 =  52.00;  mixed-fallback 0.53 log2(1/delta) + 4.86 =  23.00;  two-word RS mixing estimate 3 log2(1/sqrt(delta/2)) + 2.7 =  55.53
+  eps=1e-10, r=2: eta = 3.162e-06, RS scaling 3 log2(1/eta) -0.36 = 54.45 T per call  (1.5 L + 1.5 log2(5r) = 54.81); measured single calls: data/mixed_achievable_results.json
+  eps=1e-10, r=4: eta = 2.236e-06, RS scaling 3 log2(1/eta) -0.36 = 55.95 T per call  (1.5 L + 1.5 log2(5r) = 56.31); measured single calls: data/mixed_achievable_results.json
+delta=1e-10: mixed-diagonal 1.52 log2(1/delta) - 0.01 =  50.48;  mixed-fallback 0.53 log2(1/delta) + 4.86 =  22.47;  two-word RS scaling at d_proj = sqrt(delta/2): 3 log2(1/sqrt(delta/2)) -0.36 =  50.97
+delta=5e-11: mixed-diagonal 1.52 log2(1/delta) - 0.01 =  52.00;  mixed-fallback 0.53 log2(1/delta) + 4.86 =  23.00;  two-word RS scaling at d_proj = sqrt(delta/2): 3 log2(1/sqrt(delta/2)) -0.36 =  52.47
 Corollary S2(i): expected T of Bothe et al., Eq. (10), for a share whose low ell bits are shed (angle 8 eps 2^ell, delta = eps):
    ell=10: angle=8.19e-07, T_small-angle =   0.17   (L/2 = 16.6)
    ell=12: angle=3.28e-06, T_small-angle =   2.92   (L/2 = 16.6)

@@ -14,3 +14,6 @@ pygridsynth==2.0.0   # T-counts are cached per (angle, accuracy); pinned so reru
 
 # Only for research/uniform52/verify_z3.py, the exact SMT check behind Theorem 4 (stored output: z3 5.1.0).
 z3-solver>=4.12
+
+# Optional: an independent second solver for the SMT-LIB export (research/uniform52/check_cvc5.py; stored output: cvc5 1.4.2).
+cvc5>=1.1

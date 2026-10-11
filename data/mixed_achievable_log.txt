@@ -1,15 +1,139 @@
-20000 angles x 2 accuracies; 0 to compute, 40000 cached
+20000 angles x 3 accuracies; 60000 to compute, 40000 cached
+  500/60000  2s
+  1000/60000  3s
+  1500/60000  4s
+  2000/60000  6s
+  2500/60000  7s
+  3000/60000  8s
+  3500/60000  9s
+  4000/60000  10s
+  4500/60000  11s
+  5000/60000  12s
+  5500/60000  14s
+  6000/60000  15s
+  6500/60000  16s
+  7000/60000  17s
+  7500/60000  19s
+  8000/60000  20s
+  8500/60000  21s
+  9000/60000  22s
+  9500/60000  23s
+  10000/60000  25s
+  10500/60000  26s
+  11000/60000  27s
+  11500/60000  28s
+  12000/60000  29s
+  12500/60000  31s
+  13000/60000  32s
+  13500/60000  34s
+  14000/60000  35s
+  14500/60000  36s
+  15000/60000  37s
+  15500/60000  39s
+  16000/60000  40s
+  16500/60000  41s
+  17000/60000  42s
+  17500/60000  43s
+  18000/60000  45s
+  18500/60000  46s
+  19000/60000  47s
+  19500/60000  48s
+  20000/60000  49s
+  20500/60000  51s
+  21000/60000  52s
+  21500/60000  53s
+  22000/60000  54s
+  22500/60000  56s
+  23000/60000  57s
+  23500/60000  58s
+  24000/60000  59s
+  24500/60000  61s
+  25000/60000  62s
+  25500/60000  63s
+  26000/60000  64s
+  26500/60000  66s
+  27000/60000  67s
+  27500/60000  68s
+  28000/60000  69s
+  28500/60000  71s
+  29000/60000  72s
+  29500/60000  73s
+  30000/60000  74s
+  30500/60000  76s
+  31000/60000  77s
+  31500/60000  78s
+  32000/60000  80s
+  32500/60000  81s
+  33000/60000  82s
+  33500/60000  83s
+  34000/60000  85s
+  34500/60000  86s
+  35000/60000  87s
+  35500/60000  88s
+  36000/60000  90s
+  36500/60000  91s
+  37000/60000  92s
+  37500/60000  93s
+  38000/60000  95s
+  38500/60000  96s
+  39000/60000  97s
+  39500/60000  99s
+  40000/60000  100s
+  40500/60000  101s
+  41000/60000  102s
+  41500/60000  104s
+  42000/60000  105s
+  42500/60000  106s
+  43000/60000  108s
+  43500/60000  109s
+  44000/60000  110s
+  44500/60000  112s
+  45000/60000  113s
+  45500/60000  114s
+  46000/60000  115s
+  46500/60000  117s
+  47000/60000  118s
+  47500/60000  119s
+  48000/60000  121s
+  48500/60000  122s
+  49000/60000  123s
+  49500/60000  125s
+  50000/60000  126s
+  50500/60000  128s
+  51000/60000  129s
+  51500/60000  130s
+  52000/60000  131s
+  52500/60000  133s
+  53000/60000  134s
+  53500/60000  136s
+  54000/60000  137s
+  54500/60000  138s
+  55000/60000  140s
+  55500/60000  141s
+  56000/60000  142s
+  56500/60000  143s
+  57000/60000  145s
+  57500/60000  146s
+  58000/60000  147s
+  58500/60000  149s
+  59000/60000  150s
+  59500/60000  152s
+  60000/60000  153s
+Ross-Selinger scaling constant from the deterministic runs: c_RS = -0.361
 
-eps_word = 7.0711e-06  (log2(1/eps_word) = 17.11; two-word mixture diamond error <= 1.00e-10)
-  gridsynth T-count: mean 53.43 +- 0.02 (s.d. 2.20, range 37-65, n=20000)
-  per bit of the share: 1.626   [Ross-Selinger scaling estimate 3 log2(1/eta) + 2.7: 54.03]
+d_proj target = 7.0711e-06 (pygridsynth e = 1.4142e-05; worst achieved d_proj on 200 angles = 7.065174564443776e-06); log2(1/d_proj) = 17.11; two-word mixture diamond error <= 1.00e-10
+  gridsynth T-count: mean 50.37 +- 0.02 (s.d. 2.28, range 37-61, n=20000)
+  per bit of the share: 1.532   [Ross-Selinger scaling 3 log2(1/d_proj) -0.36: 50.97]
   reference: mixed-diagonal formula of Kliuchnikov et al. (Quantum 7, 1208) at delta=1.0e-10: 50.48
-  -> Table S3 entry: 'two-word gridsynth mixing: 53.4 T per share at eps=1e-10, r=2' (plus O(1) for the partner word)
 
-eps_word = 5.0000e-06  (log2(1/eps_word) = 17.61; two-word mixture diamond error <= 5.00e-11)
-  gridsynth T-count: mean 54.96 +- 0.02 (s.d. 2.21, range 37-66, n=20000)
-  per bit of the share: 1.672   [Ross-Selinger scaling estimate 3 log2(1/eta) + 2.7: 55.53]
+d_proj target = 5.0000e-06 (pygridsynth e = 1.0000e-05; worst achieved d_proj on 200 angles = 4.997067366058661e-06); log2(1/d_proj) = 17.61; two-word mixture diamond error <= 5.00e-11
+  gridsynth T-count: mean 51.93 +- 0.02 (s.d. 2.22, range 37-63, n=20000)
+  per bit of the share: 1.580   [Ross-Selinger scaling 3 log2(1/d_proj) -0.36: 52.47]
   reference: mixed-diagonal formula of Kliuchnikov et al. (Quantum 7, 1208) at delta=5.0e-11: 52.00
-  -> Table S3 entry: 'two-word gridsynth mixing: 55.0 T per share at eps=1e-10, r=2' (plus O(1) for the partner word)
+
+d_proj target = 3.1623e-06 (pygridsynth e = 6.3246e-06; worst achieved d_proj on 200 angles = 3.1612529166465364e-06); log2(1/d_proj) = 18.27; two-word mixture diamond error <= 2.00e-11
+  gridsynth T-count: mean 53.91 +- 0.02 (s.d. 2.21, range 37-65, n=20000)
+  per bit of the share: 1.640   [Ross-Selinger scaling 3 log2(1/d_proj) -0.36: 54.45]
+  reference: mixed-diagonal formula of Kliuchnikov et al. (Quantum 7, 1208) at delta=2.0e-11: 54.01
 
 written data/mixed_achievable_results.json

@@ -4,22 +4,26 @@ Under canonical sharing the share u is uniform on Z_Q, and the frontier only use
 E_u tau(u), so we estimate that expectation from N random grid angles 2*pi*u/Q
 rather than synthesizing all Q_eps ~ 7.9e9 of them.
 
+Accuracy convention.  The accuracy of the manuscript is d_proj(A, B) = inf_phi ||A - e^{i phi} B||.
+pygridsynth 2.0.0 (up_to_phase=True) accepts a candidate u when Re(conj(z) u) >= sqrt(1 - e^2/4)
+(region.py / gridsynth.py), i.e. its parameter e is a diamond-norm-type distance and the word it
+returns has d_proj <= e/2 (measured: worst d_proj / e = 0.499).  This script therefore takes the
+target d_proj (--dproj) and calls pygridsynth with e = 2 * dproj; every run re-synthesizes 200 angles
+and records the worst d_proj actually achieved, which must be <= dproj.
+
+--eps is the accuracy eps of the tuned family: it fixes the grid Q = Q_eps (unless --Q is given).
+--dproj is the accuracy of each synthesized word; the default eps/2 is the share accuracy that the
+certified two-round point of Theorem 5 (r = 2) needs.  From the repository root:
+
+  .venv/bin/python scripts/gridsynth_run.py
+        # d_proj <= eps/2 = 5e-11 on the eps = 1e-10 grid: data/gridsynth_tau.json (E tau = 102.32)
+  .venv/bin/python scripts/gridsynth_run.py --dproj 1e-10 --out gridsynth_tau_dproj_eps.json
+        # d_proj <= eps: the single-rotation calibration
+
 The paper uses N = 20000 (the default; the seed is fixed, so the angles are those of
-data/u_20000.txt).  From the repository root:
-
-  .venv/bin/python scripts/gridsynth_run.py     # writes data/gridsynth_tau.json (E tau = 102.32)
-
-The certified full-stream point of Thm. (frontier) with r = 2 synthesizes committed
-shares to eps/r while the grid stays the eps-tuned one, so that run needs the modulus
-held fixed rather than rederived from the accuracy:
-
-  .venv/bin/python scripts/gridsynth_run.py --eps 5e-11 --Q 7853981633 \
-      --out gridsynth_tau_epsover2.json         # E tau = 105.34
-
-A smaller --n overwrites the output file with a smaller sample; use --out to write elsewhere.
-
-Results are cached by content (angle numerator, modulus, epsilon) in
-data/gridsynth_cache.json so reruns are free.
+data/u_20000.txt).  A smaller --n overwrites the output file with a smaller sample; use --out to
+write elsewhere.  Results are cached by content (angle numerator, modulus, pygridsynth parameter e)
+in data/gridsynth_cache.json, so reruns are free.
 """
 import argparse
 import json
@@ -34,8 +38,8 @@ from pygridsynth import GridsynthConfig, get_synthesized_unitary, gridsynth_gate
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, os.pardir, "data")
 
-# eps is the Ross-Selinger up-to-phase operator norm, i.e. exactly the d_proj of
-# the manuscript (Paper 1, Rem. 6), so up_to_phase=True is the matching mode.
+# up_to_phase=True: the phase is irrelevant, as for d_proj.  The pygridsynth parameter e is NOT d_proj:
+# the returned word has d_proj <= e/2 (see the module docstring), so we pass e = 2 * dproj.
 CFG = dict(up_to_phase=True)
 
 
@@ -46,7 +50,7 @@ def modulus(eps, dps=60):
 
 
 def tcount(job):
-    """T-count of gridsynth at angle 2*pi*u/Q, accuracy eps."""
+    """T-count of the pygridsynth word at angle 2*pi*u/Q for pygridsynth parameter eps (= 2 d_proj)."""
     u, Q, eps, dps = job
     if u == 0:
         return u, 0, ""  # a zero share costs nothing
@@ -81,7 +85,8 @@ def run(jobs, cache, procs):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--eps", default="1e-10")
+    ap.add_argument("--eps", default="1e-10", help="accuracy of the tuned family (fixes Q = Q_eps)")
+    ap.add_argument("--dproj", default=None, help="target d_proj of each word (default eps/2)")
     ap.add_argument("--n", type=int, default=20000)
     ap.add_argument("--lmax", type=int, default=8)
     ap.add_argument("--seed", type=int, default=20260903)
@@ -91,13 +96,15 @@ def main():
     ap.add_argument("--out", default="gridsynth_tau.json")
     args = ap.parse_args()
 
-    eps = args.eps
-    Q = args.Q if args.Q is not None else modulus(eps)
+    eps_family = args.eps
+    Q = args.Q if args.Q is not None else modulus(eps_family)
+    dproj_target = float(args.dproj) if args.dproj is not None else float(eps_family) / 2
+    eps = f"{2 * dproj_target:g}"          # pygridsynth parameter e = 2 d_proj (also the cache key)
     dps = 40 + 2 * int(-mpmath.log10(mpmath.mpf(eps)))
     with mpmath.workdps(60):
-        sep_ok = mpmath.mpf(eps) < mpmath.sin(mpmath.pi / (2 * Q))
-    print(f"eps={eps}  Q={Q}  K={Q - 1}  log2 K={mpmath.log(Q - 1, 2)}  "
-          f"separation ok={sep_ok}")
+        sep_ok = mpmath.mpf(eps_family) < mpmath.sin(mpmath.pi / (2 * Q))
+    print(f"family eps={eps_family}  Q={Q}  K={Q - 1}  log2 K={mpmath.log(Q - 1, 2)}  "
+          f"separation ok={sep_ok};  target d_proj={dproj_target:g}  pygridsynth e={eps}")
 
     os.makedirs(DATA, exist_ok=True)
     cpath = os.path.join(DATA, "gridsynth_cache.json")
@@ -117,23 +124,25 @@ def main():
 
     json.dump(cache, open(cpath, "w"))
 
-    # verification: d_proj <= eps on a random subsample
-    print("[v] re-synthesizing 200 samples to check d_proj <= eps")
+    # verification: d_proj <= dproj_target on a random subsample
+    print("[v] re-synthesizing 200 samples to check the achieved d_proj")
     check = rng.sample(us, 200)
     worst = 0.0
     with mp.Pool(args.procs) as pool:
         for u, t, g in pool.imap_unordered(tcount, [(u, Q, eps, dps) for u in check]):
             worst = max(worst, dproj(g, u, Q))
-    print(f"    worst d_proj = {worst:.3e}  (eps = {float(mpmath.mpf(eps)):.1e})")
+    print(f"    worst d_proj = {worst:.3e}  (target {dproj_target:.1e}, pygridsynth e = {eps})")
+    assert worst <= dproj_target, "achieved d_proj exceeds the target"
 
     n = len(taus)
     mean = sum(taus) / n
     var = sum((t - mean) ** 2 for t in taus) / (n - 1)
     se = (var / n) ** 0.5
-    L = float(-mpmath.log(mpmath.mpf(eps), 2))
+    L = float(-mpmath.log(mpmath.mpf(eps_family), 2))
     lK = float(mpmath.log(Q - 1, 2))
     out = dict(
-        eps=eps, Q=Q, K=Q - 1, L=L, log2K=lK, n=n, seed=args.seed,
+        eps=eps_family, dproj=dproj_target, gridsynth_e=eps, Q=Q, K=Q - 1, L=L, log2K=lK, n=n,
+        seed=args.seed,
         Q_tuned_to_eps=(args.Q is None), up_to_phase=True,
         tau_mean=mean, tau_se=se, tau_sd=var ** 0.5,
         tau_min=min(taus), tau_max=max(taus),
