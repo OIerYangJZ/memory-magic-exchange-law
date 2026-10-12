@@ -2,8 +2,8 @@
 (a) exact optimal synthesis from data/taumin_eps_half.json (L = 5, 6, m = 64, r = 2),
     at both error budgets: eps/2 (the certified r = 2 point of Thm. 5) and eps (a calibration);
 (b) Ross-Selinger (gridsynth) calibration at eps = 1e-10, m = 1e4, r = 2, against Theorem 1, Corollary 4
-    (the finite form of Theorem 3, lambda chosen pointwise) and Theorem 8
-    (Theorem 8 assuming Conjecture 1 with (c0, c1, c) = (8, 2, 256), see thm_numbers.py).
+    (the finite form of Theorem 3, lambda chosen pointwise); see thm_numbers.py.
+    Theorem 8 (rate three under Conjecture 1) has no explicit constants and is not drawn.
 
 Called from the repository root, like the other scripts:  .venv/bin/python scripts/make_fig2.py"""
 import json, os, sys, numpy as np
@@ -62,8 +62,6 @@ B = m * bs
 ax2.plot(B, m * np.array([tn.thm1(b) for b in bs]), ':', color='tab:red', label='Thm. 1 (uncond., slope 1)')
 ax2.plot(B, m * np.array([tn.cor4_best(b) for b in bs]), '--', color='tab:red',
          label='Cor. 4 (finite form of Thm. 3, given (R))')
-ax2.plot(B, m * np.array([tn.thm8(b) for b in bs]), '-', color='tab:red',
-         label=r'Thm. 8 (Conj. 1 with $c=%d$, slope $\kappa=%.2f$)' % (tn.c, tn.kappa))
 ax2.plot(B, 3 * B, '-', color='0.6', lw=1, label='slope 3 (leading order)')
 # gridsynth (pygridsynth, called with e = 2 d_proj): shares at d_proj <= eps/2, the certified accuracy for r = 2
 GS = json.load(open('data/gridsynth_tau.json'))

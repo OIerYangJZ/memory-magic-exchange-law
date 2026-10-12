@@ -12,6 +12,10 @@ matplotlib>=3.7
 # The Haskell `gridsynth` binary on PATH works too, via --backend cli.
 pygridsynth==2.0.0   # T-counts are cached per (angle, accuracy); pinned so reruns match
 
+# Only for scripts/torus_tube_enum.py, the exact tube enumeration of Table S3 (factoring and LLL; the all-moduli kernel).
+python-flint>=0.9
+numba>=0.60
+
 # Only for research/uniform52/verify_z3.py, the exact SMT check behind Theorem 4 (stored output: z3 5.1.0).
 z3-solver>=4.12
 

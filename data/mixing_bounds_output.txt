@@ -19,7 +19,7 @@ rate one (Thm S3(a)): first positive at L = 20
 rate two (Thm S3(b)) FREE: first positive at L = 56
 rate two (Thm S3(b)) SUPP: first positive at L = 45
 
-Deterministic CW reference at eps=1e-10 (paper): Thm1 21.75, Thm3 25.72 (37.40 in the finite form of Cor 4), Thm8 51.3 (c=256), achievable 102.32 (shares at d_proj <= eps/2; T per coordinate per round)
+Deterministic CW reference at eps=1e-10 (paper): Thm1 21.75, Thm3 25.72 (37.40 in the finite form of Cor 4), achievable 102.32 (shares at d_proj <= eps/2; T per coordinate per round)
 Mixed model at eps=1e-10, gamma=1/4: coarse bits 14.81, ThmS3(a) 4.12, ThmS3(b) -13.25 (vacuous)
 L=200: ThmS3(b)/L = 0.510  (-> 1-gamma = 0.75)
 L=400: ThmS3(b)/L = 0.622  (-> 1-gamma = 0.75)
@@ -31,22 +31,6 @@ Best gamma for Thm S3(b) at L=120:
   gamma=0.25: coarse bits 51.98, A2'=21.30, bound 44.52
   gamma=0.5: coarse bits 52.48, A2'=21.33, bound 30.16
 
-=== Part C: Corollary S3 (rate three and quantization under mixing, given Conjecture 1) ===
-c = 256.  Theorem S3(b) numbers: FREE = frame-free version (radius 36*sqrt(2)*eta, no support assumption); SUPP = bounded-support version (radius sqrt(2)*eta, n_f=0)
-     L  L_tube  tau0p    a0p  kappa     D/m  (S13) T/m  (S14) frac>tau0
-  33.2    9.94      6   8.50   1.60    7.59       0.00            0.000
-  45.0   15.83     18   9.63   2.13   13.48       1.97            0.249
-  60.0   23.33     33  10.38   2.41   20.98      10.42            0.461
-  80.0   33.33     53  11.00   2.59   30.98      27.10            0.606
- 120.0   53.33     93  11.77   2.75   50.98      66.17            0.740
- 200.0   93.33    173  12.64   2.86   90.98     150.53            0.843
-(S13) first positive at L = 36; at eps=1e-10: tau0' = 6, fraction of coordinates that must commit a representative of cost > tau0' >= 0.000
-(S14) first positive at L = 36: fraction > tau0' = 9 is 0.010
-bounded supports (radius sqrt(2)*eta) at eps=1e-10: L_tube = 15.11, tau0' = 17, (S13) T/m = 1.47, (S14) fraction > tau0' = 0.216
-L=400: kappa'=2.930, (S13)/L = 0.924  (-> 1.5(1-gamma) = 1.125)
-L=800: kappa'=2.966, (S13)/L = 1.018  (-> 1.5(1-gamma) = 1.125)
-L=1000: kappa'=2.973, (S13)/L = 1.037  (-> 1.5(1-gamma) = 1.125)
-
 === Part D: Proposition S3 (measurement-adaptive protocols on n qubits, rate 1/(2n+2)) ===
 L=  33.2: n=2 (one ancilla)  (T+M)/m >=    0.00;   n=1 crude count  T/m >=    1.37
 L=  60.0: n=2 (one ancilla)  (T+M)/m >=    1.46;   n=1 crude count  T/m >=    3.68
@@ -54,9 +38,6 @@ L= 120.0: n=2 (one ancilla)  (T+M)/m >=    5.04;   n=1 crude count  T/m >=    9.
 L= 200.0: n=2 (one ancilla)  (T+M)/m >=    9.93;   n=1 crude count  T/m >=   16.44
 L= 400.0: n=2 (one ancilla)  (T+M)/m >=   22.29;   n=1 crude count  T/m >=   34.99
 n=2: first positive at L = 34; asymptotic slope (1-gamma)/(2n+2)/2 = 0.0625 per L (floor L/16 per share at gamma=1/4)
-
-=== Part E: Lemma S4 (nine shifted grids of modulus Q_{2 eps} cover the tube of radius eps) ===
-max dproj(nearest shifted-grid rotation)/eps = 0.4653  (must be <= 1, so tube radius eps -> grid radius 2 eps)
 
 === Part F: achievable numbers used in Table S3 (Kliuchnikov et al., Quantum 7, 1208, as quoted in Bothe et al., Eqs. (9),(13)) ===
 Ross-Selinger scaling constant (d_proj convention) c_RS = -0.361, from E tau = 102.32 at d_proj <= 5e-11, 99.28 at d_proj <= 1e-10

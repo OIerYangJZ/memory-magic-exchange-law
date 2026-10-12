@@ -15,10 +15,10 @@ unconditional rate 17/7; version 2, the present sources, proves every rate below
 
 **Status.** Not yet peer reviewed. All results are proven except Theorem 8 and Corollary S3, which are
 conditional on Conjecture 1, and the achievable rates of Corollary 4 and Proposition S2, which
-are conditional on the synthesis hypotheses stated there (Eq. (S11) for Proposition S2). Numbers that
-need a value of `c` assume `(c0, c1, c) = (8, 2, 256)`. The constant `c` of Conjecture 1 is deliberately left unspecified: the
-enumeration bounds it from below (`c >= 163.9`, see `astra1.py`) and a finite scan cannot
-bound it from above.
+are conditional on the synthesis hypotheses stated there (Eq. (S11) for Proposition S2). Conjecture 1 is the volume law for
+every frame up to a subexponential factor `2^{o(tau)}`; at Clifford cosets it is Theorem 2. Earlier versions stated it with fixed
+constants `c0 + c1 tau + c 2^tau eps^2`, which the exact enumeration and a heuristic count make implausible (the required `c`
+reaches 626.3 at `L = 21`, `torus_tube_enum.py`, Table S3, and `research/conj1_c/`), so no number in the paper depends on Conjecture 1.
 
 ## Environment
 
@@ -61,11 +61,12 @@ current directory and must be run from inside `data/`.
 | Sec. S1, axis cosets: first scan (25 frames x 4 accuracies, `tau <= 15`) | `conj1_scan.py 15` | `conj1_scan_output.txt` |
 | Sec. S1, axis cosets: second scan (272 frames x 5 accuracies, 1360 cells) | `scan2.py`, then `scan2_report.py` | `scan2.jsonl`, `scan2_summary.txt` |
 | Sec. S1, required-`c` profiles to `t = 17` | `ht_profile.py`, `profile2.py` | `ht_profile_output.txt`, `profile2_{a,b}.txt` |
-| Sec. S1, the identity-coset step (232 words, `c >= 163.9`) | `astra1.py` | `astra1_output.txt` |
+| Sec. S1, the identity-coset step at `L = 5` (232 words; a fixed-constant bound would need `c >= 163.9`) | `astra1.py` | `astra1_output.txt` |
+| Sec. IV, Sec. S1, Table S3 (exact tube enumeration at the identity coset for every `eps` in `(2^-25, 1/8]` and every modulus; a fixed-constant bound would need `c >= 626.3`; arithmetic frames; the family `t = 3m - 1`) | `torus_tube_enum.py` (needs `python-flint`, `numba`): `validate --tmax 22`, `validate-frames --tmax 17`, `band --L <L> --K <16..18> --name identity`, `band ... --G1 <word> --G2 <word>`, `verify-cell`, `verify-words`, `chain-survey`, `chain-step`; about 80 min for the identity octaves `L = 3..24` on 10 cores, with a per-level cache of up to 16 GB (`TORUS_TUBE_CACHE`) | `torus_tube_identity_L*.json`, `torus_tube_{arith,axis,genuine}_t*_L*.json`, `torus_tube_validation*.json`, `torus_tube_chain_*.json`, logs `*_log.txt` |
+| Sec. S1, "Larger T-counts" (near-onset scan with shifted grids to `tau = 85`, least-norm orbits to `t = 300`, algebraic families `Z^g - 1`) | `research/conj1_c/` (`c_survey.py`, `c_sample.py`, `c_search.py`, `c_orbit.py`; copy `scripts/torus_tube_enum.py` next to them; run on a server, see its README) | `research/conj1_c/*.jsonl`, `c_search.log` |
 | Sec. IV, Sec. S1, the non-dyadic HT-axis step (69 words at `eps = 0.0265`, `Q = 29`, `c >= 119.6`) | `ht_axis_step.py` | `ht_axis_step_output.txt` |
-| Sec. S4, all constants (Thm. S3, Cor. S2/S3, Prop. S2) | `mixing_bounds.py` | `mixing_bounds_output.txt` |
-| Sec. S4, Table S3, single-word `gridsynth` means at the mixing accuracies `d_proj <= sqrt(eps/2), sqrt(eps/4), sqrt(eps/10)` | `run_mixed_achievable.py --u-file data/u_20000.txt` (log in `mixed_achievable_log.txt`) | `u_20000.txt`, `mixed_cache.json`, `mixed_achievable_results.json` |
-| Lemma 8 and its `tau_0 >= 1` hypothesis | `check_lem_cost.py` | — (stdout) |
+| Sec. S4, all constants (Thm. S3, Cor. S2, Prop. S2) | `mixing_bounds.py` | `mixing_bounds_output.txt` |
+| Sec. S4, Table S4, single-word `gridsynth` means at the mixing accuracies `d_proj <= sqrt(eps/2), sqrt(eps/4), sqrt(eps/10)` | `run_mixed_achievable.py --u-file data/u_20000.txt` (log in `mixed_achievable_log.txt`) | `u_20000.txt`, `mixed_cache.json`, `mixed_achievable_results.json` |
 | Base enumeration (Matsumoto–Amano normal forms, resumable) | `cd data && ../.venv/bin/python ../scripts/enum2.py 0 22` | `enum_res2.pkl` |
 | Thm. 9/10 (elementary tube bound, rate 11/5; proof in App. G): exact rational certificate | `research/cert/certificate.py 9/5` | `research/cert/certificate_output.txt` |
 | Rate 2.23 with optimised box shape (remark after Thm. 10) | `research/cert/certificate_223.py 179/100 179/100 737/500 400/223` | `research/cert/certificate_223_output.txt` |
@@ -93,8 +94,8 @@ Cheap (seconds to a couple of minutes, all from cached data):
 .venv/bin/python scripts/thm_numbers.py      # Table I
 .venv/bin/python scripts/mixing_bounds.py    # every constant of Sec. S4
 .venv/bin/python scripts/scan2_report.py     # every count in the axis-coset paragraph
-.venv/bin/python scripts/astra1.py           # the 232-word step forcing c >= 163.9
-.venv/bin/python scripts/check_lem_cost.py   # Lemma 8 random-instance check
+.venv/bin/python scripts/astra1.py           # the 232-word step (c >= 163.9 for a fixed-constant bound) at L = 5
+.venv/bin/python scripts/torus_tube_enum.py verify-words --L 21 --Q 2919736 --eps 2.447978e-07 --tau 47   # the 5384-word cell (c >= 626.3 for a fixed-constant bound, ~20 s)
 .venv/bin/python scripts/make_fig2.py        # Fig. 3
 ```
 
@@ -124,7 +125,6 @@ they are byte-identical too):
 - The 20 000 grid angles of Fig. 3(b) and of the mixing measurement:
   `random.Random(20260903).randrange(7853981633)`, stored as `data/u_20000.txt`.
 - `gridsynth_run.py`: `--seed 20260903` by default.
-- `check_lem_cost.py`: `random.seed(916)`.
 
 Two places where floating point used to decide a discrete outcome are now made exact:
 `lowcost_counts.py` re-evaluates every word whose distance is within `1e-9` of `eps` with

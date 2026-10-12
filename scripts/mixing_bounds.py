@@ -7,8 +7,8 @@ Part A: randomized checks of the three elementary inequalities used in
 Part B: evaluation of the constants of Theorem S3 (rate one and rate two under
         mixing) at several accuracies, S = 0, delta = 0, and the accuracy at
         which each bound stops being vacuous.
-Part C: Corollary S3 under Conjecture 1 with (c0, c1, c) = (8, 2, 256), the value the paper assumes.
-Part D: Proposition S3.  Part E: Lemma S4.  Part F: the achievable entries of Table S3.
+Part D: Proposition S3.  Part F: the achievable entries of Table S4.
+(Corollary S3, rate three under Conjecture 1, has no explicit constants; Parts C and E of earlier versions are gone.)
 
 No external data; runs in a few seconds with numpy only.
 """
@@ -195,7 +195,7 @@ for name, key, rad in [("rate one (Thm S3(a))", "thm8a", RADIUS_FREE), ("rate tw
     print(f"{name}: first positive at L = {onset}")
 
 # comparison with the deterministic CW bounds at the same accuracy (Table I of the paper)
-print("\nDeterministic CW reference at eps=1e-10 (paper): Thm1 21.75, Thm3 25.72 (37.40 in the finite form of Cor 4), Thm8 51.3 (c=256), achievable 102.32 (shares at d_proj <= eps/2; T per coordinate per round)")
+print("\nDeterministic CW reference at eps=1e-10 (paper): Thm1 21.75, Thm3 25.72 (37.40 in the finite form of Cor 4), achievable 102.32 (shares at d_proj <= eps/2; T per coordinate per round)")
 n = numbers(1e-10)
 print(f"Mixed model at eps=1e-10, gamma=1/4: coarse bits {n['bits1']:.2f}, ThmS3(a) {n['thm8a']:.2f}, ThmS3(b) {n['thm8b']:.2f} (vacuous)")
 
@@ -210,51 +210,6 @@ for g in [0.05, 0.1, 0.25, 0.5]:
     n = numbers(2.0 ** -120, gamma=g)
     print(f"  gamma={g}: coarse bits {n['bits2']:.2f}, A2'={n['A2p']:.2f}, bound {n['thm8b']:.2f}")
 
-# ---------------------------------------------------------------- Part C
-print("\n=== Part C: Corollary S3 (rate three and quantization under mixing, given Conjecture 1) ===")
-c0, c1, c = 8.0, 2.0, 256.0         # constants of Conjecture 1 as assumed in the paper (Table I, Theorem 8)
-c0p, c1p, cp = 9 * c0, 9 * c1, 36 * c   # after the nine-grid cover of Lemma S4
-
-def cor6(eps, gamma=0.25, nf=0.0, S=0.0, radius=RADIUS_FREE):
-    n = numbers(eps, gamma=gamma, nf=nf, radius=radius)
-    L = n['L']; Q = n['Q']; K = n['k']
-    eta = np.sqrt(eps / gamma)
-    eps_t = radius * eta                      # tube radius of Corollary S3 (frame-free unless radius=RADIUS_SUPP)
-    assert eps_t <= 2 ** -6, "Corollary S3 needs eps' <= 2^-6"
-    assert eps_t <= (72 * c) ** -0.5, "Corollary S3 needs eps' <= (72c)^(-1/2)"
-    Lp = log2(1 / eps_t)
-    tau0 = int(np.floor(2 * Lp - log2(cp)))
-    N0 = c0p + c1p * tau0 + 1
-    a0 = 1 + log2(N0)
-    b = 2 * Lp - log2(cp) - 1
-    w2 = float(np.floor((2 * Q / np.pi) * np.arcsin(eps_t)))
-    Kp = np.ceil((2 ** K) / (2 * w2 + 1)); kbar = log2(Kp)
-    kappa = 1 + b / kbar
-    D = (n['bits2'] - 1) - nf - S            # per coordinate, delta = 0
-    # (S13): T >= (1-gamma)[kappa (D - a0) - 3 log2(1 + T/((1-gamma)))]  (per coordinate)
-    T = fixpoint(lambda T: (1 - gamma) * (kappa * (D - a0) - 3 * log2(1 + T / (1 - gamma))))
-    frac = max(0.0, (D - a0) / kbar)          # (S14): fraction of coordinates above tau0
-    return dict(L=L, Lp=Lp, tau0=tau0, N0=N0, a0=a0, b=b, kbar=kbar, kappa=kappa, D=D, T=T, frac=frac)
-
-print(f"c = {c:g}.  Theorem S3(b) numbers: FREE = frame-free version (radius 36*sqrt(2)*eta, no support assumption); SUPP = bounded-support version (radius sqrt(2)*eta, n_f=0)")
-print(f"{'L':>6} {'L_tube':>7} {'tau0p':>6} {'a0p':>6} {'kappa':>6} {'D/m':>7} {'(S13) T/m':>10} {'(S14) frac>tau0':>16}")
-for L in [33.219, 45, 60, 80, 120, 200]:
-    r = cor6(2.0 ** -L)
-    print(f"{r['L']:6.1f} {r['Lp']:7.2f} {r['tau0']:6d} {r['a0']:6.2f} {r['kappa']:6.2f} {r['D']:7.2f} {r['T']:10.2f} {r['frac']:16.3f}")
-Ls = np.arange(30, 400)
-onset = next((L for L in Ls if cor6(2.0 ** -float(L))['T'] > 0), None)
-print(f"(S13) first positive at L = {onset}; at eps=1e-10: tau0' = {cor6(1e-10)['tau0']}, "
-      f"fraction of coordinates that must commit a representative of cost > tau0' >= {cor6(1e-10)['frac']:.3f}")
-onset14 = next((L for L in Ls if cor6(2.0 ** -float(L))['frac'] > 0), None)
-r14 = cor6(2.0 ** -float(onset14))
-print(f"(S14) first positive at L = {onset14}: fraction > tau0' = {r14['tau0']} is {r14['frac']:.3f}")
-rs = cor6(1e-10, radius=RADIUS_SUPP)
-print(f"bounded supports (radius sqrt(2)*eta) at eps=1e-10: L_tube = {rs['Lp']:.2f}, tau0' = {rs['tau0']}, "
-      f"(S13) T/m = {rs['T']:.2f}, (S14) fraction > tau0' = {rs['frac']:.3f}")
-for L in [400, 800, 1000]:
-    r = cor6(2.0 ** -L)
-    print(f"L={L}: kappa'={r['kappa']:.3f}, (S13)/L = {r['T']/L:.3f}  (-> 1.5(1-gamma) = {1.5*(1-0.25)})")
-
 # ---------------------------------------------------------------- Part D
 print("\n=== Part D: Proposition S3 (measurement-adaptive protocols on n qubits, rate 1/(2n+2)) ===")
 Cn = {1: 24.0, 2: 11520.0}   # |C_n| modulo phase
@@ -268,18 +223,6 @@ for L in [33.219, 60, 120, 200, 400]:
     print(f"L={L:6.1f}: n=2 (one ancilla)  (T+M)/m >= {prop4(2.0**-L):7.2f};   n=1 crude count  T/m >= {prop4(2.0**-L, n=1):7.2f}")
 onset = next((L for L in np.arange(20, 400) if prop4(2.0 ** -float(L)) > 0), None)
 print(f"n=2: first positive at L = {onset}; asymptotic slope (1-gamma)/(2n+2)/2 = {(0.75/6/2):.4f} per L (floor L/16 per share at gamma=1/4)")
-
-# ---------------------------------------------------------------- Part E
-print("\n=== Part E: Lemma S4 (nine shifted grids of modulus Q_{2 eps} cover the tube of radius eps) ===")
-worst = 0.0
-for trial in range(20000):
-    eps = rng.choice([1 / 16, 1 / 32, 1 / 100, 1e-3, 1e-5])
-    Q1 = float(np.floor(np.pi / (2 * np.arcsin(4 * eps))))          # largest Q with sin(pi/2Q) >= 4 eps
-    theta = rng.uniform(0, 2 * np.pi)
-    grid = 2 * np.pi * (np.arange(9 * Q1)) / (9 * Q1)                # nine shifted grids of modulus Q1
-    d = np.min(np.abs((theta - grid + np.pi) % (2 * np.pi) - np.pi))
-    worst = max(worst, 2 * np.sin(d / 4) / eps)                       # dproj(Rz(theta), nearest) / eps
-print(f"max dproj(nearest shifted-grid rotation)/eps = {worst:.4f}  (must be <= 1, so tube radius eps -> grid radius 2 eps)")
 
 # ---------------------------------------------------------------- Part F
 print("\n=== Part F: achievable numbers used in Table S3 (Kliuchnikov et al., Quantum 7, 1208, as quoted in Bothe et al., Eqs. (9),(13)) ===")
