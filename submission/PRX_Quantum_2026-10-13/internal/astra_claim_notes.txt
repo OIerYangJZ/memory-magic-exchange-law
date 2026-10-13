@@ -1,0 +1,38 @@
+INTERNAL EDITORIAL NOTES — not for upload
+Prepared from the current main.tex and supplement.tex, 13 October 2026.
+
+Editorial choice
+Lead with the connection between retained streaming information and arithmetic gate-synthesis cost. Identity cancellation is a physical illustration of irreversible commitment; it is not an independent theorem or a promise problem. Journal fit primarily invokes the connection criterion and secondarily insight. No claim of general compilation optimality or experimental validation is made.
+
+Source anchors (paths relative to memory-magic-exchange-law)
+- main.tex, Introduction, Contributions and prior work; Setting; labels sec:setting, thm:main1: the prior result is an information-bit obstruction; memory is the restart snapshot/deferred control state.
+- main.tex, labels thm:tube, thm:rate2, thm:rate52, thm:clifford, thm:rate3seg: explicit spectral count, determinant improvement, arbitrary-frame rates below 5/2, and rotation-segmented rate 3. Rates refer to zero-failure asymptotics in log accuracy under the canonical sharing and the CW model, with additive allowances. Copy explicitly names zero failure and increasing accuracy.
+- main.tex, labels thm:frontier, conj:equid, thm:main2: attaining rate 3 uses the grid-mean synthesis hypothesis; rate-3 lower bound for arbitrary frames is conditional on equidistribution.
+- main.tex, label cor:identity and following paragraph: fixed aggregate, including identity, has the same expected committed cost for a universally correct compiler. Advance identity promise invalidates that conclusion.
+- main.tex, Setting, Process and committed magic: irrevocable T records count consumed magic only if executed by the next cut.
+- main.tex, label cor:finite; sec:num; Table tab:numbers: 37.40 lower and 102.32 sampled achievable T gates per coordinate per pre-final round at epsilon=1e-10, zero snapshot; the latter uses epsilon/2 per share for two rounds. These do not establish a finite-accuracy optimum.
+- main.tex, sec:models; supplement.tex, prop:batch: ancillary batching includes clean ancillary workspace, catalytic phase-gradient preparation, measurement-based uncomputation, and sufficient coordinate count. It changes the coordinatewise model and removes the constant asymptotic rate; copy does not claim zero quantum cost.
+- supplement.tex, sec:numsupp: enumeration supports the conjecture over tested frames and sizes but does not prove it.
+- main.tex, bibliography Paper1: exact earlier title, author list and arXiv:2609.29210.
+- main.tex, acknowledgments and Author contributions: current AI disclosure and contribution assignments were read. These are author assertions, not facts independently validated by this writing agent.
+- main.tex, Data availability: says updated code/data/certificates WILL be made available at the named GitHub repository. Drafts deliberately do not assert that the release is already public or complete.
+
+Detected manuscript alignment issue
+The current abstract says O(log L) bits below a fee of 2L-O(1). Theorem thm:main2 instead states for every fixed nu in (0,2), tau_nu=floor((2-nu)L) and a_nu=2+psi(tau_nu)=o(L). Drafts omit the stronger obsolete structural claim. Root should flag this for author correction before upload; source was not edited.
+The abstract also says probabilistic mixing 'halves the law'. The main text says quantities linear in L are halved without changing the rate, and supplement sec:mixing gives model-dependent channel statements. Drafts omit this compressed phrase.
+
+Author facts / portal declarations still requiring author attestation
+Primary contact/signatory and affiliations were provided by the user: Xiu-Hao Deng, dengxiuhao@iqasz.cn; Shenzhen International Quantum Academy; Shenzhen Branch, Hefei National Laboratory.
+Yangyang Li remains co-corresponding in manuscript metadata.
+User's '没有' is treated as first journal submission. No preferred/excluded referee names were supplied.
+No assertion is made that all coauthors authorize this particular submission or that the work is currently under exclusive journal consideration. Those declarations must be confirmed by the submitting author if the portal asks.
+Earlier preprint's journal status is not known; the relationship statement makes no publication-status or joint-submission claim.
+Current-manuscript arXiv:2609.37368 was supplied by the coordinating agent.
+No source manuscripts, README, source snapshot, or external polisher were modified/called.
+
+Packaging
+popular_summary.txt is the nontechnical PRX Quantum popular summary; it has no embedded heading.
+author_summary_optional.txt is a distinct optional press/Physics summary.
+journal_fit_100_words.txt, novelty_100_words.txt and highlights_optional.txt are convenience drafts, not represented as mandatory APS fields.
+Cover-letter text and TeX have matching substantive paragraphs. No bibliography citations are required inside the letter.
+

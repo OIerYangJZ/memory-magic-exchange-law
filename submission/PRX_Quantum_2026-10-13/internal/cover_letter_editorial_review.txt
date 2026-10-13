@@ -1,0 +1,27 @@
+Cover letter 编辑视角修订记录
+日期：2026-10-13
+
+结论
+旧稿的技术内容基本准确，但 499 词中方法、数值和限定条件的比例偏高。编辑需要先判断核心问题、实质新意、期刊适配性，以及与相关稿件的区别。新版按这一顺序组织，全文 355 词（含抬头和签名），11 pt，一页。
+
+主要修改
+1. 提前说明物理问题：在完整输入到达前作出不可撤回的编译决定，即使最终操作为 identity，也可能已经产生 committed T cost。同时保留 universally correct compiler 和早期执行接口这两个必要条件。
+2. 将新贡献集中为“用新的 Clifford+T 算术计数，把流式信息约束转化为门数下界”。保留一般过程趋近 5/2、旋转分段过程趋近 3 的渐近结果，以及零失败和次主导修正的范围。
+3. 删去 37.40 / 102.32 的案例比较、谱方法 square-root barrier 和构造细节。它们适合在正文评估，放在信中会分散初筛注意力。
+4. 期刊适配理由聚焦 PRX Quantum 的 connection / insight：跨轮次保留的编译状态进入容错资源计量。辅助量子资源与 batching 改变结论的边界作为结果的解释价值呈现。
+5. 将 related preprint 的区别写清楚：较早工作给出信息比特层面的阻碍；本稿的新算术计数导出更强的门数界，并分析合成模型的影响。保留 arXiv 编号和自包含性说明。
+6. 保留首次期刊投稿、当前 preprint、四位作者和联系邮箱。一般过程的系数 3 仍明确依赖等分布猜想；信中不再讨论匹配上界，因此没有省略该上界假设后宣称最优性。
+
+文件
+submission_forms/cover_letter.txt：在线系统粘贴稿
+source/cover_letter/cover_letter.tex：对应源文件
+upload/cover_letter.pdf：投稿 PDF
+旧稿及差异：PROJECT_ROOT/reviews/2026-10-13/cover-letter-editorial-review/
+
+核对依据
+投稿副本 main.tex：Introduction、Setting、Theorems rate52 / rate3seg、identity corollary、model-dependence discussion。
+https://journals.aps.org/prxquantum/about
+https://journals.aps.org/prxquantum/authors
+
+验证
+重新编译并检查一页 PDF；无 overfull box 或未解析引用。纯文本与 PDF 作规范化内容核对。投稿目录中的校验清单与完整 ZIP 随新版同步。

@@ -1,0 +1,46 @@
+INTERNAL AUTHOR ACTION NOTE — abstract alignment candidates
+13 October 2026. Source paths below are relative to memory-magic-exchange-law.
+No manuscript edits made. This is a conservative summary-alignment check, not an independent proof audit.
+
+1. Exact replacement for the conditional structural sentence in the abstract
+
+Location: main.tex:64 (the abstract is one long source line).
+
+CURRENT:
+Under an equidistribution conjecture supported by exhaustive enumeration to $T$-count $22$, the lower bound increases to $\alpha=3$ for every process, and a committed word carries $O(\log L)$ bits about its coordinate unless it costs a full rotation, $2L-O(1)$ gates.
+
+PROPOSED:
+Under an equidistribution conjecture supported by exhaustive enumeration to $T$-count $22$, the asymptotic lower bound increases to $\alpha=3$ for every process in this model; for every fixed $\nu\in(0,2)$, a committed word of $T$-count at most $\lfloor(2-\nu)L\rfloor$ carries only $o(L)$ bits about its coordinate.
+
+Source: main.tex:245–251, Conjecture conj:equid, assumes only psi(tau)=o(tau); main.tex:254–264, Theorem thm:main2 and its explanation, define tau_nu=floor((2-nu)L), a_nu=2+psi(tau_nu)=o(L). Appendix discussion main.tex:1244 explicitly gives the same threshold and rejects a claim that every coordinate receiving a T gate pays 2L gates.
+
+Reason: psi=o(tau) does not imply psi=O(log tau). A fixed-nu threshold does not supply a uniform 2L-O(1) threshold. The replacement conservatively summarizes the stated result and retains its conjectural, asymptotic and model-specific scope. Information is understood in the conditional streaming-information setting used by the theorem, not as unrestricted information in the physical gate record. It asserts neither a finite-accuracy optimum nor a universally optimal whole-coordinate schedule.
+
+2. Exact replacement for the abstract mixing sentence
+
+Location: main.tex:64.
+
+CURRENT:
+Probabilistic mixing halves the law without eliminating it.
+
+PROPOSED:
+For independently sampled mixed-unitary coordinatewise programs with per-coordinate diamond error at most $2\varepsilon$, the chargeable information is asymptotically halved, while a zero-failure process with no retained snapshot still requires $L-O(\log L)$ expected $T$ gates per coordinate per pre-final round.
+
+Source: supplement.tex:323–342, Definition def:mixed and access-model remarks, specify finitely supported distributions over ancilla-free single-qubit Clifford+T words, independent sampling, per-coordinate diamond norm at most 2 epsilon, and expected executed T-count. supplement.tex:360–387, Theorem thm:mixing and following specialization, give coarse information k_gamma and k'_gamma equal to L/2 up to subleading terms and the zero-failure lower bound at gamma=1/L. The canonical sharing and tuned family remain the manuscript's standing setting.
+
+Reason: this states a specific unconditional consequence of the supplement's model, rather than claiming that every bound, every exchange slope, or an entire finite-accuracy frontier is divided by two. The remaining coarse bits still incur a cost. The result does not cover signed quasi-probability estimators, shared uncharged execution seeds, arbitrary adaptive protocols, or unrestricted channel models. The wording introduces no new mathematical claim and is more conservative than the current compressed sentence.
+
+3. Search of Introduction and Discussion, with related scope checks
+
+- main.tex:85 (Introduction): already uses o(L), not O(log L), for the conditional structural result. The phrase "unless it costs nearly a full rotation" is informal and may be replaced by "when its T-count is at most floor((2-nu)L) for any fixed nu in (0,2)" if explicit uniformity is desired. There is no identical stale O(log L)/2L-O(1) pair here.
+- main.tex:85 (Introduction): "probabilistic mixing halves every quantity linear in L without changing the rate" is too compressed to identify the information unit and scope. Suggested conservative clause: "independently sampled mixed-unitary synthesis halves the leading chargeable information while preserving a nonzero cost per coarse bit". Do not infer that the achieved and lower-bound frontiers have the same slope as functions of S.
+- main.tex:319 (Discussion): O(log L) appears as the additive allowance for rates 2 and 5/2, alongside O(L/log L) for the rotation-segmented rate 3. These are different claims and were not identified as stale by this summary-alignment check.
+- main.tex:325 (Discussion): the deterministic structural statement already uses o(L), with the same informal "nearly a full rotation" wording. The explicit fixed-nu wording from item 1 can replace that informal clause without strengthening the result.
+- main.tex:325 (Discussion): the low-bit mixing statement includes its logarithmic correction; the following "charges in units of whole rotations" is qualitative. The paragraph explicitly leaves universal whole-coordinate optimality open. No identical abstract O(log L)/2L-O(1) pair occurs.
+- main.tex:311 (model-dependence paragraph, outside Introduction/Discussion): the conditional mixed fee is stated as L-O(1). This also merits author alignment: supplement.tex:455–471 gives the fixed-nu threshold floor((2-nu)L'), with L'=L/2-(1/2)log_2(1/gamma)-5.67, and describes the fee as (1-o(1))L. A conservative replacement for "with fee L-O(1)" is "with the fixed-nu commitment threshold of Corollary S:cor:mixq". In actual LaTeX: "with the fixed-$\nu$ commitment threshold of Corollary~\ref{S:cor:mixq}".
+- supplement.tex:455–471 explicitly says the conditional mixed lower bound and mixed passthrough construction match in leading term only at S=0; they have different dependence on S and cannot be combined into one exchange rate away from S=0. This is why the abstract replacement does not claim a halved full frontier.
+- main.tex:1246 gives a genuine 2L-O(1) entry fee specifically at the identity coset, from an unconditional arithmetic lemma. That restricted claim should not be weakened merely to match the arbitrary-frame conjectural statement.
+
+Disposition
+These proposals reconcile short summaries with the current theorem statements; they do not alter proofs, add a conjecture, or independently validate the mathematics. Author review is required before adopting source changes. The packaged current manuscript and its source snapshot are unchanged.
+

@@ -1,0 +1,92 @@
+{
+  "prepared_on": "2026-10-13",
+  "journal": "PRX Quantum",
+  "article_type": "Research Article",
+  "title": "A Memory?Magic Exchange Law in Streaming Clifford+T Compilation",
+  "abstract_file": "submission_forms/abstract_latex.txt",
+  "primary_contact": {
+    "name": "Xiu-Hao Deng",
+    "email": "dengxiuhao@iqasz.cn",
+    "orcid": "0000-0003-0105-9074",
+    "status": "author-confirmed"
+  },
+  "authors": [
+    {
+      "given_name": "Jinze",
+      "family_name": "Yang",
+      "email": null,
+      "orcid": null,
+      "affiliations": [
+        "School of Physics, Xidian University, Xi'an 710071, China"
+      ]
+    },
+    {
+      "given_name": "Haotong",
+      "family_name": "Luan",
+      "email": null,
+      "orcid": null,
+      "affiliations": [
+        "Future Technology School, Shenzhen Technology University, Shenzhen 518118, China"
+      ]
+    },
+    {
+      "given_name": "Yangyang",
+      "family_name": "Li",
+      "email": "yyli@xidian.edu.cn",
+      "orcid": null,
+      "manuscript_contact_author": true,
+      "affiliations": [
+        "Key Laboratory of Intelligent Perception and Image Understanding of Ministry of Education of China, Collaborative Innovation Center of Quantum Information of Shaanxi Province, Institute of Interdisciplinary Quantum Science and Technology (IIQST), School of Artificial Intelligence, Xidian University, Xi'an 710071, China"
+      ]
+    },
+    {
+      "given_name": "Xiu-Hao",
+      "family_name": "Deng",
+      "email": "dengxiuhao@iqasz.cn",
+      "orcid": "0000-0003-0105-9074",
+      "aps_corresponding_author": true,
+      "affiliations": [
+        "Shenzhen International Quantum Academy, Shenzhen 518048, China",
+        "Shenzhen Branch, Hefei National Laboratory, Shenzhen, 518048, China"
+      ]
+    }
+  ],
+  "previous_journal_submission": false,
+  "preprint": "https://arxiv.org/abs/2609.37368",
+  "related_preprint": "https://arxiv.org/abs/2609.29210",
+  "preprint_metadata_note": "Public v2 has three authors; upload the prepared local four-author PDF.",
+  "related_preprint_journal_status": null,
+  "suggested_referees": [],
+  "excluded_referees": [],
+  "competing_interests": {
+    "candidate": "The authors declare no competing interests.",
+    "status": "for submitting-author confirmation"
+  },
+  "repository": "https://github.com/OIerYangJZ/memory-magic-exchange-law",
+  "repository_release_status": "updated artifacts promised; release not verified",
+  "data_availability": "Updated code, numerical data, and computational certificates supporting this work will be made available at https://github.com/OIerYangJZ/memory-magic-exchange-law.",
+  "author_contributions": "J.Y. developed the theory and proofs, implemented the enumeration, synthesis and certificate code, and performed the numerical computations and analyses. Y.L. and X.-H.D. supervised the research. Y.L. reviewed and revised the manuscript, and provided project administration and funding support. H.L. contributed to data visualization and helped compile the literature and organize the numerical data. X.-H.D. independently validated the theoretical derivations, numerical results, and computational artifacts. All authors contributed to writing the manuscript, discussed the results, and approved the final version.",
+  "ai_use_disclosure": "Generative AI tools assisted with manuscript preparation, literature discovery, code and repository maintenance, and consistency checks. The authors independently reviewed the generated text, citations, code, and numerical claims and take full responsibility for this work. AI output was not used as a scientific source or as independent proof verification.",
+  "drafting_model": "gpt-6-astra",
+  "source_snapshot": {
+    "original_project": "../../..",
+    "submission_tex": "source/manuscript/main.tex",
+    "changes": "internal/manuscript_submission_changes.diff",
+    "root_main_tex_unchanged": true
+  },
+  "missing_author_fields": [
+    "Jinze Yang email",
+    "Haotong Luan email",
+    "other-author ORCID IDs (recommended)"
+  ],
+  "funding_file": "submission_forms/funding.txt",
+  "author_actions_file": "AUTHOR_ACTIONS.txt",
+  "cover_letter_editorial_revision": {
+    "date": "2026-10-13",
+    "reviewer": "Codex",
+    "basis": "PRX Quantum editorial criteria and current submission manuscript",
+    "word_count": 355,
+    "pdf_pages": 1,
+    "review_file": "internal/cover_letter_editorial_review.txt"
+  }
+}

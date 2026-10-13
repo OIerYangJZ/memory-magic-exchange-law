@@ -1,0 +1,27 @@
+投稿副本修改记录 — 2026-10-13
+
+基准：项目根目录 main.tex / supplement.tex。
+投稿源文件：source/manuscript/main.tex / supplement.tex。
+项目根目录源文件保持本次整理开始时的内容；精确差异保存于 manuscript_submission_changes.diff。
+
+1. 补充 bibliography（51 → 56 条）
+RennerWolf：信息协调与隐私放大中的 smooth Renyi entropy。
+TomamichelHayashi：有限块长量子任务信息量。
+Babbush：linear-T electronic-spectrum encoding / unary-iteration lookup。
+Sanders：fault-tolerant heuristics / looked-up-angle phase gradients。
+Watrous：The Theory of Quantum Information。
+以上均已被原 Supplemental Material 引用；APS 要求补充材料引用的文献也列在主稿中。沿用原补充材料的文献信息，Watrous 在主稿按书籍条目列出；不把引用定理编号写成书名的一部分。
+
+2. 摘要中的条件结构表述
+将 O(log L) 和统一 2L-O(1) 门槛改为：固定 nu in (0,2)，T-count <= floor((2-nu)L) 的 committed word 对坐标携带 o(L) 信息。依据是 Conjecture equid 的 psi=o(tau) 和 Theorem main2 的 a_nu=o(L)。保留 conjectural、asymptotic 和 coordinatewise-model 范围。
+
+3. 混合模型简写
+摘要与引言改为：独立 mixed-unitary coordinatewise synthesis 将主要 chargeable information 渐近减半，仍有非零 coarse-bit 成本。
+模型讨论的 L-O(1) fee 改为指向 Corollary S:cor:mixq 的固定 nu threshold；说明混合构造只在 S=0 匹配 leading term。
+不把整个有限精度 frontier 或一般模型的所有 slope 宣称为减半。
+
+验证
+对 main.tex 中 theorem、lemma、proposition、corollary、definition、proof 环境逐块比较，内容全部相同。Supplemental Material 源文件与项目根目录字节相同。作者、基金、DAS 和 AI 声明未作实质改动。abstract_latex.txt 从投稿副本直接提取。
+
+Astra 的 abstract_alignment_candidate.txt 和 astra_claim_notes.txt 保存起草时对基准稿的诊断；其中“未改稿件”描述的是 Astra 起草阶段。本记录和 diff 说明随后对投稿副本所作的修改。
+

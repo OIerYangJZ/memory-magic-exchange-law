@@ -1,0 +1,22 @@
+Suggested subject classification
+
+Discipline: Quantum Information, Science & Technology
+Research character: theoretical; computational numerical evidence
+
+Recommended concepts, verified as labels in the official PhySH vocabulary:
+Primary: Quantum computation
+Additional: Quantum information theory
+Additional: Quantum algorithms
+
+Select the labels in the live submission widget and mark Quantum computation with the primary-concept star. Use the closest applicable narrower term offered by that widget if appropriate.
+
+Free-text keywords, if a separate field is offered:
+quantum compilation; Clifford+T synthesis; magic states; streaming algorithms; information-theoretic lower bounds; fault-tolerant quantum computing
+
+The free-text keywords are manuscript descriptors; they are not all asserted to be formal PhySH labels.
+
+Verified 2026-10-13:
+https://journals.aps.org/authors/physh
+https://physh.org/browse
+https://raw.githubusercontent.com/physh-org/PhySH/refs/heads/master/physh.ttl
+

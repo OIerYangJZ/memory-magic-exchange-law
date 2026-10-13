@@ -1,0 +1,38 @@
+{
+  "snapshot_date": "2026-10-13",
+  "original_project": "../../..",
+  "input_sources": {
+    "main.tex": {
+      "sha256": "7dfd1f3c82c41d23372d12074c2116be568b44b5cf14b2176cc6f73abeb58fbe",
+      "bytes": 189037
+    },
+    "supplement.tex": {
+      "sha256": "f7e1652a3ab7d457bc40bcd5b7c6fcd5195e8b4bda21dca523546ceeb71e600b",
+      "bytes": 101803
+    },
+    "fig0_schematic.pdf": {
+      "sha256": "b17674ef0aed5996593a786ad312009d4837ef71e69578838e2319678e9dde83",
+      "bytes": 362733
+    },
+    "fig1_tube_counts.png": {
+      "sha256": "880d96b2397e441d7dfb2362d66cd214d2868ddab02480d281f93d21333bd218",
+      "bytes": 119866
+    },
+    "fig2_frontier_twopanel.png": {
+      "sha256": "b1e33f6444fbbe92785d8139e4bef0c472b6b4bd7e4192975c6f6f6ce7538c3e",
+      "bytes": 284479
+    },
+    "main.aux": {
+      "sha256": "c754d393e54fe11aba54dedfa61c2e0ed230bdf30e10fdb62cef6f31d1149784",
+      "bytes": 28289
+    },
+    "supplement.aux": {
+      "sha256": "7e30f759c1e2c55fe2ebc50e9ae3ca23e11b7121dbd9ecf365a824f1df8b4450",
+      "bytes": 10190
+    }
+  },
+  "bootstrap_auxiliary_files": [
+    "main.aux",
+    "supplement.aux"
+  ]
+}

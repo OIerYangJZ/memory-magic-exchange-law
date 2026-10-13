@@ -1,0 +1,39 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{lmodern}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\begin{document}
+\begin{flushright}
+13 October 2026
+\end{flushright}
+Editors, \textit{PRX Quantum}
+
+Dear Editors,
+
+Please consider our manuscript, ``A Memory--Magic Exchange Law in Streaming Clifford+$T$ Compilation,'' for publication as a Research Article in PRX Quantum.
+
+When rotation angles arrive in pieces, the choice of when to synthesize them can change the magic-state cost. We prove lower bounds on gates committed before all pieces are known, including for streams whose final operation is the identity. This conclusion concerns a compiler that must work for every allowed input, without an advance cancellation promise. Committed $T$ gates correspond to consumed magic states when instructions execute before the next input round.
+
+The central advance is a quantitative connection between retained classical information and committed quantum gates. In an ancilla-free model that synthesizes independent commuting rotations separately, new counts of Clifford+$T$ sequences near rotation cosets convert an information constraint into a gate-cost constraint. For zero-failure processes, the asymptotic lower bounds approach $5/2$ $T$ gates per bit of information deficit, and three for processes whose committed segments approximate Clifford-framed rotations, up to subleading per-coordinate corrections. We also obtain explicit finite-accuracy bounds. Extending the rate-three bound to arbitrary frames remains conditional on an equidistribution conjecture.
+
+Our principal case for PRX Quantum is the connection between streaming information theory and arithmetic gate synthesis, and the insight it provides into fault-tolerant resource accounting. The memory variable measures compiler state retained across input rounds; the bounds quantify the quantum cost of limiting that deferral. A construction using clean ancillas and catalytic batching removes the constant exchange rate by processing coordinates jointly. This identifies a boundary relevant to choosing compilation interfaces and synthesis resources.
+
+Our related preprint (arXiv:2609.29210) established the bit-level information obstruction. The present manuscript derives the stronger gate-level bounds through new arithmetic counting results and establishes their dependence on the synthesis model. The required baseline results are restated and proved so that this paper is self-contained.
+
+This is the manuscript's first journal submission. A preprint is available as arXiv:2609.37368.
+
+Thank you for considering our manuscript.
+
+Sincerely,
+
+\textbf{Xiu-Hao Deng}\\
+On behalf of Jinze Yang, Haotong Luan, Yangyang Li, and Xiu-Hao Deng\\
+Shenzhen International Quantum Academy\\
+Shenzhen Branch, Hefei National Laboratory\\
+\href{mailto:dengxiuhao@iqasz.cn}{dengxiuhao@iqasz.cn}
+\end{document}
+

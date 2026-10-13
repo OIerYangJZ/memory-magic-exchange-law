@@ -1,0 +1,16 @@
+Candidate statements: use after verification by the submitting author
+
+Competing interests
+The authors declare no competing interests.
+
+Author approval and exclusive consideration
+All authors have approved this submission to PRX Quantum. The manuscript is not under consideration by another journal.
+
+Authorship and responsibility
+The corresponding author submits this manuscript on behalf of all listed authors and accepts responsibility for communications during peer review.
+
+AI assistance
+Use ai_use_disclosure.txt for the disclosure that appears in the manuscript. The submission materials in this directory were also drafted with assistance from gpt-6-astra and reviewed against the source manuscript.
+
+No previous journal submission was confirmed by the author. The other statements above are prepared for final certification and have not been independently attested by all coauthors in this session.
+

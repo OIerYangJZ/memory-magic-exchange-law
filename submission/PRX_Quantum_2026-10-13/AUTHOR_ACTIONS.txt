@@ -1,0 +1,16 @@
+提交前作者事项 — 2026-10-13
+
+已确认：Xiu-Hao Deng 为主要联系作者；ORCID 0000-0003-0105-9074；本稿没有既往期刊投稿记录。Yangyang Li 仍为稿件中的共同通讯作者。
+
+1. 补充 Jinze Yang 和 Haotong Luan 的邮箱。其他作者 ORCID 未提供，可由本人关联；联系作者需在 APS 账户完成 ORCID 认证，文本记录不代替认证。
+
+2. 核对投稿副本的保守校正：摘要的 O(log L) / 2L-O(1) 已改为正文支持的固定 nu 阈值 / o(L)；混合模型摘要、引言简写及费用门槛也已收紧。见 internal/CHANGES.txt、manuscript_submission_changes.diff 及 Astra 的 abstract_alignment_candidate.txt。数学证明未改，本次只对齐已陈述定理。
+
+3. 登记 arXiv:2609.37368 时上传本地 PDF。公开 v2 列 Jinze Yang、Yangyang Li、Xiu-Hao Deng；本地稿件另有 Haotong Luan。以后更新 preprint 时同步作者信息和正文。
+
+4. 由联系作者完成系统中的全体作者授权、专属投稿、competing interests 确认。英文候选声明已备好；“此前没有投稿”不能自动代替这些声明。未提供推荐/排除审稿人名单，可选字段可留空。
+
+5. 按当前 future-tense DAS 完成 GitHub 更新。稿件写明 updated code/data/certificates will be made available。公开后如有固定版本或归档标识，再同步稿件和系统 DAS。
+
+6. 若系统询问 related manuscript 的处理状态，补充 arXiv:2609.29210 的期刊状态；目前只陈述学术关系。版面费付款方、机构协议或减免由作者在实际系统选择。
+

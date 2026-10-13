@@ -1,0 +1,86 @@
+{
+  "verified_on": "2026-10-13",
+  "checks_passed": true,
+  "bibliography": {
+    "main_entries": 56,
+    "supplement_entries": 15,
+    "supplement_refs_present_in_main": true
+  },
+  "word_counts": {
+    "abstract_latex.txt": 316,
+    "ai_use_disclosure.txt": 49,
+    "author_contributions.txt": 80,
+    "author_summary_optional.txt": 214,
+    "authors_and_affiliations.txt": 205,
+    "cover_letter.txt": 355,
+    "data_availability.txt": 16,
+    "declarations_for_author_confirmation.txt": 124,
+    "funding.txt": 83,
+    "highlights_optional.txt": 35,
+    "journal_fit_100_words.txt": 94,
+    "keywords_and_physh.txt": 106,
+    "novelty_100_words.txt": 89,
+    "popular_summary.txt": 157,
+    "previous_submission_statement.txt": 16,
+    "related_work_statement.txt": 104,
+    "title.txt": 8
+  },
+  "pdfs": {
+    "main": {
+      "pages": 30,
+      "bytes": 1398347,
+      "sha256": "aa822311ae960f7027c65a7fa0dc52b31ada489c5b8f200dfca93c4b3e596212",
+      "cross_document_files": [
+        "supplement.pdf"
+      ],
+      "unresolved_references": false,
+      "overfull_boxes": false,
+      "log_warnings": [
+        "Class revtex4-2 Warning: No type size specified, using default 10."
+      ]
+    },
+    "supplement": {
+      "pages": 15,
+      "bytes": 554401,
+      "sha256": "7d6a72cef3a8bb500e26be908bf78c8d4c35471ba77a60b9f2d21abd08cf9d6a",
+      "cross_document_files": [
+        "main.pdf"
+      ],
+      "unresolved_references": false,
+      "overfull_boxes": false,
+      "log_warnings": [
+        "Class revtex4-2 Warning: No type size specified, using default 10.",
+        "LaTeX Warning: A float is stuck (cannot be placed); try class option [floatfix]"
+      ]
+    },
+    "cover_letter": {
+      "pages": 1,
+      "bytes": 80299,
+      "sha256": "70d615f17200dcc04c34b349720246251b94420e7a6b3d315d445a55549b52ec",
+      "cross_document_files": [],
+      "unresolved_references": false,
+      "overfull_boxes": false,
+      "log_warnings": []
+    }
+  },
+  "mathematical_environments_unchanged_from_input": {
+    "theorem": 12,
+    "lemma": 22,
+    "proposition": 3,
+    "corollary": 5,
+    "definition": 2,
+    "proof": 35
+  },
+  "supplement_source_unchanged": true,
+  "project_root_main_source_unchanged": true,
+  "abstract_field_matches_submission_copy": true,
+  "author_actions": "AUTHOR_ACTIONS.txt",
+  "visual_review": {
+    "recorded_for_this_snapshot": "2026-10-13",
+    "overview": "All 30 manuscript pages, 15 supplement pages, and one-page letter rendered and viewed.",
+    "detail": "Cover letter rechecked after editorial revision (355 words, 11 pt); prior manuscript page 1 and page 30 and supplement page 7 detail checks remain applicable.",
+    "result": "No clipping, overlap, missing figures or unresolved visual placeholders observed.",
+    "recheck_after_layout_change": true
+  },
+  "scope": "Build, metadata, claim-summary alignment and packaging checks; no independent proof certification."
+}

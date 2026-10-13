@@ -1,0 +1,39 @@
+Author order (local manuscript)
+
+1. Jinze Yang
+Given name: Jinze
+Family name: Yang
+Email: TO BE PROVIDED
+ORCID: not provided
+Portal institution: Xidian University
+Byline: School of Physics, Xidian University, Xi'an 710071, China.
+
+2. Haotong Luan
+Given name: Haotong
+Family name: Luan
+Email: TO BE PROVIDED
+ORCID: not provided
+Portal institution: Shenzhen Technology University
+Byline: Future Technology School, Shenzhen Technology University, Shenzhen 518118, China.
+
+3. Yangyang Li
+Given name: Yangyang
+Family name: Li
+Email: yyli@xidian.edu.cn
+ORCID: not provided
+Portal institution: Xidian University
+Byline: Key Laboratory of Intelligent Perception and Image Understanding of Ministry of Education of China, Collaborative Innovation Center of Quantum Information of Shaanxi Province, Institute of Interdisciplinary Quantum Science and Technology (IIQST), School of Artificial Intelligence, Xidian University, Xi'an 710071, China.
+Contact author listed in manuscript: yes.
+
+4. Xiu-Hao Deng
+Given name: Xiu-Hao
+Family name: Deng
+Email: dengxiuhao@iqasz.cn
+ORCID: 0000-0003-0105-9074
+ORCID URL: https://orcid.org/0000-0003-0105-9074
+Portal institutions: Shenzhen International Quantum Academy; Hefei National Laboratory (Shenzhen Branch).
+Byline: Shenzhen International Quantum Academy, Shenzhen 518048, China; Shenzhen Branch, Hefei National Laboratory, Shenzhen, 518048, China.
+APS corresponding author managing submission: yes, author-confirmed.
+
+The APS portal tracks institutions separately from detailed byline affiliations. Preserve the full byline in the manuscript and verify the institution matches offered by the portal.
+

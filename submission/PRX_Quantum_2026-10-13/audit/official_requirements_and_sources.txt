@@ -1,0 +1,36 @@
+Requirements checked on 2026-10-13
+
+PRX Quantum author guide
+https://journals.aps.org/prxquantum/authors
+Research Article has no length cap. Cover letter explains context, advances and journal fit. Popular Summary is nontechnical, normally about 150 words, without mathematics. Supplemental references also belong in the main bibliography. The manuscript includes data-availability and substantive AI-use disclosures.
+
+APS web submission guide
+https://journals.aps.org/authors/web-submission-guidelines-physical-review
+Initial submission needs the main PDF and a separate supplemental PDF. Source delivery is deferred until acceptance. The managing corresponding author supplies an ORCID. Check extracted metadata, select PhySH, and supply the Popular Summary (maximum 250 words).
+
+PhySH
+https://journals.aps.org/authors/physh
+https://raw.githubusercontent.com/physh-org/PhySH/refs/heads/master/physh.ttl
+Choose applicable concepts and identify a primary one. The suggested labels were checked against the official vocabulary.
+
+Optional publicity material
+https://journals.aps.org/authors/publicity-outreach-instructions-authors
+A distinct optional press summary can be prepared for consideration after acceptance. It uses a headline and one nontechnical paragraph.
+
+Current preprint
+https://arxiv.org/abs/2609.37368
+Public v2 has three authors; the prepared local manuscript has four. Use local PDFs for this submission.
+
+Related preprint
+https://arxiv.org/abs/2609.29210
+Title and academic relationship checked. Its journal handling status was not supplied.
+
+Primary sources for the five added bibliography entries
+Renner and Wolf: https://crypto.ethz.ch/publications/RenWol05.html
+Tomamichel and Hayashi: https://mhayashi.info/research.html
+Babbush et al.: https://journals.aps.org/prx/abstract/10.1103/PhysRevX.8.041015
+Sanders et al.: https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.1.020312
+Watrous: https://www.cambridge.org/core/books/theory-of-quantum-information/AE4AA5638F808D2CFEB070C55431D897
+
+No third-party journal guide was used as authority for a submission requirement.
+

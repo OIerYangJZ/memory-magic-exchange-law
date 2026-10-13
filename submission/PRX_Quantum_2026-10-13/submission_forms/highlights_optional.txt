@@ -1,0 +1,4 @@
+Streaming information bounds acquire a gate-level cost in ancilla-free coordinatewise synthesis.
+Irrevocable commitments can remain costly even when later phase inputs cancel them.
+Ancillary workspace and batching identify a boundary of the constant-rate exchange law.
+
