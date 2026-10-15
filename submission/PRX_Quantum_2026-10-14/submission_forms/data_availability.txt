@@ -1,1 +1,1 @@
-Updated code, numerical data, and computational certificates supporting this work will be made available at https://github.com/OIerYangJZ/memory-magic-exchange-law.
+Code, numerical data, and computational certificates supporting this work are publicly available at https://github.com/OIerYangJZ/memory-magic-exchange-law-code.

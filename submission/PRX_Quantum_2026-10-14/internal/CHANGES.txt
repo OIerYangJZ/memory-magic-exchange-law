@@ -13,3 +13,5 @@ abstract_alignment_candidate.txt、astra_claim_notes.txt）。
 
 2026-10-15 编译修复（Claude，按核查意见）
 正文删去 \usepackage{array}：它与 REVTeX 4.2 在新版 TeX Live（2026）下冲突，正文无法编译（原 PDF 由 TeX Live 2022 / pdfTeX 1.40.24 生成，未暴露此问题）。结果总表（Table I）改用普通 p{} 列，每格以 \raggedright 起首、\tabularnewline 换行，版面与原表一致。内容、数字、引用未改。主稿与补充材料用 TeX Live 2026 重新编译（31 + 15 页，无未定义引用与 overfull），upload/main.pdf、upload/supplement.pdf、manuscript_source.zip、MANIFEST 与完整 ZIP 均已重建。投稿信未改动。
+
+2026-10-15 数据可用性：代码、数据与证书的公开快照发布于 https://github.com/OIerYangJZ/memory-magic-exchange-law-code（main 分支内容，不含 submission/ 与 arxiv/）。正文 Data availability、data_availability.txt 与 submission_metadata.json 改为现在时并指向该仓库；PDF 与包重建。

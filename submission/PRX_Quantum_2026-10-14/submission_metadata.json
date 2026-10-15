@@ -62,9 +62,9 @@
     "candidate": "The authors declare no competing interests.",
     "status": "for submitting-author confirmation"
   },
-  "repository": "https://github.com/OIerYangJZ/memory-magic-exchange-law",
-  "repository_release_status": "updated artifacts promised; release not verified",
-  "data_availability": "Updated code, numerical data, and computational certificates supporting this work will be made available at https://github.com/OIerYangJZ/memory-magic-exchange-law.",
+  "repository": "https://github.com/OIerYangJZ/memory-magic-exchange-law-code",
+  "repository_release_status": "public snapshot released 2026-10-15",
+  "data_availability": "Code, numerical data, and computational certificates supporting this work are publicly available at https://github.com/OIerYangJZ/memory-magic-exchange-law-code.",
   "author_contributions": "J.Y. developed the theory and proofs, implemented the enumeration, synthesis and certificate code, and performed the numerical computations and analyses. Y.L. and X.-H.D. supervised the research. Y.L. reviewed and revised the manuscript, and provided project administration and funding support. H.L. contributed to data visualization and helped compile the literature and organize the numerical data. X.-H.D. independently validated the theoretical derivations, numerical results, and computational artifacts. All authors contributed to writing the manuscript, discussed the results, and approved the final version.",
   "ai_use_disclosure": "Generative AI tools assisted with manuscript preparation, literature discovery, code and repository maintenance, and consistency checks. The authors independently reviewed the generated text, citations, code, and numerical claims and take full responsibility for this work. AI output was not used as a scientific source or as independent proof verification.",
   "drafting_model": "gpt-6-astra",
