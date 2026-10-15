@@ -1,0 +1,43 @@
+﻿APS 在线系统填报对应表 — 2026-10-14
+
+入口：https://authors.aps.org/Submissions
+新投稿：PRX Quantum / Research Article；普通作者列表。
+联系人：Xiu-Hao Deng；dengxiuhao@iqasz.cn；ORCID 0000-0003-0105-9074。
+
+字段与文件
+Manuscript → upload/main.pdf
+Supplemental Material → upload/supplement.pdf，独立补充文件
+Cover letter / Letter to editors → upload/cover_letter.pdf，或 submission_forms/cover_letter.txt
+Title → submission_forms/title.txt
+Abstract → submission_forms/abstract_latex.txt；纯文本版为 abstract_plain.txt，二者均与当前主稿同步；检查系统预览
+Popular Summary → submission_forms/popular_summary.txt，157 词，无标题或公式
+Editorial Information / suitability → submission_forms/journal_fit_100_words.txt
+单独 novelty 字段若存在 → submission_forms/novelty_100_words.txt
+作者、顺序、邮箱、单位 → submission_forms/authors_and_affiliations.txt 或 submission_metadata.json
+基金 → submission_forms/funding.txt；不推测资助方数据库编号
+Data Availability → submission_forms/data_availability.txt
+Author contributions → submission_forms/author_contributions.txt
+AI use → submission_forms/ai_use_disclosure.txt
+Previous submission / history → submission_forms/previous_submission_statement.txt
+Related manuscripts → submission_forms/related_work_statement.txt
+PhySH / Subject classification → submission_forms/physh.txt；结构化记录为 submission_forms/physh_selection.json
+Free-text keywords（若有）→ submission_forms/keywords_and_physh.txt
+利益冲突、专属投稿、全体作者授权 → submission_forms/declarations_for_author_confirmation.txt，核实后使用
+推荐/排除审稿人 → 未提供名单，可选字段可留空
+
+APS 当前在线指南只要求首轮主稿 PDF 和独立补充 PDF；source/manuscript_source.zip 为后续源文件交付及本地保存准备。实际页面如有其他选项，按页面要求操作。保留 main.pdf / supplement.pdf 文件名可维持两份 PDF 的相互引用链接。
+
+可登记 arXiv:2609.37368，但上传使用本地 PDF；公开 v2 为三位作者，本地稿件为四位作者。较早 related preprint arXiv:2609.29210 的期刊处理状态尚未提供。
+
+PRX Quantum 建议 Popular Summary 约 150 词，APS 在线指南上限为 250 词，本稿为 157 词。author_summary_optional.txt 是另备的非技术宣传稿，录用后如需宣传可使用；它与 Popular Summary 用途不同。highlights_optional.txt、novelty_100_words.txt 为备用文字，未将其列为首轮必填字段。
+
+PhySH 推荐：Quantum circuits（Primary）；Quantum gates；Quantum information theory；Quantum software；Computational complexity。Information theory 为可选第六项。先选择 Quantum Information, Science & Technology 学科并按英文名称搜索；Computational complexity 若未出现，可扩展学科筛选。具体路径和已核实的官方链接见 submission_forms/physh.txt。
+
+最终审核：四位作者和联系人 → PDF 预览 → 摘要及 DAS → PhySH（Quantum circuits 设为 Primary）→ 联系作者完成真实的作者声明及费用/协议选择 → Submit Manuscript。
+
+出处（2026-10-14核对）
+https://journals.aps.org/prxquantum/authors
+https://journals.aps.org/authors/web-submission-guidelines-physical-review
+https://journals.aps.org/authors/physh
+https://journals.aps.org/authors/publicity-outreach-instructions-authors
+

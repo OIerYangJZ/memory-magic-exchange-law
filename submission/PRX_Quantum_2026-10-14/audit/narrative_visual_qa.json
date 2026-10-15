@@ -1,0 +1,41 @@
+{
+  "date": "2026-10-14",
+  "passed": true,
+  "all_pages_rendered": {
+    "main": 31,
+    "supplement": 15
+  },
+  "overview": "All 31 main and 15 supplemental final pages rendered and inspected in six delivery contact sheets. Precision-convention paragraphs, tables, formula and figure checked in detail by GPT-6-astra max.",
+  "detailed_main_pages": [
+    1,
+    2,
+    4,
+    6,
+    8,
+    9,
+    10,
+    11,
+    28
+  ],
+  "detailed_supplement_pages": [
+    4,
+    5,
+    7,
+    8
+  ],
+  "reviewers": [
+    "Codex",
+    "GPT-6-astra (max)"
+  ],
+  "result": "No clipping, overlap, missing figures, missing tables or unresolved placeholders observed.",
+  "known_build_warning": "Pre-existing supplemental REVTeX float-placement warning. The affected table is fully placed and readable.",
+  "pdf_sha256": {
+    "main": "cb8bd6efcfd999c815db1c888881cc0f03041b17670ae9b902ade2bee99bff5d",
+    "supplement": "fe5c05d46560f6136d2d2cc274d91ff19428d10273f8b43f2dd6773b8819bf56"
+  },
+  "final_precision_followup_accepted": true,
+  "final_source_sha256": {
+    "main": "db8c474678b4b1ed25ac898136819a6ef5b8bdba171bdd6d28e4d5aeb748e6d0",
+    "supplement": "babe81824f8ffc6aeebfbeef04fa68b794120ae2e0ec4f4ccd55ecfde1623bb6"
+  }
+}

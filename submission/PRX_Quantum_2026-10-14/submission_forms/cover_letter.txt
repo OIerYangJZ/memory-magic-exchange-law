@@ -1,0 +1,26 @@
+October 14, 2026
+
+Dear Editors of PRX Quantum,
+
+Please consider “A Memory–Magic Exchange Law in Streaming Clifford+T Compilation” for publication as a Research Article in PRX Quantum.
+
+Rotation synthesis is a major source of magic-state cost in fault-tolerant quantum computing. Product-formula simulation and layered circuits motivate a streaming setting in which a rotation angle reaches the compiler in additive pieces. Retaining those pieces requires classical memory; synthesizing them on arrival commits magic states before the full angle is known. We establish a quantitative exchange law between these resources. The bounds hold even when the pieces cancel to the identity, provided the compiler must meet the prescribed accuracy on every valid stream without an advance promise of cancellation. The final target unitary alone therefore does not capture the cost of compilation.
+
+In an ancilla-free model that compiles rotations coordinate by coordinate, we prove an unconditional asymptotic lower bound on the expected commitment cost: 2.5 T gates per bit of phase information not retained. For pipelines that synthesize each incoming piece as a rotation, the rate rises to three. We give a matching construction under an explicit assumption on average single-rotation synthesis cost. Explicit bounds and synthesis benchmarks also quantify the tradeoff at finite accuracy.
+
+The proof rests on new arithmetic counts of low-cost Clifford+T unitaries near prescribed families of rotations. An elementary determinant method overcomes the square-root barrier of the spectral estimate. A sharper count establishes the leading-order lower bound anticipated by Ross and Selinger for almost every z rotation. For typical angles, this rules out lowering the leading cost of ancilla-free single-rotation synthesis below the Ross–Selinger rate.
+
+Probabilistic mixing, with independent sampling for each coordinate, reduces the phase information that must be retained or encoded in committed gates. A nonzero cost remains for each coarse bit not retained in memory. Batching across coordinates with clean ancillas and a catalytic phase-gradient register can remove the constant-rate obstruction.
+
+These results connect streaming information theory, arithmetic gate synthesis, and compiler scheduling, and show how the information available during compilation constrains fault-tolerant resource costs. We believe this connection, together with the independent synthesis bound, will interest the broad readership of PRX Quantum.
+
+This is the manuscript’s first journal submission. An earlier version is available as arXiv:2609.37368; the submitted version will be posted as an update.
+
+Thank you for considering our manuscript.
+
+Sincerely,
+Xiu-Hao Deng
+On behalf of all authors
+Shenzhen International Quantum Academy
+Shenzhen Branch, Hefei National Laboratory
+dengxiuhao@iqasz.cn

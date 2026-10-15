@@ -1,0 +1,14 @@
+Prepared 2026-10-13
+
+Requested writing model: Astra
+Agent model: gpt-6-astra
+Agent role: submission author and conservative summary-alignment reviewer
+
+Astra drafted cover_letter.txt / cover_letter.tex, popular_summary.txt, journal_fit_100_words.txt, novelty_100_words.txt, author_summary_optional.txt, highlights_optional.txt, related_work_statement.txt and the internal claim notes.
+
+Root coordination supplied author-confirmed contact/history/ORCID facts, researched APS guidance, prepared metadata and source files, applied conservative alignment only to the submission copy, and compiled and checked the outputs. The optional press summary was formatted with a headline and a single paragraph; an internal explanatory sentence was removed from the related-work portal text.
+
+These materials use AI assistance. The local checks establish build and packaging consistency; they are not an independent scientific proof certification.
+
+Cover-letter editorial revision, 2026-10-13: at the author's request, Codex reviewed the letter against PRX Quantum's editorial criteria and shortened it from 499 to 355 words. The revised letter prioritizes the physical question, unconditional contributions, journal fit and distinction from the related preprint. The PDF uses 11 pt type on one page. Details: internal/cover_letter_editorial_review.txt.
+

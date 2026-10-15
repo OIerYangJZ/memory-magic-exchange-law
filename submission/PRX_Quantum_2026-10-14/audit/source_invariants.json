@@ -1,0 +1,47 @@
+{
+  "checks_passed": true,
+  "files": {
+    "main": {
+      "sha256": "db8c474678b4b1ed25ac898136819a6ef5b8bdba171bdd6d28e4d5aeb748e6d0",
+      "protected_statement_counts": {
+        "theorem": 12,
+        "lemma": 22,
+        "proposition": 3,
+        "conjecture": 1,
+        "corollary": 5,
+        "proof": 35
+      },
+      "old_labels_retained": 96,
+      "new_labels": [
+        "eq:anglebudget",
+        "eq:gridmean",
+        "eq:memory",
+        "hyp:gridmean",
+        "tab:results"
+      ],
+      "bibliography_entries": 57
+    },
+    "supplement": {
+      "sha256": "babe81824f8ffc6aeebfbeef04fa68b794120ae2e0ec4f4ccd55ecfde1623bb6",
+      "protected_statement_counts": {
+        "theorem": 3,
+        "lemma": 5,
+        "proposition": 3,
+        "conjecture": 0,
+        "corollary": 3,
+        "proof": 12
+      },
+      "old_labels_retained": 37,
+      "new_labels": [],
+      "bibliography_entries": 15
+    }
+  },
+  "scope": "Statement preservation, reference integrity and source comparison; not independent proof certification.",
+  "abstract_whitespace_tokens_including_tex": 228,
+  "documented_exceptions": [
+    "thm:main1 expectation-bar typo repaired in final asymptotic sentence",
+    "cor:frontier names the grid-mean hypothesis and qualifies the relative-error comparison by negligible overhead compared with positive deficit",
+    "general and mixed conjectural consequences use uniform additive rather than unrestricted relative remainders",
+    "array package provides ragged-right columns in the new results matrix; author and model metadata preserved"
+  ]
+}

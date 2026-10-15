@@ -1,0 +1,1 @@
+Generative AI tools assisted with manuscript preparation, literature discovery, code and repository maintenance, and consistency checks. The authors independently reviewed the generated text, citations, code, and numerical claims and take full responsibility for this work. AI output was not used as a scientific source or as independent proof verification.

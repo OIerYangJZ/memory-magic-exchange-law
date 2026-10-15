@@ -1,0 +1,15 @@
+﻿2026-10-14 CHANGES
+
+本轮目录为骨架：自 2026-10-13 定稿包复制 submission forms、指南、审计脚本、
+cover letter（日期 13→14 October 2026）；manuscript 源文件取自仓库根目录
+main.tex / supplement.tex（git fd2551a，内容与 10-13 定稿一致，无新的稿件修改）。
+
+尚未生成：投稿 ZIP、MANIFEST_SHA256.txt、validation.json、input_source_hashes.json、
+manuscript_source.zip。定稿前运行 source/build.ps1 与 audit/validate_and_package.py。
+
+上一轮修改依据见 ../PRX_Quantum_2026-10-13/internal/
+（CHANGES.txt、manuscript_submission_changes.diff、cover_letter_editorial_review.txt、
+abstract_alignment_candidate.txt、astra_claim_notes.txt）。
+
+2026-10-15 编译修复（Claude，按核查意见）
+正文删去 \usepackage{array}：它与 REVTeX 4.2 在新版 TeX Live（2026）下冲突，正文无法编译（原 PDF 由 TeX Live 2022 / pdfTeX 1.40.24 生成，未暴露此问题）。结果总表（Table I）改用普通 p{} 列，每格以 \raggedright 起首、\tabularnewline 换行，版面与原表一致。内容、数字、引用未改。主稿与补充材料用 TeX Live 2026 重新编译（31 + 15 页，无未定义引用与 overfull），upload/main.pdf、upload/supplement.pdf、manuscript_source.zip、MANIFEST 与完整 ZIP 均已重建。投稿信未改动。

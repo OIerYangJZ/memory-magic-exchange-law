@@ -1,0 +1,70 @@
+Cover letter: restore scientific emphasis and polish the full letter
+2026-10-14
+
+Request
+Implement the preceding comparison with the original cover letter, then polish
+the language at least once. The final letter has 405 whitespace-delimited words
+including date, salutation and signature; 373 words run from the submission
+request through the submission-status paragraph.
+
+Scientific content pass
+- Restore product-formula simulation and layered circuits as motivations for
+  the input pattern. They are motivations, not claims that every such circuit
+  satisfies the theorem's coordinate and information assumptions.
+- Retain the exchange law, the identity case with its correctness requirement,
+  the ancilla-free coordinatewise scope, the unconditional expected asymptotic
+  bounds, the conditional matching construction, and finite-accuracy benchmarks.
+- Retain the arithmetic counting advance and the determinant method. Explain
+  that the almost-everywhere leading-order single-rotation lower bound excludes
+  beating the Ross-Selinger leading rate for typical angles in ancilla-free
+  single-rotation synthesis. Do not claim the full Ross-Selinger conjecture.
+- State that independently sampled probabilistic mixing reduces the information
+  subject to the tradeoff but preserves a nonzero cost per coarse bit not kept
+  in memory. Distinguish this from clean-ancilla, catalytic phase-gradient
+  batching across coordinates, which can remove the constant-rate obstruction.
+- Keep the letter focused on proved contributions; the conjectural extension
+  to arbitrary frames is not reintroduced. The comparison with the separate
+  related preprint stays removed; this manuscript's own preprint is disclosed.
+
+Full language-polishing pass
+The content-restoration draft was reread and revised in full. The second pass
+shortened long constructions, made the expected commitment cost explicit,
+replaced the vague synthesis-model paragraph with concrete outcomes, removed
+redundant statements of significance, and checked the salutation and signature.
+A final visual pass shortened the opening paragraph to remove a single-word
+last line. No equations were added. The original letterhead, nominal 11 pt type,
+short signature, and one-page format are retained.
+
+Grounding
+PROJECT_ROOT/main.tex: Introduction (application motivation and commitments),
+the unconditional rate results, Model dependence (probabilistic mixing and
+ancilla-assisted batching), and the paragraph following Corollary cor:typical.
+The main manuscript source was not edited; its pre-edit SHA-256 was rechecked.
+
+Current files
+PROJECT_ROOT = memory-magic-exchange-law
+Canonical submission directory: submission/PRX_Quantum_2026-10-14
+  upload/cover_letter.pdf
+  source/cover_letter/cover_letter.tex
+  submission_forms/cover_letter.txt
+  source/cover_letter_source.zip
+Mirror in submission/PRX_Quantum_2026-10-13:
+  upload/cover_letter_2026-10-14_polished.pdf
+  source/cover_letter/cover_letter.tex
+  submission_forms/cover_letter.txt
+  source/cover_letter_source.zip
+The earlier revised.pdf in the 10-13 upload directory was locked by another
+application and remains a historical copy. The README and build script now
+point to the polished PDF. The original comparison PDFs remain preserved.
+
+Verification
+XeLaTeX compilation passed. The final uploaded PDF was rendered and inspected:
+letterhead, body and signature fit on one page with no overlap or clipping.
+PDF text matches the plain-text letter after layout/punctuation normalization.
+The final TeX log has no warnings or overfull/underfull boxes. Source ZIP
+contents, synchronized files, source hashes and build-script syntax were checked.
+This verification covers the cover letter; the full manuscript submission
+archive and its historical validation records were not rebuilt.
+
+Pre-edit copies, a scientific-content draft, and change records are at
+reviews/2026-10-14/cover-letter-scientific-polish/ relative to PROJECT_ROOT.

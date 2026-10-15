@@ -1,0 +1,22 @@
+﻿[
+    {
+        "file":  "main.tex",
+        "sha256":  "85e8545d3cd50878d6dd71281850cfa8d643d61e11e2216e558e584af3dbe077",
+        "bytes":  190830
+    },
+    {
+        "file":  "supplement.tex",
+        "sha256":  "8def2ab11ca8487464d8ec91a5a1868308acf25319d99101c5109e3f6b24b4f2",
+        "bytes":  101782
+    },
+    {
+        "file":  "main.pdf",
+        "sha256":  "4a1b9009cd1140cfc08e8eeba6c58016003449fc7168c7974d1e9dc18a8482ff",
+        "bytes":  1395905
+    },
+    {
+        "file":  "supplement.pdf",
+        "sha256":  "40f8be4371a19e7b81f24d22dffc86dc417e1d513a6e20911527a0ee4debb46d",
+        "bytes":  554401
+    }
+]

@@ -1,0 +1,19 @@
+Reviewer: GPT-6-astra, reasoning effort max
+Date: 2026-10-14
+Status: Accepted for narrative and semantic consistency. No delivery blockers remain.
+
+The revision preserves the model and correctly distinguishes expected committed cost, per-coordinate allowances, unconditional lower bounds, conditional achievability, and finite sampled means. The almost-every-angle statement is appropriately narrower than the full Ross-Selinger conjecture. The old fixed-constant conjecture distinguishes the proved obstruction, finite enumeration, and heuristic evidence.
+
+The frontier qualification is valid: with h=S-q log2Q=O(log(mr)) and D=m log2K-S, (m-q)log2K=D+O(m/Q+log(mr)). The stated negligible-overhead condition therefore supplies the relative asymptotic comparison and excludes the problematic endpoint.
+
+Verification performed by reviewer:
+- Abstract approximately 227 words, with expected cost and the whole-round-segment condition restored.
+- 45 main and 15 supplemental formal environments compared against baseline; differences are the approved notation corrections, shortened definition cross-reference, and qualified frontier statement.
+- Main PDF pages 1, 2, 6, 9, 10 and 28 inspected.
+- Supplemental PDF pages 4 and 7 inspected, including complete large tables.
+- No undefined references or overfull boxes in the checked builds.
+- A pre-existing supplemental REVTeX float-placement warning persists; the affected table is fully placed without clipping or overlap.
+
+Optional edits subsequently applied by root: define b:=B/m explicitly and split the long determinant-method discussion paragraph. These change neither the formulas nor the scientific conditions.
+
+Scope: Read-only prose, claim-boundary and layout audit; not independent certification of every mathematical proof or numerical computation.

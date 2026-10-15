@@ -1,0 +1,35 @@
+{
+  "verified_on": "2026-10-14",
+  "scope": "PhySH selection and local submission metadata; no online submission.",
+  "primary_concept": "Quantum circuits",
+  "recommended_concept_count": 5,
+  "optional_concept_count": 1,
+  "labels_and_ids_checked_against_official_concept_pages": true,
+  "public_concept_pages": [
+    "https://physh.org/concepts/27d61d4c-d801-4705-b4f5-e93e4926bbf1",
+    "https://physh.org/concepts/e4ec4cec-9285-4a0f-b46a-e41838df98af",
+    "https://physh.org/concepts/076ac9ef-5d09-42b3-a0ea-b99b6ab4f5df",
+    "https://physh.org/concepts/3248f582-d541-4ffd-93ec-48a886abd31d",
+    "https://physh.org/concepts/a2dbb963-65c6-4422-bfbc-8ae66bdf131d",
+    "https://physh.org/concepts/0cb3aade-0b32-4cc8-ab97-361d839ce3f3"
+  ],
+  "aps_guidelines": "https://journals.aps.org/authors/physh",
+  "labels_are_recommendations_for_this_manuscript": true,
+  "submission_metadata_json_valid": true,
+  "preexisting_literal_backslash_n_outside_json_string_repaired": true,
+  "existing_metadata_values_preserved": true,
+  "guide_readme_and_keyword_sheet_synchronized": true,
+  "main_manuscript_source_unchanged": true,
+  "cover_letter_pdf_unchanged": true,
+  "backup_directory": "../../reviews/2026-10-14/physh-selection/before",
+  "hashes": {
+    "submission_forms/physh.txt": "ea6cb345f5b4df4072cc894284d98939ddb7fa5262f90debe766a03f3e963ebc",
+    "submission_forms/physh_selection.json": "c90d80ea05bc4118d32a2df48e3135c6ff96ddb1a2e20fb8db7c3b9a43161452",
+    "submission_forms/keywords_and_physh.txt": "58afabc127aa36345167d9e58ae8adf05449709e0c6322458a44bb4dd1d570dd",
+    "ONLINE_SUBMISSION_GUIDE.txt": "d31bdb5193f1998765e12a003959f803852646d2e0cb459ddb78b18738a1a8e9",
+    "README.txt": "e28fdb081a47af93f16aa81dff4a81ab143e7de839898224d893a5c4f0419c24",
+    "submission_metadata.json": "58c2bc63f1609cb44bfbe5f69670e35b7ced6b2c25dd9b22fd3432b391b322b2"
+  },
+  "historical_scope_note": "The unchanged-manuscript fields describe the earlier cover-letter/PhySH operation, before the narrative revision. Current full-package validation is audit/validation.json.",
+  "documentation_hash_refreshed_on": "2026-10-14: narrative revision documentation synchronized; cover-letter artifacts and PhySH selections unchanged."
+}

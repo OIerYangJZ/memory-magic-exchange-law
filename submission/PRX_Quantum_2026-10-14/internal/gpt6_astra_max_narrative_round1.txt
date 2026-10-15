@@ -1,0 +1,17 @@
+Reviewer: GPT-6-astra, reasoning effort max
+Date: 2026-10-14
+Scope: Independent read-only audit against the backed-up pre-revision source.
+Status: Changes requested, then resolved in the next revision.
+
+Required corrections:
+1. Replace unrestricted multiplicative conjectural consequences near the full-memory endpoint with uniform additive remainders. Qualify the fractional-passthrough ratio by a positive information deficit that dominates the snapshot overhead.
+2. Restore the expectation bar in the last asymptotic sentence of Theorem 1. Zero failure does not imply a pointwise committed-cost lower bound.
+3. Restore epsilon-closeness of entire coordinate/round segments in the abstract. State the mixed-program endpoint as expected cost at S=0.
+4. Figure 3 plots total B=m log2K-S; the explanatory text must label its per-coordinate positions B/m.
+5. The finite rate-one evaluation uses m=10^4. State this in both tables and correct the supplemental scaling sentence. Fixed lambda=5/16 gives slope 3.2; convergence to 2 requires reoptimization.
+6. Present the weakened equidistribution conjecture as an upper bound with a subexponential factor, not equality to the volume main term. Separate the proven obstruction, finite lower bounds on constants and heuristic unboundedness.
+7. Restrict expensive small-angle statements to the tested low-bit strategy. Remove obsolete c0 references to the revised conjecture and the stronger-than-assumed 3+O(log r/L) synthesis claim.
+
+Preflight also established that K=Q-1 is inherited from Paper1 and is not required to remove duplicate projective rotations. The c>=626.3 witness has epsilon=2.447978e-7 and L approximately 21.96; the old L=21 text confused an octave label with the exact value.
+
+Checks: formal-result content compared against baseline; almost-everywhere claim supported by the existing Borel-Cantelli argument; published Ross-Selinger conjecture numbering and local v2 provenance checked. Inspected rendered pages had no clipping or overlap.

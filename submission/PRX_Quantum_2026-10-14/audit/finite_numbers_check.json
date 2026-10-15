@@ -1,0 +1,14 @@
+{
+  "epsilon": 1e-10,
+  "m": 10000.0,
+  "modulus": 7853981633,
+  "log2K": 32.87077707798325,
+  "rate_one": 21.74691213470127,
+  "rate_two_basic": 25.72141848478008,
+  "rate_two_refined": 37.39619969118648,
+  "sampled_share_mean": 102.31815,
+  "sampled_calibration_mean": 99.27545,
+  "fixed_lambda": 0.3125,
+  "fixed_coefficient": 3.2,
+  "largest_constant_witness_L": 21.96190607163584
+}

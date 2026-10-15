@@ -1,0 +1,202 @@
+[
+  {
+    "file": "main.tex",
+    "old": "Synthesizing each share on arrival gives a sampled mean of $102.32$ committed $T$ gates per coordinate.",
+    "new": "Synthesizing each share on arrival at nominal share tolerance $\\varepsilon/2$ gives a sampled mean of $102.32$ committed $T$ gates per coordinate (Sec.~\\ref{sec:num})."
+  },
+  {
+    "file": "main.tex",
+    "old": "Its accuracy parameter $\\varepsilon_{\\mathrm{gs}}$ certifies $\\dproj\\le\\varepsilon_{\\mathrm{gs}}/2$ (Sec.~\\ref{S:sec:numsupp}). The sampled means are $99.28$ at word error $\\varepsilon$ ($3.020$ per bit) and $102.32$ at word error $\\varepsilon/2$ ($3.113$ per bit). The latter is the budget certified for the two-share construction. Committing only the low",
+    "new": "We use $\\varepsilon_{\\mathrm{gs}}=2\\eta$ for nominal projective tolerance $\\eta$. The sampled means are $99.28$ at $\\eta=\\varepsilon$ ($3.020$ per bit) and $102.32$ at $\\eta=\\varepsilon/2$ ($3.113$ per bit). The library guarantees $\\dproj\\le\\eta+O(\\eta^3)$; the exact conversion and the parameter required for a strict tolerance are given in Sec.~\\ref{S:sec:numsupp}. The $200$ re-synthesized validation angles in each benchmark satisfy the nominal tolerance. These sampled costs calibrate the construction; they do not certify all $20\\,000$ words at its strict share budget.\n\nCommitting only the low"
+  },
+  {
+    "file": "main.tex",
+    "old": "The sampled passthrough cost $102.32\\,m$ is a factor $2.74$ above the strongest evaluated lower bound.",
+    "new": "The sampled passthrough benchmark $102.32\\,m$ at nominal share tolerance is a factor $2.74$ above the strongest evaluated lower bound."
+  },
+  {
+    "file": "main.tex",
+    "old": "Passthrough uses the sampled mean at share error $\\varepsilon/2$ for $r=2$; word-error calibration at $\\varepsilon$ gives $99.28$.",
+    "new": "The numerical passthrough row uses nominal share tolerance $\\eta=\\varepsilon/2$ for $r=2$; calibration at $\\eta=\\varepsilon$ gives $99.28$. The strict error conversion is given in Sec.~\\ref{S:sec:numsupp}."
+  },
+  {
+    "file": "main.tex",
+    "old": "achievable (Thm.~\\ref{thm:frontier}) & $102.32$",
+    "new": "passthrough benchmark & $102.32$"
+  },
+  {
+    "file": "main.tex",
+    "old": "\\quad(\\texttt{gridsynth}, $\\dproj\\le\\varepsilon/2$)",
+    "new": "\\quad(\\texttt{gridsynth}, nominal $\\eta=\\varepsilon/2$)"
+  },
+  {
+    "file": "main.tex",
+    "old": "passthrough uses the sampled mean $102.32$ at share error $\\varepsilon/2$, compared with",
+    "new": "the passthrough benchmark uses the sampled mean $102.32$ at nominal share tolerance $\\varepsilon/2$, compared with"
+  },
+  {
+    "file": "main.tex",
+    "old": "Crosses in both panels commit only low share bits at word error $\\varepsilon$.",
+    "new": "Crosses commit only low share bits at word tolerance $\\varepsilon$ (nominal in panel b)."
+  },
+  {
+    "file": "supplement.tex",
+    "old": "while the certified $\\varepsilon/2$ family falls through $3.333$, $3.334$ and $3.113$; both approach $3$.",
+    "new": "while the $\\varepsilon/2$ sequence falls through $3.333$, $3.334$ and $3.113$ (the last at nominal tolerance, as explained below). Both sequences are consistent with the asymptotic slope $3$."
+  },
+  {
+    "file": "supplement.tex",
+    "old": "Its accuracy parameter $\\varepsilon_{\\mathrm{gs}}$ is not $\\dproj$: it accepts a candidate when $\\mathrm{Re}(\\bar zu)\\ge\\sqrt{1-\\varepsilon_{\\mathrm{gs}}^2/4}$, so the word it returns has $\\dproj\\le \\varepsilon_{\\mathrm{gs}}/2$, and the worst $\\dproj$ on our resynthesized subsamples lies between $0.499\\,\\varepsilon_{\\mathrm{gs}}$ and $0.4999\\,\\varepsilon_{\\mathrm{gs}}$. We therefore call it with $\\varepsilon_{\\mathrm{gs}}=2\\dproj$ and record the worst $\\dproj$ achieved on a resynthesized subsample.",
+    "new": "Its accuracy parameter $\\varepsilon_{\\mathrm{gs}}$ differs from $\\dproj$. The acceptance criterion $\\mathrm{Re}(\\bar zu)\\ge\\sqrt{1-\\varepsilon_{\\mathrm{gs}}^2/4}$ implies\n\\[\n\\dproj\\le g(\\varepsilon_{\\mathrm{gs}}):=\\sqrt{2-2\\sqrt{1-\\varepsilon_{\\mathrm{gs}}^2/4}}\n=\\frac{\\varepsilon_{\\mathrm{gs}}}{2}+\\frac{\\varepsilon_{\\mathrm{gs}}^3}{64}+O(\\varepsilon_{\\mathrm{gs}}^5).\n\\]\nFor a strict tolerance $\\dproj\\le\\eta$, one must use $\\varepsilon_{\\mathrm{gs}}\\le2\\eta\\sqrt{1-\\eta^2/4}$. Our stored benchmarks instead use $\\varepsilon_{\\mathrm{gs}}=2\\eta$, with $\\eta$ the \\emph{nominal} tolerance, and hence guarantee $\\dproj\\le\\eta+\\eta^3/8+O(\\eta^5)$. At the two tolerances below, the excess is less than $1.3\\times10^{-31}$ and has no effect at the displayed precision. In each benchmark we re-synthesized and checked $200$ of the $20\\,000$ sampled angles; their largest errors were $4.9930\\times10^{-11}$ for $\\eta=\\varepsilon/2$ and $9.9994\\times10^{-11}$ for $\\eta=\\varepsilon$. These checks establish the nominal tolerance on the validation subsamples. The reported means were not recomputed using the strict parameter conversion."
+  },
+  {
+    "file": "supplement.tex",
+    "old": "(s.d.\\ $2.12$, range $87$--$111$) at $\\dproj\\le\\varepsilon$,",
+    "new": "(s.d.\\ $2.12$, range $87$--$111$) at nominal tolerance $\\eta=\\varepsilon$,"
+  },
+  {
+    "file": "supplement.tex",
+    "old": "this is the single-rotation cost at accuracy $\\varepsilon$, a calibration.",
+    "new": "this is the single-rotation cost benchmark at nominal tolerance $\\varepsilon$."
+  },
+  {
+    "file": "supplement.tex",
+    "old": "The certified full-stream point of Theorem~\\ref{M:thm:frontier} with $r=2$ synthesizes each committed share to $\\dproj\\le\\varepsilon/2=5\\times10^{-11}$; the same $20\\,000$ angles synthesized at that accuracy give",
+    "new": "Theorem~\\ref{M:thm:frontier} with $r=2$ requires each committed share to satisfy $\\dproj\\le\\varepsilon/2=5\\times10^{-11}$. At this nominal tolerance, synthesis of the same $20\\,000$ angles gives"
+  },
+  {
+    "file": "supplement.tex",
+    "old": "Fitting $\\E\\tau=3\\log_2(1/\\dproj)+c_{\\mathrm{RS}}$ to the two points",
+    "new": "Fitting $\\E\\tau=3\\log_2(1/\\eta)+c_{\\mathrm{RS}}$ to the two nominal-tolerance points"
+  },
+  {
+    "file": "supplement.tex",
+    "old": "with the committed piece synthesized at $\\dproj\\le\\varepsilon$, costs",
+    "new": "with the committed piece synthesized at nominal tolerance $\\eta=\\varepsilon$, costs"
+  },
+  {
+    "file": "supplement.tex",
+    "old": "(at $\\dproj\\le\\varepsilon/2$: $61,46,35,28,22,19,16,14$)",
+    "new": "(at nominal tolerance $\\eta=\\varepsilon/2$: $61,46,35,28,22,19,16,14$)"
+  },
+  {
+    "file": "supplement.tex",
+    "old": "and passthrough achieves $102.32\\,m$ at the certified share accuracy: the bounds are within a factor $2.74$ (Corollary~\\ref{M:cor:finite}) and $4.7$ (Theorem~\\ref{M:thm:main1}) of achievability.",
+    "new": "and the passthrough benchmark at nominal share tolerance costs $102.32\\,m$. This benchmark is a factor $2.74$ above Corollary~\\ref{M:cor:finite} and $4.7$ above Theorem~\\ref{M:thm:main1}."
+  },
+  {
+    "file": "supplement.tex",
+    "old": "$3.113$ by \\texttt{gridsynth} at the certified share accuracy $\\dproj\\le\\varepsilon/2$,",
+    "new": "$3.113$ by \\texttt{gridsynth} at nominal share tolerance $\\eta=\\varepsilon/2$,"
+  },
+  {
+    "file": "supplement.tex",
+    "old": "where a single \\texttt{gridsynth} call costs $53.9$ on average",
+    "new": "where a single \\texttt{gridsynth} call at nominal word tolerance costs $53.9$ on average"
+  },
+  {
+    "file": "supplement.tex",
+    "old": "\\texttt{gridsynth} at $\\dproj\\le\\eta=7.07\\times10^{-6}$ gives",
+    "new": "\\texttt{gridsynth} at nominal tolerance $\\eta=7.07\\times10^{-6}$ gives"
+  },
+  {
+    "file": "supplement.tex",
+    "old": "; there a single call costs $\\E_u\\tau=53.91\\pm0.02$",
+    "new": "; a single call at that nominal tolerance costs $\\E_u\\tau=53.91\\pm0.02$"
+  },
+  {
+    "file": "scripts/gridsynth_run.py",
+    "old": "Fig. 3(b) and Table I:",
+    "new": "Fig. 3(b) and Table II:"
+  },
+  {
+    "file": "scripts/gridsynth_run.py",
+    "old": "(region.py / gridsynth.py), i.e. its parameter e is a diamond-norm-type distance and the word it\nreturns has d_proj <= e/2 (measured: worst d_proj / e = 0.499).  This script therefore takes the\ntarget d_proj (--dproj) and calls pygridsynth with e = 2 * dproj; every run re-synthesizes 200 angles\nand records the worst d_proj actually achieved, which must be <= dproj.",
+    "new": "(gridsynth.py). Its exact guarantee is d_proj <= sqrt(2 - 2*sqrt(1 - e**2/4)),\nwhich equals e/2 + e**3/64 + O(e**5). This historical benchmark takes a nominal\ntolerance eta (--dproj) and calls pygridsynth with e = 2*eta. Every run re-synthesizes\n200 angles and checks their actual d_proj against eta; the remaining sampled words\nare not individually checked. A strict target eta instead requires\ne <= 2*eta*sqrt(1 - eta**2/4), evaluated with sufficient precision. The existing\nfloat and ':g' input path is preserved to reproduce the recorded benchmark."
+  },
+  {
+    "file": "scripts/gridsynth_run.py",
+    "old": "--dproj is the accuracy of each synthesized word; the default eps/2 is the share accuracy that the\ncertified two-round point of Theorem 5 (r = 2) needs.",
+    "new": "--dproj is the nominal projective tolerance of each synthesized word. The default\neps/2 benchmarks the share budget required by Theorem 5 for r = 2; the theorem\nrequires the strict tolerance rather than the nominal library conversion."
+  },
+  {
+    "file": "scripts/gridsynth_run.py",
+    "old": "# d_proj <= eps/2 = 5e-11",
+    "new": "# nominal d_proj tolerance eps/2 = 5e-11"
+  },
+  {
+    "file": "scripts/gridsynth_run.py",
+    "old": "# d_proj <= eps: the single-rotation calibration",
+    "new": "# nominal d_proj tolerance eps: the single-rotation calibration"
+  },
+  {
+    "file": "scripts/gridsynth_run.py",
+    "old": "# the returned word has d_proj <= e/2 (see the module docstring), so we pass e = 2 * dproj.",
+    "new": "# this historical benchmark passes e = 2 * nominal dproj (see the exact conversion above)."
+  },
+  {
+    "file": "scripts/gridsynth_run.py",
+    "old": "parameter eps (= 2 d_proj).",
+    "new": "parameter eps (= 2 * nominal dproj)."
+  },
+  {
+    "file": "scripts/gridsynth_run.py",
+    "old": "# pygridsynth parameter e = 2 d_proj (also the cache key)",
+    "new": "# historical e = 2 * nominal dproj (also the cache key)"
+  },
+  {
+    "file": "scripts/run_mixed_achievable.py",
+    "old": "run_mixed_achievable.py -- measure the achievable committed cost per share\nunder two-word mixing (Proposition S2, Supplemental Sec. S4); the result is the\n\"two-word gridsynth mixing\" entry of Table S3.",
+    "new": "run_mixed_achievable.py -- measure single-word synthesis costs relevant to\nmixed-program constructions (Supplemental Sec. S4 and Table S3). These measurements\ndo not certify the cost or channel error of a complete mixed program."
+  },
+  {
+    "file": "scripts/run_mixed_achievable.py",
+    "old": "Cost model (Prop. 3): the two-word Campbell/Hastings program uses two words\nof the same accuracy with opposite error vectors; its expected T-count is\nthe mean of the two, i.e. the gridsynth T-count at that accuracy plus O(1)\nfor finding the partner word. We report the gridsynth number and say so.",
+    "new": "Cost qualification: the current supplement uses Campbell's four-word construction,\nwith over- and under-rotations chosen to cancel the first-order Z error. A pair of\nwords with exactly opposite errors need not exist. This script measures isolated\ngridsynth calls; it does not synthesize the required partners or verify a mixed\nchannel. See the supplement for this distinction."
+  },
+  {
+    "file": "scripts/run_mixed_achievable.py",
+    "old": "Accuracy convention: --dproj gives target values of d_proj = inf_phi ||W - e^{i phi} R_z||.  pygridsynth's\nparameter e is not d_proj: its words satisfy d_proj <= e/2 (see scripts/gridsynth_run.py), so we call it\nwith e = 2 * dproj, and re-synthesize 200 angles per accuracy to record the worst d_proj achieved.",
+    "new": "Accuracy convention: --dproj gives nominal tolerances eta for\nd_proj = inf_phi ||W - e^{i phi} R_z||. The historical pygridsynth calls use e = 2*eta,\nwhich guarantees d_proj <= eta + O(eta**3). A strict target eta uses\ne <= 2*eta*sqrt(1 - eta**2/4); see scripts/gridsynth_run.py. We preserve the recorded\ninputs and re-synthesize 200 angles per tolerance to check their actual errors."
+  },
+  {
+    "file": "scripts/run_mixed_achievable.py",
+    "old": "target d_proj values (default as listed)",
+    "new": "nominal d_proj tolerances (default as listed)"
+  },
+  {
+    "file": "scripts/make_fig2.py",
+    "old": "# gridsynth (pygridsynth, called with e = 2 d_proj): shares at d_proj <= eps/2, the certified accuracy for r = 2",
+    "new": "# Historical pygridsynth benchmark: e = 2*eta with nominal eta = eps/2.\n# The exact guarantee is eta + O(eta**3), as documented in Supplemental Sec. S2."
+  },
+  {
+    "file": "scripts/make_fig2.py",
+    "old": "# d_proj <= eps: partial-commitment crosses",
+    "new": "# nominal eta = eps: partial-commitment crosses"
+  },
+  {
+    "file": "scripts/make_fig2.py",
+    "old": "label=r'$\\mathbb{E}\\tau=%.2f$ at $d_{\\rm proj}\\leq\\varepsilon/2$, slope %.3f'",
+    "new": "label=r'$\\mathbb{E}\\tau=%.2f$, nominal $\\eta=\\varepsilon/2$, slope %.3f'"
+  },
+  {
+    "file": "scripts/make_fig2.py",
+    "old": "# mean cost of committing the low l bits, at d_proj <= eps",
+    "new": "# mean low-bit cost at nominal eta = eps"
+  },
+  {
+    "file": "scripts/make_fig2.py",
+    "old": "ls='none', label=r'partial commitment, low $\\ell\\leq8$ bits')",
+    "new": "ls='none', label=r'low $\\ell\\leq8$ bits, nominal $\\eta=\\varepsilon$')"
+  },
+  {
+    "file": "scripts/make_fig2.py",
+    "old": "ax1.plot([2 * m], [0], marker='*', mfc='none', mec='k', ms=11, ls='none', label=r'$S^k$ commitment (2 bits, free)')\nax1.plot([3 * m], [0.5 * m], 'k*', ms=11, label=r'$T^j$ commitment (3 bits, half a gate)')",
+    "new": "# Exact first-bit points use the admissible Q'=8*floor(Q_eps/8) and its entropy.\nstar_offsets = [np.log2((8*(R[Ls]['Q']//8)) / (8*(R[Ls]['Q']//8)-1)) for Ls in ('5','6')]\nax1.plot([(2-d)*m for d in star_offsets], [0,0], marker='*', mfc='none', mec='k', ms=11, ls='none', label=r'$S^k$ commitment (2 bits, free)')\nax1.plot([(3-d)*m for d in star_offsets], [0.5*m,0.5*m], 'k*', ms=11, label=r'$T^j$ commitment (3 bits, half a gate)')"
+  },
+  {
+    "file": "scripts/make_fig2.py",
+    "old": "ax2.plot([2 * m], [0], marker='*', mfc='none', mec='k', ms=11, ls='none', label=r'$S^k$ commitment (2 bits, free)')\nax2.plot([3 * m], [0.5 * m], 'k*', ms=11, label=r'$T^j$ commitment (3 bits, half a gate)')",
+    "new": "Qstar = 8*(Q//8)\nstar_offset = np.log2(Qstar/(Qstar-1))\nax2.plot([(2-star_offset)*m], [0], marker='*', mfc='none', mec='k', ms=11, ls='none', label=r'$S^k$ commitment (2 bits, free)')\nax2.plot([(3-star_offset)*m], [0.5*m], 'k*', ms=11, label=r'$T^j$ commitment (3 bits, half a gate)')"
+  }
+]

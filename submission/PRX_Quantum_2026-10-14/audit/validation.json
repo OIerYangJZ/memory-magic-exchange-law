@@ -1,0 +1,197 @@
+{
+  "verified_on": "2026-10-14",
+  "checks_passed": true,
+  "pdfs": {
+    "main": {
+      "pages": 31,
+      "bytes": 1394709,
+      "sha256": "cb8bd6efcfd999c815db1c888881cc0f03041b17670ae9b902ade2bee99bff5d",
+      "unresolved_references": false,
+      "overfull_boxes": false,
+      "cross_document_files": [
+        "supplement.pdf"
+      ],
+      "warnings": [
+        "Class revtex4-2 Warning: No type size specified, using default 10."
+      ]
+    },
+    "supplement": {
+      "pages": 15,
+      "bytes": 555123,
+      "sha256": "fe5c05d46560f6136d2d2cc274d91ff19428d10273f8b43f2dd6773b8819bf56",
+      "unresolved_references": false,
+      "overfull_boxes": false,
+      "cross_document_files": [
+        "main.pdf"
+      ],
+      "warnings": [
+        "Class revtex4-2 Warning: No type size specified, using default 10.",
+        "LaTeX Warning: A float is stuck (cannot be placed); try class option [floatfix]"
+      ]
+    },
+    "cover_letter": {
+      "pages": 1,
+      "bytes": 335422,
+      "sha256": "926466211b6d46868f1b5ef1cf595068ccee8a577af5990bae340caf7608827e",
+      "unresolved_references": false,
+      "overfull_boxes": false,
+      "cross_document_files": [],
+      "warnings": []
+    }
+  },
+  "bibliography": {
+    "main_entries": 57,
+    "supplement_entries": 15,
+    "all_supplemental_references_in_main": true
+  },
+  "word_counts": {
+    "abstract_latex.txt": 228,
+    "abstract_plain.txt": 239,
+    "ai_use_disclosure.txt": 49,
+    "authors_and_affiliations.txt": 205,
+    "author_contributions.txt": 80,
+    "author_summary_optional.txt": 214,
+    "cover_letter.txt": 405,
+    "data_availability.txt": 16,
+    "declarations_for_author_confirmation.txt": 124,
+    "funding.txt": 83,
+    "highlights_optional.txt": 35,
+    "journal_fit_100_words.txt": 94,
+    "keywords_and_physh.txt": 91,
+    "novelty_100_words.txt": 89,
+    "physh.txt": 228,
+    "popular_summary.txt": 157,
+    "previous_submission_statement.txt": 16,
+    "related_work_statement.txt": 104,
+    "title.txt": 8
+  },
+  "canonical_sources_match_submission": true,
+  "abstract_field_matches_manuscript": true,
+  "review_model": "gpt-6-astra",
+  "reasoning_effort": "max",
+  "independent_review_rounds": 3,
+  "full_narrative_rounds": 2,
+  "targeted_precision_followups": 1,
+  "review_status": "Accepted for narrative and semantic consistency, including final precision follow-up; no blockers remain.",
+  "source_invariants": {
+    "checks_passed": true,
+    "files": {
+      "main": {
+        "sha256": "db8c474678b4b1ed25ac898136819a6ef5b8bdba171bdd6d28e4d5aeb748e6d0",
+        "protected_statement_counts": {
+          "theorem": 12,
+          "lemma": 22,
+          "proposition": 3,
+          "conjecture": 1,
+          "corollary": 5,
+          "proof": 35
+        },
+        "old_labels_retained": 96,
+        "new_labels": [
+          "eq:anglebudget",
+          "eq:gridmean",
+          "eq:memory",
+          "hyp:gridmean",
+          "tab:results"
+        ],
+        "bibliography_entries": 57
+      },
+      "supplement": {
+        "sha256": "babe81824f8ffc6aeebfbeef04fa68b794120ae2e0ec4f4ccd55ecfde1623bb6",
+        "protected_statement_counts": {
+          "theorem": 3,
+          "lemma": 5,
+          "proposition": 3,
+          "conjecture": 0,
+          "corollary": 3,
+          "proof": 12
+        },
+        "old_labels_retained": 37,
+        "new_labels": [],
+        "bibliography_entries": 15
+      }
+    },
+    "scope": "Statement preservation, reference integrity and source comparison; not independent proof certification.",
+    "abstract_whitespace_tokens_including_tex": 228,
+    "documented_exceptions": [
+      "thm:main1 expectation-bar typo repaired in final asymptotic sentence",
+      "cor:frontier names the grid-mean hypothesis and qualifies the relative-error comparison by negligible overhead compared with positive deficit",
+      "general and mixed conjectural consequences use uniform additive rather than unrestricted relative remainders",
+      "array package provides ragged-right columns in the new results matrix; author and model metadata preserved"
+    ]
+  },
+  "visual_review": {
+    "date": "2026-10-14",
+    "passed": true,
+    "all_pages_rendered": {
+      "main": 31,
+      "supplement": 15
+    },
+    "overview": "All 31 main and 15 supplemental final pages rendered and inspected in six delivery contact sheets. Precision-convention paragraphs, tables, formula and figure checked in detail by GPT-6-astra max.",
+    "detailed_main_pages": [
+      1,
+      2,
+      4,
+      6,
+      8,
+      9,
+      10,
+      11,
+      28
+    ],
+    "detailed_supplement_pages": [
+      4,
+      5,
+      7,
+      8
+    ],
+    "reviewers": [
+      "Codex",
+      "GPT-6-astra (max)"
+    ],
+    "result": "No clipping, overlap, missing figures, missing tables or unresolved placeholders observed.",
+    "known_build_warning": "Pre-existing supplemental REVTeX float-placement warning. The affected table is fully placed and readable.",
+    "pdf_sha256": {
+      "main": "cb8bd6efcfd999c815db1c888881cc0f03041b17670ae9b902ade2bee99bff5d",
+      "supplement": "fe5c05d46560f6136d2d2cc274d91ff19428d10273f8b43f2dd6773b8819bf56"
+    },
+    "final_precision_followup_accepted": true,
+    "final_source_sha256": {
+      "main": "db8c474678b4b1ed25ac898136819a6ef5b8bdba171bdd6d28e4d5aeb748e6d0",
+      "supplement": "babe81824f8ffc6aeebfbeef04fa68b794120ae2e0ec4f4ccd55ecfde1623bb6"
+    }
+  },
+  "precision_conversion": {
+    "checks_passed": true,
+    "scope": "Exact error-conversion identity and historical data provenance; not certification of all sampled gate words.",
+    "benchmarks": [
+      {
+        "file": "data/gridsynth_tau.json",
+        "sha256": "bcd09b653179e2193945f8ef97f087340e236b03a338e19f0fa3d3b5600b5a8f",
+        "nominal_eta": "5e-11",
+        "historical_library_parameter": "1e-10",
+        "guaranteed_excess_over_nominal_eta": "1.562500000000000000002e-32",
+        "tau_mean_unchanged": 102.31815,
+        "sample_size": 20000,
+        "resynthesized_validation_subsample_size": 200,
+        "recorded_subsample_maximum_dproj": 4.9930241115183833e-11,
+        "strict_conversion_identity_checked_dps": 100,
+        "resynthesis_at_corrected_strict_parameter_performed": false
+      },
+      {
+        "file": "data/gridsynth_tau_dproj_eps.json",
+        "sha256": "12607a170df00cbaf256af9832f7f3889531d214ee0225d8637008a013f7780d",
+        "nominal_eta": "1e-10",
+        "historical_library_parameter": "2e-10",
+        "guaranteed_excess_over_nominal_eta": "1.250000000000000000005e-31",
+        "tau_mean_unchanged": 99.27545,
+        "sample_size": 20000,
+        "resynthesized_validation_subsample_size": 200,
+        "recorded_subsample_maximum_dproj": 9.999421322102317e-11,
+        "strict_conversion_identity_checked_dps": 100,
+        "resynthesis_at_corrected_strict_parameter_performed": false
+      }
+    ]
+  },
+  "scope": "Build, narrative/semantic consistency, finite-field checks and packaging. No independent recertification of every proof, numerical enumeration or sampled word."
+}

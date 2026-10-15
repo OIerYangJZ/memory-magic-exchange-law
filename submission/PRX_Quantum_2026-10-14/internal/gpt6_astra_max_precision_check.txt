@@ -1,0 +1,34 @@
+Reviewer: GPT-6-astra, reasoning effort max
+Date: 2026-10-14
+Status: Accepted. No remaining blockers from the precision-convention check; the earlier narrative acceptance remains valid.
+
+The targeted check identified a genuine library-parameter conversion defect. Tagged pygridsynth 2.0.0 accepts Re(conj(z)u) >= sqrt(1-e_gs^2/4), with no internal parameter rescaling. Its projective-error guarantee is
+g(e_gs) = sqrt(2-2sqrt(1-e_gs^2/4)) = e_gs/2 + e_gs^3/64 + O(e_gs^5).
+A strict target eta therefore uses e_gs <= 2 eta sqrt(1-eta^2/4).
+
+Primary implementation sources:
+https://raw.githubusercontent.com/quantum-programming/pygridsynth/v2.0.0/pygridsynth/gridsynth.py
+https://raw.githubusercontent.com/quantum-programming/pygridsynth/v2.0.0/pygridsynth/mymath.py
+
+The historical benchmarks use e_gs=2 eta and retain only T-counts in the cache. Their validation checks re-synthesize 200 of the 20,000 sampled angles. The cost means remain 102.31815 and 99.27545 at the recorded parameters. The guaranteed excesses over nominal tolerance are about 1.5625e-32 and 1.25e-31; both validation subsamples satisfied their nominal tolerances. No cost recomputation at the corrected strict parameter was claimed or performed.
+
+Corrections applied:
+- Main prose, Tables I-II, Fig. 3 and supplemental comparisons label sampled synthesis tolerances as nominal.
+- Supplemental Material gives the exact guarantee, strict conversion, measured validation maxima and validation-subset scope.
+- Two remaining caption/batching-comparison inconsistencies found in the final pass were corrected.
+- Synthesis-wrapper comments and docstrings were corrected, preserving historical computational inputs and behavior.
+- The figure's first-bit stars now use the exact admissible-modulus abscissae described in the text.
+
+Final reviewer acceptance:
+- Exact conversion, strict parameter requirement, validation maxima and 200-of-20,000 scope are correct.
+- First-bit star positions match the stated Q' and B/m formulas.
+- Both synthesis wrappers have unchanged executable syntax trees after excluding docstrings.
+- All 45 main and 15 supplemental formal statements are unchanged from the pre-precision-check sources.
+- Latest main PDF pages 6, 8-10 and supplemental pages 4-5, 7-8 were inspected; no clipping, collisions or unreadable additions were found.
+- No undefined references or overfull boxes appear in the logs. The pre-existing supplemental float-placement warning remains, with the table fully placed.
+
+Accepted source SHA-256:
+main.tex db8c474678b4b1ed25ac898136819a6ef5b8bdba171bdd6d28e4d5aeb748e6d0
+supplement.tex babe81824f8ffc6aeebfbeef04fa68b794120ae2e0ec4f4ccd55ecfde1623bb6
+
+Scope: Semantic, notation, claim-boundary and layout audit. This is not certification of every sampled word or independent proof recertification.

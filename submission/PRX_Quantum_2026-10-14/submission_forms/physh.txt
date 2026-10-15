@@ -1,0 +1,88 @@
+PhySH selection for PRX Quantum
+Manuscript: A Memory–Magic Exchange Law in Streaming Clifford+T Compilation
+Verified: 2026-10-14
+
+RECOMMENDED SELECTION
+
+Main discipline: Quantum Information, Science & Technology
+
+Primary concept:
+Quantum circuits
+
+Additional concepts:
+Quantum gates
+Quantum information theory
+Quantum software
+Computational complexity
+
+Optional additional concept:
+Information theory
+
+Use the five recommended concepts above; the optional sixth highlights the
+classical information-theoretic proof technique. Mark only Quantum circuits
+with the primary-concept star. These are recommended selections for the author
+to enter in the APS system; no online submission has been made.
+
+中文填写说明
+
+1. 在 PhySH / Subject classification 中点击 Add terms，先选择
+   Quantum Information, Science & Technology。
+2. 按上述英文名称逐项搜索、添加；点击 Quantum circuits 右侧的星标设为 Primary。
+3. Quantum circuits、Quantum gates、Quantum information theory、Quantum software
+   的官方概念页均列在 Research Areas / Quantum Information, Science & Technology。
+4. Computational complexity 的公开概念页列在 Research Areas，并关联
+   Interdisciplinary Physics 和 Statistical Physics & Thermodynamics。
+   若仅筛选量子信息学科时搜不到，可用全库搜索或扩展学科筛选后添加。
+5. Information theory 是可选方法标签。公开概念页关联 Statistical Physics &
+   Thermodynamics；其定位用于说明信息论方法，不改变本稿以量子编译为主的分类。
+   最终层级和可选项以投稿系统的实时选择器为准。
+
+选择依据
+
+Quantum circuits — Primary
+本文的中心问题是流式量子电路编译的资源下界：编译器在完整角度未知时，保留经典
+信息或提前输出不可撤销的门序列。采用该标签突出电路编译与资源成本的科学贡献。
+https://physh.org/concepts/27d61d4c-d801-4705-b4f5-e93e4926bbf1
+
+Quantum gates
+Clifford+T 门序列的算术计数、T 门成本与单旋转合成下界是核心技术结果。
+https://physh.org/concepts/e4ec4cec-9285-4a0f-b46a-e41838df98af
+
+Quantum information theory
+经典保留信息与非 Clifford 资源之间的交换关系，以及合成模型对资源下界的影响。
+https://physh.org/concepts/076ac9ef-5d09-42b3-a0ea-b99b6ab4f5df
+
+Quantum software
+研究对象包括编译器的流式接口、提交策略和调度限制；该正式标签覆盖软件与编译语境。
+https://physh.org/concepts/3248f582-d541-4ffd-93ec-48a886abd31d
+
+Computational complexity
+经典存储与量子门资源的下界及权衡；选择依据是资源复杂度，而非复杂度类别分离。
+https://physh.org/concepts/a2dbb963-65c6-4422-bfbc-8ae66bdf131d
+
+Information theory — optional
+Fano 不等式、熵与流式信息约束用于建立下界，补充说明经典信息论证明方法。
+https://physh.org/concepts/0cb3aade-0b32-4cc8-ab97-361d839ce3f3
+
+分类取舍
+
+原简稿中的 Quantum computation 改为以 Quantum circuits 为 Primary，并增加
+Quantum gates 和 Quantum software，明确电路、门合成和编译的贡献。
+Quantum algorithms 不作为默认标签：本稿的核心是编译与资源下界。
+Quantum compilation、Clifford+T synthesis、magic states 等作为自由关键词保存于
+keywords_and_physh.txt；本文件仅把已在官方概念页核实的名称列为 PhySH 概念。
+
+官方依据
+
+APS 建议采用与研究内容匹配的具体概念，并选择一个主概念；多数论文使用三至八个
+概念即可，三至八个不是强制上下限。主概念通常来自 Research Areas。
+https://journals.aps.org/authors/physh
+https://physh.org/browse
+
+本次以各概念的官方页面核对英文名称、标识和可见分类。公开概念页与官方 GitHub
+RDF 的部分学科/层级显示不同，故不把 RDF 中的分类路径强行套用到在线选择器。
+官方 RDF 交叉核对来源：
+https://raw.githubusercontent.com/physh-org/PhySH/refs/heads/master/physh.ttl
+
+结构化记录：physh_selection.json（与本文件同目录）
+核对记录：../audit/physh_validation_2026-10-14.json

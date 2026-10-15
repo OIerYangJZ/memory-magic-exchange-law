@@ -1,0 +1,22 @@
+Subject classification and free-text keywords
+Verified: 2026-10-14
+
+Main discipline: Quantum Information, Science & Technology
+Primary PhySH concept: Quantum circuits
+Additional PhySH concepts: Quantum gates; Quantum information theory; Quantum software; Computational complexity
+Optional PhySH concept: Information theory
+
+完整填报步骤、推荐理由和每项官方链接见同目录 physh.txt。
+结构化标识和推荐顺序见同目录 physh_selection.json。
+Research character: theoretical; computational numerical evidence.
+
+Free-text keywords, if a separate field is offered:
+quantum compilation; Clifford+T synthesis; magic states; streaming algorithms; information-theoretic lower bounds; fault-tolerant quantum computing
+
+The free-text keywords are manuscript descriptors; they are not all asserted to be formal PhySH labels.
+
+Official sources checked 2026-10-14:
+https://journals.aps.org/authors/physh
+https://physh.org/browse
+https://raw.githubusercontent.com/physh-org/PhySH/refs/heads/master/physh.ttl
+

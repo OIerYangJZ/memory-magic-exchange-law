@@ -1,0 +1,101 @@
+{
+  "verified_on": "2026-10-14",
+  "manuscript_title": "A Memory–Magic Exchange Law in Streaming Clifford+T Compilation",
+  "status": "recommended_for_manual_selection",
+  "main_discipline": {
+    "label": "Quantum Information, Science & Technology",
+    "id": "510fc218-8774-4547-ab09-fc6cef0c9a03"
+  },
+  "primary_concept": "Quantum circuits",
+  "recommended_concepts": [
+    {
+      "label": "Quantum circuits",
+      "id": "27d61d4c-d801-4705-b4f5-e93e4926bbf1",
+      "primary": true,
+      "official_url": "https://physh.org/concepts/27d61d4c-d801-4705-b4f5-e93e4926bbf1",
+      "rationale": "Streaming circuit compilation and the resource cost of irrevocably emitted circuit segments.",
+      "public_page_disciplines": [
+        "Quantum Information, Science & Technology"
+      ],
+      "public_page_facets": [
+        "Research Areas"
+      ]
+    },
+    {
+      "label": "Quantum gates",
+      "id": "e4ec4cec-9285-4a0f-b46a-e41838df98af",
+      "primary": false,
+      "official_url": "https://physh.org/concepts/e4ec4cec-9285-4a0f-b46a-e41838df98af",
+      "rationale": "Arithmetic counts of Clifford+T words, committed T-count, and single-rotation synthesis lower bounds.",
+      "public_page_disciplines": [
+        "Quantum Information, Science & Technology"
+      ],
+      "public_page_facets": [
+        "Research Areas"
+      ]
+    },
+    {
+      "label": "Quantum information theory",
+      "id": "076ac9ef-5d09-42b3-a0ea-b99b6ab4f5df",
+      "primary": false,
+      "official_url": "https://physh.org/concepts/076ac9ef-5d09-42b3-a0ea-b99b6ab4f5df",
+      "rationale": "Exchange between retained classical phase information and committed non-Clifford resources.",
+      "public_page_disciplines": [
+        "Quantum Information, Science & Technology"
+      ],
+      "public_page_facets": [
+        "Research Areas"
+      ]
+    },
+    {
+      "label": "Quantum software",
+      "id": "3248f582-d541-4ffd-93ec-48a886abd31d",
+      "primary": false,
+      "official_url": "https://physh.org/concepts/3248f582-d541-4ffd-93ec-48a886abd31d",
+      "rationale": "Compiler interfaces, commitment strategies, and scheduling constraints.",
+      "public_page_disciplines": [
+        "Quantum Information, Science & Technology"
+      ],
+      "public_page_facets": [
+        "Research Areas"
+      ]
+    },
+    {
+      "label": "Computational complexity",
+      "id": "a2dbb963-65c6-4422-bfbc-8ae66bdf131d",
+      "primary": false,
+      "official_url": "https://physh.org/concepts/a2dbb963-65c6-4422-bfbc-8ae66bdf131d",
+      "rationale": "Memory and gate-resource lower bounds and tradeoffs, rather than a separation of complexity classes.",
+      "public_page_disciplines": [
+        "Interdisciplinary Physics",
+        "Statistical Physics & Thermodynamics"
+      ],
+      "public_page_facets": [
+        "Research Areas"
+      ]
+    }
+  ],
+  "optional_concepts": [
+    {
+      "label": "Information theory",
+      "id": "0cb3aade-0b32-4cc8-ab97-361d839ce3f3",
+      "primary": false,
+      "official_url": "https://physh.org/concepts/0cb3aade-0b32-4cc8-ab97-361d839ce3f3",
+      "rationale": "Classical entropy and Fano-type information bounds used in the proof.",
+      "public_page_disciplines": [
+        "Statistical Physics & Thermodynamics"
+      ],
+      "public_page_facets": [],
+      "facet_note": "No facet was displayed on the public concept page checked; use the live submission selector placement."
+    }
+  ],
+  "guidance_file": "submission_forms/physh.txt",
+  "keywords_file": "submission_forms/keywords_and_physh.txt",
+  "manuscript_basis": "../../main.tex",
+  "manuscript_sha256": "85e8545d3cd50878d6dd71281850cfa8d643d61e11e2216e558e584af3dbe077",
+  "official_guidelines": "https://journals.aps.org/authors/physh",
+  "official_browser": "https://physh.org/browse",
+  "rdf_cross_check": "https://raw.githubusercontent.com/physh-org/PhySH/refs/heads/master/physh.ttl",
+  "verification_scope": "Labels and identifiers checked against official public concept pages; the logged-in submission selector was not accessed.",
+  "taxonomy_note": "Some discipline/facet assignments in the public concept pages differ from the official GitHub RDF. The recorded assignments describe the public pages checked; the live submission selector controls the selectable placement."
+}

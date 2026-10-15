@@ -1,0 +1,32 @@
+{
+  "checks_passed": true,
+  "scope": "Exact error-conversion identity and historical data provenance; not certification of all sampled gate words.",
+  "benchmarks": [
+    {
+      "file": "data/gridsynth_tau.json",
+      "sha256": "bcd09b653179e2193945f8ef97f087340e236b03a338e19f0fa3d3b5600b5a8f",
+      "nominal_eta": "5e-11",
+      "historical_library_parameter": "1e-10",
+      "guaranteed_excess_over_nominal_eta": "1.562500000000000000002e-32",
+      "tau_mean_unchanged": 102.31815,
+      "sample_size": 20000,
+      "resynthesized_validation_subsample_size": 200,
+      "recorded_subsample_maximum_dproj": 4.9930241115183833e-11,
+      "strict_conversion_identity_checked_dps": 100,
+      "resynthesis_at_corrected_strict_parameter_performed": false
+    },
+    {
+      "file": "data/gridsynth_tau_dproj_eps.json",
+      "sha256": "12607a170df00cbaf256af9832f7f3889531d214ee0225d8637008a013f7780d",
+      "nominal_eta": "1e-10",
+      "historical_library_parameter": "2e-10",
+      "guaranteed_excess_over_nominal_eta": "1.250000000000000000005e-31",
+      "tau_mean_unchanged": 99.27545,
+      "sample_size": 20000,
+      "resynthesized_validation_subsample_size": 200,
+      "recorded_subsample_maximum_dproj": 9.999421322102317e-11,
+      "strict_conversion_identity_checked_dps": 100,
+      "resynthesis_at_corrected_strict_parameter_performed": false
+    }
+  ]
+}
