@@ -1,0 +1,15 @@
+=== k=2 n=186 eps=0.329877 thr=5.1828 1/eps=3.031
+  Lagrange identity: ok=459 bad=0
+  centre 0: capcount=18, distinct areas=9, max fibre=2, total distinct=97, global max fibre=2
+  centre 62: capcount=50, distinct areas=49, max fibre=2, total distinct=179, global max fibre=2
+  centre 93: capcount=72, distinct areas=5, max fibre=16, total distinct=17, global max fibre=16
+=== k=3 n=762 eps=0.189465 thr=12.0533 1/eps=5.278
+  Lagrange identity: ok=7630 bad=0
+  centre 0: capcount=2, distinct areas=1, max fibre=2, total distinct=385, global max fibre=2
+  centre 254: capcount=64, distinct areas=61, max fibre=2, total distinct=745, global max fibre=2
+  centre 381: capcount=104, distinct areas=7, max fibre=16, total distinct=47, global max fibre=32
+=== k=4 n=3066 eps=0.108819 thr=27.8027 1/eps=9.190
+  Lagrange identity: ok=122202 bad=0
+  centre 0: capcount=2, distinct areas=1, max fibre=2, total distinct=1537, global max fibre=2
+  centre 1022: capcount=86, distinct areas=83, max fibre=2, total distinct=3025, global max fibre=2
+  centre 1533: capcount=296, distinct areas=11, max fibre=64, total distinct=135, global max fibre=64
