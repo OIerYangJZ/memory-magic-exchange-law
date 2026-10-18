@@ -1,0 +1,56 @@
+dsh15: Hecke-shell cap-count statistics
+enumerating word shells ...
+  t= 0  shell points =      6  ball points =      6
+  t= 1  shell points =     18  ball points =     24
+  t= 2  shell points =     42  ball points =     66
+  t= 3  shell points =     90  ball points =    156
+  t= 4  shell points =    198  ball points =    354
+  t= 5  shell points =    414  ball points =    768
+  t= 6  shell points =    846  ball points =   1614
+  t= 7  shell points =   1836  ball points =   3450
+  t= 8  shell points =   3732  ball points =   7182
+  t= 9  shell points =   7698  ball points =  14880
+  t=10  shell points =  16386  ball points =  31266
+  t=11  shell points =  34470  ball points =  65736
+  t=12  shell points =  72102  ball points = 137838
+enumeration 44.2 s
+
+A. covering radius of the frame shells (geodesic, S^2)
+   h   |Gamma_h|      eps=2^{-2h/5}?  median  90%%    max    sqrt(log M/M)
+   5       414      0.0152       0.0814  0.1382  0.1957   0.1207
+   6       846      0.0074       0.0583  0.1078  0.1571   0.0893
+   7      1836      0.0034       0.0413  0.0681  0.0991   0.0640
+   8      3732      0.0017       0.0296  0.0524  0.0759   0.0469
+   9      7698      0.0008       0.0204  0.0388  0.0656   0.0341
+  10     16386      0.0004       0.0148  0.0272  0.0588   0.0243
+
+B. frame-shell statistics of N(G), G in a T-count shell
+
+  k=4 T=8: states N=3732, eps=0.10882 (L=3.20), vol=N eps^2/4=11.05,
+     cells=1/eps=9.19, vol^2=122.06, determinant bound (cells)
+     frames h=6, m=846:  mean=9.63 (vol=11.05)  var/mean=0.498
+     max=14   (vol=11.0, cells=9.2)   E[N^4]^(1/4)=10.32   Poisson 3vol^2+vol=377.2
+     single-shell l^4 bound (sum N^4)^(1/4)=55.66   vs 2^L=9.19, vs cells=9.19
+
+  k=5 T=10: states N=16386, eps=0.06250 (L=4.00), vol=N eps^2/4=16.00,
+     cells=1/eps=16.00, vol^2=256.06, determinant bound (cells)
+     frames h=8, m=3732:  mean=17.77 (vol=16.00)  var/mean=2.371
+     max=37   (vol=16.0, cells=16.0)   E[N^4]^(1/4)=21.65   Poisson 3vol^2+vol=784.2
+     single-shell l^4 bound (sum N^4)^(1/4)=169.24   vs 2^L=16.00, vs cells=16.00
+
+  k=6 T=12: states N=72102, eps=0.03590 (L=4.80), vol=N eps^2/4=23.23,
+     cells=1/eps=27.86, vol^2=539.51, determinant bound (cells)
+     frames h=10, m=2500:  mean=25.06 (vol=23.23)  var/mean=2.287
+     max=50   (vol=23.2, cells=27.9)   E[N^4]^(1/4)=28.40   Poisson 3vol^2+vol=1641.8
+     single-shell l^4 bound (sum N^4)^(1/4)=200.85   vs 2^L=27.86, vs cells=27.86
+
+C. epsilon-net + Lipschitz check: max over random caps vs shell max
+  k=4: shell max=14, random-cap max=23, vol=11.0, shell_max+vol=25.0 (Lipschitz allowance)
+  k=5: shell max=37, random-cap max=38, vol=16.0, shell_max+vol=53.0 (Lipschitz allowance)
+
+D. relativisation N(G) <= N_id(T+t(G)) on small instances
+  T=4 h=4 eps=0.3299: max_G N(G)=9, N_id(T+h=8)=215  ok=True
+  T=6 h=4 eps=0.1895: max_G N(G)=7, N_id(T+h=10)=273  ok=True
+  T=6 h=6 eps=0.1895: max_G N(G)=10, N_id(T+h=12)=1083  ok=True
+
+total 48.3 s
