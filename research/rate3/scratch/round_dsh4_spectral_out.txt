@@ -1,0 +1,104 @@
+=== spectral_flat.py (per-band D(W), R(W), E_short(W)) ===
+[c10] k=10 nb=256 nphi=101 rows=204 npairs=524287 lam=20.372 eps=7.812e-03
+   band count B_W: mean 2047.3 (eps*N=4096.0)  min 1918 max 2260
+   D(W): mean 1860.74 median 1779.6 max 2989  (Poisson=B_W~2047, vol^4/lam^? target~172233.3, known<=N=524287)
+   R=D/B_W: mean 0.909 median 0.874 max 1.42   (Poisson 1, spike~vol=20, det bound~vol^2=415)
+   sum_W D(W)/npairs = 0.724   (band-summed variance = N predicted)
+   max cell per row: mean 31.0 max 38 vs lam 20.4 and eps^-1 128
+   low-pass energy E=sum_n S_{8n}^2: mean 5.703e+04  E/B_W^2 mean 1.363e-02
+   D/(E/nphi) mean 3.406  (identity D ~ E/nphi up to folding)
+   occupancy: 3:0.000  4:0.000  5:0.000  6:0.000  7:0.001  8:0.002  9:0.004  10:0.006
+[c11] k=11 nb=446 nphi=176 rows=356 npairs=2097151 lam=26.847 eps=4.484e-03
+   band count B_W: mean 4702.6 (eps*N=9404.3)  min 4308 max 5184
+   D(W): mean 4885.84 median 4858.2 max 6534  (Poisson=B_W~4703, vol^4/lam^? target~519517.8, known<=N=2097151)
+   R=D/B_W: mean 1.039 median 1.033 max 1.43   (Poisson 1, spike~vol=27, det bound~vol^2=721)
+   sum_W D(W)/npairs = 0.829   (band-summed variance = N predicted)
+   max cell per row: mean 40.8 max 51 vs lam 26.8 and eps^-1 223
+   low-pass energy E=sum_n S_{8n}^2: mean 2.277e+05  E/B_W^2 mean 1.032e-02
+   D/(E/nphi) mean 3.845  (identity D ~ E/nphi up to folding)
+   occupancy: 0:0.000  1:0.000  2:0.001  3:0.001  4:0.001  5:0.001  6:0.001  7:0.000
+[c12] k=12 nb=776 nphi=305 rows=620 npairs=8388607 lam=35.474 eps=2.577e-03
+   band count B_W: mean 10808.6 (eps*N=21620.1)  min 10018 max 11520
+   D(W): mean 10776.96 median 10727.5 max 15084  (Poisson=B_W~10809, vol^4/lam^? target~1583529.2, known<=N=8388607)
+   R=D/B_W: mean 0.997 median 0.997 max 1.37   (Poisson 1, spike~vol=35, det bound~vol^2=1258)
+   sum_W D(W)/npairs = 0.797   (band-summed variance = N predicted)
+   max cell per row: mean 53.5 max 65 vs lam 35.5 and eps^-1 388
+   low-pass energy E=sum_n S_{8n}^2: mean 1.039e+06  E/B_W^2 mean 8.904e-03
+   D/(E/nphi) mean 3.193  (identity D ~ E/nphi up to folding)
+   occupancy: 10:0.000  12:0.000  13:0.000  14:0.000  15:0.000  16:0.000  17:0.000  18:0.001
+[c13] k=13 nb=1351 nphi=531 rows=1081 npairs=33554431 lam=46.814 eps=1.480e-03
+   band count B_W: mean 24837.6 (eps*N=49673.5)  min 23736 max 25932
+   D(W): mean 25303.35 median 25262.1 max 59883  (Poisson=B_W~24838, vol^4/lam^? target~4803050.8, known<=N=33554431)
+   R=D/B_W: mean 1.019 median 1.018 max 2.41   (Poisson 1, spike~vol=47, det bound~vol^2=2192)
+   sum_W D(W)/npairs = 0.815   (band-summed variance = N predicted)
+   max cell per row: mean 69.0 max 112 vs lam 46.8 and eps^-1 676
+   low-pass energy E=sum_n S_{8n}^2: mean 4.233e+06  E/B_W^2 mean 6.864e-03
+   D/(E/nphi) mean 3.191  (identity D ~ E/nphi up to folding)
+   occupancy: 13:0.000  14:0.000  15:0.000  16:0.000  17:0.000  18:0.000  19:0.000  20:0.000
+[c14] k=14 nb=2353 nphi=925 rows=1883 npairs=134217727 lam=61.731 eps=8.500e-04
+   band count B_W: mean 57039.2 (eps*N=114082.2)  min 55264 max 59168
+   D(W): mean 60366.76 median 60266.4 max 116094  (Poisson=B_W~57039, vol^4/lam^? target~14521937.3, known<=N=134217727)
+   R=D/B_W: mean 1.058 median 1.055 max 2.05   (Poisson 1, spike~vol=62, det bound~vol^2=3811)
+   sum_W D(W)/npairs = 0.847   (band-summed variance = N predicted)
+   max cell per row: mean 87.2 max 104 vs lam 61.7 and eps^-1 1176
+   low-pass energy E=sum_n S_{8n}^2: mean 1.673e+07  E/B_W^2 mean 5.143e-03
+   D/(E/nphi) mean 3.350  (identity D ~ E/nphi up to folding)
+   occupancy: 0:0.000  1:0.000  2:0.000  3:0.000  4:0.000  5:0.000  29:0.000  30:0.000
+
+=== scaling_fit.py ===
+k=10 nb= 256 npairs=   524287 vol=  20.37 vol^2=      415
+    R: mean 0.909 std 0.157 max 1.42 at z=-0.559
+    sum_W D(W) = 379590   N = 524287   ratio 0.724
+    E/B_W^2 = 1.3628e-02 ; 1/vol = 4.9087e-02 ; ratio 0.278
+    maxcell/lam = 1.87 ; maxcell*eps = 0.297 (1 = determinant level)
+    occupancy: P(0)=0.0000  P(>2vol)=0.0000  P(>vol^2/4=104)=0.00000
+    D/(E/nphi) = 3.406
+k=11 nb= 446 npairs=  2097151 vol=  26.85 vol^2=      721
+    R: mean 1.039 std 0.137 max 1.43 at z=-0.549
+    sum_W D(W) = 1739357   N = 2097151   ratio 0.829
+    E/B_W^2 = 1.0317e-02 ; 1/vol = 3.7248e-02 ; ratio 0.277
+    maxcell/lam = 1.90 ; maxcell*eps = 0.229 (1 = determinant level)
+    occupancy: P(0)=0.0001  P(>2vol)=0.0000  P(>vol^2/4=180)=0.00000
+    D/(E/nphi) = 3.845
+k=12 nb= 776 npairs=  8388607 vol=  35.47 vol^2=     1258
+    R: mean 0.997 std 0.108 max 1.37 at z=-0.512
+    sum_W D(W) = 6681717   N = 8388607   ratio 0.797
+    E/B_W^2 = 8.9043e-03 ; 1/vol = 2.8190e-02 ; ratio 0.316
+    maxcell/lam = 1.83 ; maxcell*eps = 0.168 (1 = determinant level)
+    occupancy: P(0)=0.0000  P(>2vol)=0.0000  P(>vol^2/4=315)=0.00000
+    D/(E/nphi) = 3.193
+k=13 nb=1351 npairs= 33554431 vol=  46.81 vol^2=     2192
+    R: mean 1.019 std 0.086 max 2.41 at z=+0.000
+    sum_W D(W) = 27352919   N = 33554431   ratio 0.815
+    E/B_W^2 = 6.8638e-03 ; 1/vol = 2.1361e-02 ; ratio 0.321
+    maxcell/lam = 2.39 ; maxcell*eps = 0.166 (1 = determinant level)
+    occupancy: P(0)=0.0000  P(>2vol)=0.0000  P(>vol^2/4=548)=0.00000
+    D/(E/nphi) = 3.191
+k=14 nb=2353 npairs=134217727 vol=  61.73 vol^2=     3811
+    R: mean 1.058 std 0.070 max 2.05 at z=+0.000
+    sum_W D(W) = 113670603   N = 134217727   ratio 0.847
+    E/B_W^2 = 5.1431e-03 ; 1/vol = 1.6199e-02 ; ratio 0.317
+    maxcell/lam = 1.68 ; maxcell*eps = 0.088 (1 = determinant level)
+    occupancy: P(0)=0.0003  P(>2vol)=0.0000  P(>vol^2/4=953)=0.00000
+    D/(E/nphi) = 3.350
+
+scaling of E/B_W^2 vs vol (log-log slope over the largest k):
+    slope = -0.850  (flat-spectrum prediction -1)  intercept -1.737
+scaling of Rmean:
+    slope = 0.102  (Poisson prediction 0)
+
+=== top-cell diagnostic (z, phi, count) at k=12,13 ===
+--- k=12  lam=35.4  vol^2(eps^-1)=776
+   z=-0.9343 phi=0.3930 count=  71 count/lam=2.00
+   z=+0.9343 phi=0.3930 count=  71 count/lam=2.00
+   z=+0.4162 phi=0.1250 count=  65 count/lam=1.83
+   z=+0.4162 phi=0.6611 count=  65 count/lam=1.83
+   z=-0.4162 phi=0.1250 count=  65 count/lam=1.83
+   z=-0.4162 phi=0.6611 count=  65 count/lam=1.83
+--- k=13  lam=46.8  vol^2(eps^-1)=1351
+   z=-0.7076 phi=0.0007 count= 112 count/lam=2.39
+   z=+0.7076 phi=0.0007 count= 111 count/lam=2.37
+   z=+0.0000 phi=0.0007 count= 105 count/lam=2.24
+   z=-0.7076 phi=0.7839 count=  91 count/lam=1.95
+   z=+0.7076 phi=0.7839 count=  91 count/lam=1.95
+   z=-0.5004 phi=0.1695 count=  88 count/lam=1.88
