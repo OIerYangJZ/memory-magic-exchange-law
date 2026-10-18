@@ -1,0 +1,60 @@
+==============================================================================
+(a) O_h invariance of the Clifford+T state set (Bloch points, float enumeration)
+t= 2  #distinct Bloch points = 42
+      O (24 rotations)           :  1008 /  1008 images found
+      O_h (48 signed perms)      :  2016 /  2016 images found
+t= 4  #distinct Bloch points = 198
+      O (24 rotations)           :  4752 /  4752 images found
+      O_h (48 signed perms)      :  9504 /  9504 images found
+t= 6  #distinct Bloch points = 846
+      O (24 rotations)           : 20304 / 20304 images found
+      O_h (48 signed perms)      : 40608 / 40608 images found
+t= 8  #distinct Bloch points = 3732
+      O (24 rotations)           : 89568 / 89568 images found
+      O_h (48 signed perms)      : 179136 / 179136 images found
+
+==============================================================================
+(b) dimensions of invariant harmonic subspaces, degree j on S^2
+ j   dim P_j   dim(O-inv)   dim(O_h-inv)
+ 0       1          1            1
+ 1       3          0            0
+ 2       6          0            0
+ 3      10          0            0
+ 4      15          1            1
+ 5      21          0            0
+ 6      28          1            1
+ 7      36          0            0
+ 8      45          1            1
+ 9      55          1            0
+10      66          1            1
+11      78          0            0
+12      91          2            2
+13     105          1            0
+14     120          1            1
+15     136          1            0
+16     153          2            2
+17     171          1            0
+18     190          2            2
+19     210          1            0
+20     231          2            2
+21     253          2            0
+22     276          2            2
+23     300          1            0
+24     325          3            3
+
+==============================================================================
+(c) Galois (sigma_2) lift ambiguity: T-count of sigma_2(canonical lift)
+t=1: lookup radius 1, max rounding err 1.5e-10, fails 0
+      T-count histogram of sigma_2 images: [(1, 72)]
+t=2: lookup radius 2, max rounding err 1.9e-10, fails 0
+      T-count histogram of sigma_2 images: [(0, 24), (2, 144)]
+t=3: lookup radius 3, max rounding err 1.1e-09, fails 0
+      T-count histogram of sigma_2 images: [(1, 72), (3, 288)]
+t=4: lookup radius 4, max rounding err 9.7e-10, fails 0
+      T-count histogram of sigma_2 images: [(0, 12), (2, 132), (4, 256)]
+
+explicit lift dependence at t=1 (T gate):
+  lift 1: w = 1 + zeta8^{-1}  (u-part only) -> sigma_2(w) = 1 - zeta8^{-1};
+          arg(1-zeta8^{-1}) = 3pi/8, so the unitary is R_z(-3pi/4) = T^{-3},
+          T-count 3.
+  lift 2 (canonical quaternion lift, used above): T-count 1 (all 72 T-count-1 words).
