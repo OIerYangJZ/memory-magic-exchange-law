@@ -1,0 +1,25 @@
+k=8 P=256 R'=16.000 eps=0.0118415  N=1048648 (32P^2=2097152)  [0.1s]
+  distinct traces=567  r_tau: mean=1849.47 max=5792  sqrt(N)=1024.0
+  r_tau hist: {8: 2, 48: 4, 64: 4, 96: 8, 112: 4, 160: 4, 208: 4, 240: 4} ...
+  vol=N eps^2/4=36.76   1/eps=84.4   N=1048648   sqrt(N)=1024.0
+   cap 0: N_c=  16  #traces=   8  maxmult= 2  relaxation=   14912   tau1 spread=51.31
+   cap 1: N_c=  48  #traces=  48  maxmult= 1  relaxation=  117504   tau1 spread=46.14
+   cap 2: N_c=   8  #traces=   5  maxmult= 2  relaxation=    8888   tau1 spread=61.94
+   cap 3: N_c= 112  #traces=  64  maxmult= 4  relaxation=  183456   tau1 spread=28.69
+   cap 4: N_c=  32  #traces=  29  maxmult= 2  relaxation=   63128   tau1 spread=45.94
+   cap 5: N_c=  64  #traces=  54  maxmult= 4  relaxation=  146048   tau1 spread=38.83
+  means: N_c=46.7 #traces=34.7 maxmult=2.5 relaxation=8.899e+04
+  ratios: relaxation/vol=2.42e+03  relaxation/(1/eps)=1.05e+03  relaxation/N=0.0849
+
+k=9 P=512 R'=22.627 eps=0.00680118  N=4194376 (32P^2=8388608)  [0.4s]
+  distinct traces=1125  r_tau: mean=3728.33 max=11840  sqrt(N)=2048.0
+  r_tau hist: {8: 2, 80: 4, 128: 16, 256: 4, 272: 4, 352: 8, 384: 8, 480: 8} ...
+  vol=N eps^2/4=48.50   1/eps=147.0   N=4194376   sqrt(N)=2048.0
+   cap 0: N_c=  48  #traces=  48  maxmult= 1  relaxation=  195392   tau1 spread=78.43
+   cap 1: N_c=  48  #traces=  40  maxmult= 2  relaxation=  183936   tau1 spread=65.46
+   cap 2: N_c=   8  #traces=   8  maxmult= 1  relaxation=   35104   tau1 spread=86.91
+   cap 3: N_c=  96  #traces=  84  maxmult= 2  relaxation=  482944   tau1 spread=40.77
+   cap 4: N_c=  40  #traces=  40  maxmult= 1  relaxation=  172768   tau1 spread=64.57
+   cap 5: N_c=  80  #traces=  76  maxmult= 2  relaxation=  420576   tau1 spread=54.91
+  means: N_c=53.3 #traces=49.3 maxmult=1.5 relaxation=2.485e+05
+  ratios: relaxation/vol=5.12e+03  relaxation/(1/eps)=1.69e+03  relaxation/N=0.0592
