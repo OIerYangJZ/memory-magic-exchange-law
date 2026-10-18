@@ -1,0 +1,41 @@
+# round dsh5: output of height_packing.c (gcc -O3 -march=native)
+# usage: ./height_packing k ncaps seed
+
+=== k=8 ncaps=6 seed=7 ===
+k=8 P=256 R'=16.000 eps=0.0118415 #u=80856 #t=80944
+# k=8  states enumerated 1048448 (each state 16x: 8 fibre copies x +-)
+# h over 2e6 random pairs: non-integer 0 ; min 4 ; max 1.049e+06
+# ncaps=6 eps=0.0118415  R'=16.000  delta=eps*R'=0.1895  vol=P^2*eps^2=9.190  1/eps=84.449  R'^4 delta^2=2.35e+03
+#  cap  npts   D_s1       h_min     R'D/sqrt(hmin)   h_med      h_max      min_s2_sep
+    0     16  3.1999e+01  2.000e+00  3.6203e+02         2.313e+05  9.838e+05  2.890e+00
+    1      7  3.0977e+01  1.600e+01  1.2391e+02         8.585e+04  6.191e+05  9.403e+00
+    2      8  3.2000e+01  2.404e+03  1.0442e+01         1.810e+05  7.660e+05  5.126e+00
+    3      8  3.1998e+01  1.912e+03  1.1708e+01         2.367e+05  7.906e+05  7.381e+00
+    4      4  3.1989e+01  6.628e+03  6.2869e+00         1.327e+05  1.024e+06  5.462e+00
+    5     11  3.1985e+01  3.200e+01  9.0467e+01         1.588e+05  9.037e+05  5.177e+00
+
+=== k=9 ncaps=6 seed=7 ===
+k=9 P=512 R'=22.627 eps=0.00680118 #u=323720 #t=323272
+# k=9  states enumerated 4194176 (each state 16x: 8 fibre copies x +-)
+# h over 2e6 random pairs: non-integer 0 ; min 8 ; max 4.17e+06
+# ncaps=6 eps=0.00680118  R'=22.627  delta=eps*R'=0.1539  vol=P^2*eps^2=12.126  1/eps=147.033  R'^4 delta^2=6.21e+03
+#  cap  npts   D_s1       h_min     R'D/sqrt(hmin)   h_med      h_max      min_s2_sep
+    0      9  4.5129e+01  1.050e+04  9.9674e+00         4.852e+05  3.390e+06  9.776e+00
+    1      2  2.0153e+01  4.751e+05  6.6156e-01         4.751e+05  4.751e+05  3.420e+01
+    2      5  4.5254e+01  2.195e+04  6.9112e+00         4.879e+05  1.958e+06  8.307e+00
+    3      6  4.0871e+01  1.224e+03  2.6434e+01         5.103e+05  2.433e+06  5.245e+00
+    4      4  4.4586e+01  1.532e+03  2.5775e+01         1.008e+06  3.586e+06  1.528e+01
+    5      6  4.5097e+01  5.362e+03  1.3935e+01         1.220e+06  2.939e+06  1.457e+01
+
+=== k=10 ncaps=6 seed=7 ===
+k=10 P=1024 R'=32.000 eps=0.00390625 #u=1294080 #t=1293440
+# k=10  states enumerated 16777088 (each state 16x: 8 fibre copies x +-)
+# h over 2e6 random pairs: non-integer 0 ; min 4 ; max 1.666e+07
+# ncaps=6 eps=0.00390625  R'=32.000  delta=eps*R'=0.125  vol=P^2*eps^2=16.000  1/eps=256.000  R'^4 delta^2=1.64e+04
+#  cap  npts   D_s1       h_min     R'D/sqrt(hmin)   h_med      h_max      min_s2_sep
+    0      7  6.3966e+01  1.032e+05  6.3723e+00         4.029e+06  1.602e+07  2.909e+01
+    1     18  6.4000e+01  8.000e+00  7.2408e+02         2.180e+06  1.635e+07  3.012e+00
+    2      9  6.4000e+01  3.272e+03  3.5803e+01         3.926e+06  1.655e+07  1.199e+01
+    3      9  6.3899e+01  1.778e+03  4.8493e+01         3.840e+06  1.345e+07  1.716e+01
+    4     11  6.3999e+01  1.008e+04  2.0394e+01         3.586e+06  1.527e+07  7.430e+00
+    5     12  6.3994e+01  3.236e+03  3.5999e+01         1.076e+06  1.466e+07  6.833e+00
