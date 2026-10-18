@@ -1,0 +1,27 @@
+=== exact identities: states x (level k), arithmetic centres c (level k0) ===
+k=1 k0=0 : cap<->window mismatches 0 / 756
+   k0=0 f=0.5 eps=0.4061  N_cap=1  sum_q r2=1  #occupied q=1  #geom levels=3
+   k0=0 f=1.0 eps=0.5743  N_cap=1  sum_q r2=1  #occupied q=1  #geom levels=5
+   k0=0 f=2.0 eps=0.8123  N_cap=9  sum_q r2=9  #occupied q=2  #geom levels=10
+k=1 k0=1 : cap<->window mismatches 0 / 5292
+k=2 k0=0 : cap<->window mismatches 0 / 3348
+   k0=0 f=0.5 eps=0.2333  N_cap=1  sum_q r2=1  #occupied q=1  #geom levels=3
+   k0=0 f=1.0 eps=0.3299  N_cap=9  sum_q r2=9  #occupied q=2  #geom levels=5
+   k0=0 f=2.0 eps=0.4665  N_cap=9  sum_q r2=9  #occupied q=2  #geom levels=10
+k=2 k0=1 : cap<->window mismatches 0 / 23436
+k=2 k0=2 : cap<->window mismatches 0 / 103788
+k=3 k0=0 : cap<->window mismatches 0 / 13716
+   k0=0 f=0.5 eps=0.1340  N_cap=1  sum_q r2=1  #occupied q=1  #geom levels=3
+   k0=0 f=1.0 eps=0.1895  N_cap=1  sum_q r2=1  #occupied q=1  #geom levels=5
+   k0=0 f=2.0 eps=0.2679  N_cap=1  sum_q r2=1  #occupied q=1  #geom levels=10
+k=3 k0=1 : cap<->window mismatches 0 / 96012
+k=3 k0=2 : cap<->window mismatches 0 / 425196
+k=3 k0=3 : cap<->window mismatches 0 / 1741932
+k=4 k0=0 : cap<->window mismatches 0 / 55188
+   k0=0 f=0.5 eps=0.0769  N_cap=1  sum_q r2=1  #occupied q=1  #geom levels=3
+   k0=0 f=1.0 eps=0.1088  N_cap=1  sum_q r2=1  #occupied q=1  #geom levels=5
+   k0=0 f=2.0 eps=0.1539  N_cap=25  sum_q r2=25  #occupied q=3  #geom levels=11
+k=4 k0=1 : cap<->window mismatches 0 / 386316
+k=4 k0=2 : cap<->window mismatches 0 / 1710828
+k=4 k0=3 : cap<->window mismatches 0 / 7008876
+done
