@@ -1,0 +1,41 @@
+== A. dyadic diagonal for the shift 2^k ==
+   verified for every k <= 20 and every 0<m<2^k:
+   v2(m)=v2(2^k-m); odd parts odd, coprime, and u+u'=2^(k-a).
+   Field version: (n_t) = (sqrt2)^(2t) is supported at (sqrt2) only, so for
+   m+m'=n_t and any prime q != (sqrt2): q|m, q|m' => q|n_t, impossible.
+== B. the ramified prime is unitary ==
+   1+zeta_8 = 1.707106781186547 + 0.707106781186547 i ;  |.|^2 = 3.414213562373095  (2+sqrt2 = 3.414213562373095)
+   arg(1+zeta_8) = 0.392699081698724   (pi/8 = 0.392699081698724)
+   |1-zeta_8|^2 = 0.585786437626905  (2-sqrt2 = 0.585786437626905);  product = 2.000000000000000  = N((1+zeta_8)) = 2
+   (1+zeta_8)^2 = 2.414213562373+2.414213562373i ;  zeta(1+sqrt2)sqrt2 = 2.414213562373+2.414213562373i ;  |diff| = 0.0e+00
+   => P^2 = (sqrt2) * (real positive unit) * (root of unity);  for 8 | l,
+      lambda_l(P)^2 = (sqrt2/|sqrt2|)^l = 1, so |lambda_l(P)| = 1.  The local
+      factor at the ramified prime is a root of unity: no divisor growth.
+== C. model: positive (l=0-type) coefficients, ordinary divisor function ==
+   K=22: sieve up to 4194303 done
+   k=12: S=sum d(m)d(n-m)=  3.353e+05   S/n=  81.865   trivial=sum d(m)=  3.471e+04   S/trivial=  9.661   odd-part sum=7.848e+04  ratio S_odd/S=0.234
+   k=13: S=sum d(m)d(n-m)=  7.890e+05   S/n=  96.316   trivial=sum d(m)=  7.509e+04   S/trivial= 10.507   odd-part sum=1.803e+05  ratio S_odd/S=0.229
+   k=14: S=sum d(m)d(n-m)=  1.834e+06   S/n= 111.932   trivial=sum d(m)=  1.615e+05   S/trivial= 11.353   odd-part sum=4.108e+05  ratio S_odd/S=0.224
+   k=15: S=sum d(m)d(n-m)=  4.218e+06   S/n= 128.715   trivial=sum d(m)=  3.458e+05   S/trivial= 12.198   odd-part sum=9.281e+05  ratio S_odd/S=0.220
+   k=16: S=sum d(m)d(n-m)=  9.612e+06   S/n= 146.668   trivial=sum d(m)=  7.370e+05   S/trivial= 13.043   odd-part sum=2.082e+06  ratio S_odd/S=0.217
+   k=17: S=sum d(m)d(n-m)=  2.173e+07   S/n= 165.789   trivial=sum d(m)=  1.565e+06   S/trivial= 13.887   odd-part sum=4.642e+06  ratio S_odd/S=0.214
+   k=18: S=sum d(m)d(n-m)=  4.878e+07   S/n= 186.078   trivial=sum d(m)=  3.311e+06   S/trivial= 14.732   odd-part sum=1.029e+07  ratio S_odd/S=0.211
+   k=19: S=sum d(m)d(n-m)=  1.088e+08   S/n= 207.536   trivial=sum d(m)=  6.986e+06   S/trivial= 15.576   odd-part sum=2.269e+07  ratio S_odd/S=0.209
+   k=20: S=sum d(m)d(n-m)=  2.413e+08   S/n= 230.163   trivial=sum d(m)=  1.470e+07   S/trivial= 16.420   odd-part sum=4.981e+07  ratio S_odd/S=0.206
+   k=21: S=sum d(m)d(n-m)=  5.326e+08   S/n= 253.959   trivial=sum d(m)=  3.085e+07   S/trivial= 17.264   odd-part sum=1.089e+08  ratio S_odd/S=0.204
+   k=22: S=sum d(m)d(n-m)=  1.170e+09   S/n= 278.923   trivial=sum d(m)=  6.461e+07   S/trivial= 18.108   odd-part sum=2.372e+08  ratio S_odd/S=0.203
+   the sum is a sum of positive terms: |S| = sum|.| , so no cancellation and
+   no power saving is available from the (positive) l = 0 term.
+   dyadic classes at k=22:
+      a= 0: #m= 2097152  sum=1.2825e+08  mean per m= 61.157   (2-adic factor of d(m)d(n-m): 1)
+      a= 1: #m= 1048576  sum=2.3634e+08  mean per m=225.387   (2-adic factor of d(m)d(n-m): 4)
+      a= 2: #m=  524288  sum=2.4411e+08  mean per m=465.594   (2-adic factor of d(m)d(n-m): 9)
+      a= 3: #m=  262144  sum=1.9843e+08  mean per m=756.960   (2-adic factor of d(m)d(n-m): 16)
+      a= 4: #m=  131072  sum=1.4119e+08  mean per m=1077.175   (2-adic factor of d(m)d(n-m): 25)
+      a= 5: #m=   65536  sum=9.2137e+07  mean per m=1405.901   (2-adic factor of d(m)d(n-m): 36)
+      a= 6: #m=   32768  sum=5.6554e+07  mean per m=1725.904   (2-adic factor of d(m)d(n-m): 49)
+      a= 7: #m=   16384  sum=3.3107e+07  mean per m=2020.672   (2-adic factor of d(m)d(n-m): 64)
+      a= 8: #m=    8192  sum=1.8670e+07  mean per m=2279.035   (2-adic factor of d(m)d(n-m): 81)
+      a= 9: #m=    4096  sum=1.0186e+07  mean per m=2486.816   (2-adic factor of d(m)d(n-m): 100)
+      a=10: #m=    2048  sum=5.4116e+06  mean per m=2642.385   (2-adic factor of d(m)d(n-m): 121)
+      a=11: #m=    1024  sum=2.7953e+06  mean per m=2729.812   (2-adic factor of d(m)d(n-m): 144)
