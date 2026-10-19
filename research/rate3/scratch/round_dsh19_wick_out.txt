@@ -1,0 +1,33 @@
+k=8  M=1048648  eps=0.0118415  1/eps=84.4  vol_geo=36.76  (1.5s)
+  A caps: mean=38.6 var=801.6 (vol=36.8)  m4=2134924.0  Wick=1.108  max=152  (max/1e-1=1.80)
+     m4/(vol^2)=1579.87   m4/(3 var^2)=1.108
+  B band a=0.2: |W|=4096  #cells=519  vol=7.9  D=27578.0 (D/vol=3494.37)  Wick=2.58  max/vol=4.05  ell_wick=14.49  parseval=1.3e-16  occ=331
+  B band a=0.5: |W|=2560  #cells=458  vol=5.6  D=17434.8 (D/vol=3119.20)  Wick=2.85  max/vol=4.29  ell_wick=10.87  parseval=1.2e-16  occ=240
+  B band a=0.8: |W|=1536  #cells=314  vol=4.9  D=9894.3 (D/vol=2022.67)  Wick=2.28  max/vol=3.27  ell_wick=18.66  parseval=4.5e-16  occ=152
+     [spike benchmarks: D_spike<=#cells*(1-vol)^2=4.8e+03, Wick_spike=#cells=314, ell_wick_spike=#l=314]
+k=9  M=4194376  eps=0.00680118  1/eps=147.0  vol_geo=48.50  (5.4s)
+  A caps: mean=52.4 var=1249.3 (vol=48.5)  m4=3475009.5  Wick=0.742  max=152  (max/1e-1=1.03)
+     m4/(vol^2)=1477.10   m4/(3 var^2)=0.742
+  B band a=0.2: |W|=13568  #cells=905  vol=15.0  D=114408.9 (D/vol=7631.20)  Wick=4.15  max/vol=3.74  ell_wick=19.72  parseval=2.9e-16  occ=773
+  B band a=0.5: |W|=7424  #cells=798  vol=9.3  D=72756.6 (D/vol=7820.55)  Wick=4.59  max/vol=5.16  ell_wick=26.51  parseval=1.3e-16  occ=524
+  B band a=0.8: |W|=4096  #cells=550  vol=7.4  D=36824.0 (D/vol=4944.62)  Wick=4.45  max/vol=5.37  ell_wick=17.57  parseval=0.0e+00  occ=322
+     [spike benchmarks: D_spike<=#cells*(1-vol)^2=2.3e+04, Wick_spike=#cells=550, ell_wick_spike=#l=550]
+k=10  M=16777288  eps=0.00390625  1/eps=256.0  vol_geo=64.00  (24.0s)
+  A caps: mean=67.4 var=1829.4 (vol=64.0)  m4=7103293.3  Wick=0.707  max=184  (max/1e-1=0.72)
+     m4/(vol^2)=1734.19   m4/(3 var^2)=0.707
+  B band a=0.2: |W|=27392  #cells=1575  vol=17.4  D=160917.3 (D/vol=9252.51)  Wick=2.99  max/vol=2.76  ell_wick=11.92  parseval=3.5e-16  occ=1445
+  B band a=0.5: |W|=17792  #cells=1391  vol=12.8  D=169994.1 (D/vol=13290.35)  Wick=3.90  max/vol=5.00  ell_wick=25.11  parseval=1.3e-16  occ=1060
+  B band a=0.8: |W|=5632  #cells=961  vol=5.9  D=40721.3 (D/vol=6948.36)  Wick=2.93  max/vol=4.10  ell_wick=13.07  parseval=0.0e+00  occ=508
+     [spike benchmarks: D_spike<=#cells*(1-vol)^2=2.3e+04, Wick_spike=#cells=961, ell_wick_spike=#l=961]
+k=9 a=0.2 coarsen=1 #cells=905 vol=15.0 D=114408.9 D/(vol*M)=8.43 Wick=4.15 max/vol=3.74
+k=9 a=0.2 coarsen=2 #cells=452 vol=30.0 D=115471.9 D/(vol*M)=8.51 Wick=4.50 max/vol=2.93
+k=9 a=0.2 coarsen=4 #cells=226 vol=60.0 D=99103.7 D/(vol*M)=7.30 Wick=2.86 max/vol=1.87
+k=9 a=0.2 coarsen=8 #cells=113 vol=120.1 D=91839.4 D/(vol*M)=6.77 Wick=2.21 max/vol=1.53
+k=9 a=0.5 coarsen=1 #cells=798 vol=9.3 D=72756.6 D/(vol*M)=9.80 Wick=4.59 max/vol=5.16
+k=9 a=0.5 coarsen=2 #cells=399 vol=18.6 D=81129.2 D/(vol*M)=10.93 Wick=6.40 max/vol=4.30
+k=9 a=0.5 coarsen=4 #cells=199 vol=37.3 D=83740.3 D/(vol*M)=11.28 Wick=3.78 max/vol=2.57
+k=9 a=0.5 coarsen=8 #cells=99 vol=75.0 D=116683.0 D/(vol*M)=15.72 Wick=4.32 max/vol=2.45
+k=9 a=0.8 coarsen=1 #cells=550 vol=7.4 D=36824.0 D/(vol*M)=8.99 Wick=4.45 max/vol=5.37
+k=9 a=0.8 coarsen=2 #cells=275 vol=14.9 D=38959.9 D/(vol*M)=9.51 Wick=3.74 max/vol=3.76
+k=9 a=0.8 coarsen=4 #cells=137 vol=29.9 D=36386.6 D/(vol*M)=8.88 Wick=3.62 max/vol=2.68
+k=9 a=0.8 coarsen=8 #cells=68 vol=60.2 D=38972.2 D/(vol*M)=9.51 Wick=2.00 max/vol=1.73
