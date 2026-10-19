@@ -1,0 +1,45 @@
+k=8  M=1048648  eps=0.0118415  1/eps=84.4  vol=36.76  (1.2s)
+   global s= 1: classes=54  log2=5.75  (6s=6)  maxocc=65608
+   global s= 2: classes=3510  log2=11.78  (6s=12)  maxocc=4168
+   global s= 3: classes=218550  log2=17.74  (6s=18)  maxocc=328
+   global s= 4: classes=1001253  log2=19.93  (6s=24)  maxocc=16
+   global s= 5: classes=1048644  log2=20.00  (6s=30)  maxocc=2
+   global s= 6: classes=1048648  log2=20.00  (6s=36)  maxocc=1
+   global s= 7: classes=1048648  log2=20.00  (6s=42)  maxocc=1
+   global s= 8: classes=1048648  log2=20.00  (6s=48)  maxocc=1
+   caps=28  mean points=51.4
+     s=1: classes mean=17.3 max=32 | max-class-occ mean=8.71 max=16 | mean occ=2.97
+     s=2: classes mean=49.8 max=104 | max-class-occ mean=1.57 max=8 | mean occ=1.03
+     s=4: classes mean=51.4 max=104 | max-class-occ mean=1.00 max=1 | mean occ=1.00
+     s=6: classes mean=51.4 max=104 | max-class-occ mean=1.00 max=1 | mean occ=1.00
+     s=8: classes mean=51.4 max=104 | max-class-occ mean=1.00 max=1 | mean occ=1.00
+k=9  M=4194376  eps=0.00680118  1/eps=147.0  vol=48.50  (7.9s)
+   global s= 1: classes=54  log2=5.75  (6s=6)  maxocc=262216
+   global s= 2: classes=3510  log2=11.78  (6s=12)  maxocc=16456
+   global s= 3: classes=224694  log2=17.78  (6s=18)  maxocc=1096
+   global s= 4: classes=3511334  log2=21.74  (6s=24)  maxocc=128
+   global s= 5: classes=4178002  log2=21.99  (6s=30)  maxocc=4
+   global s= 6: classes=4194376  log2=22.00  (6s=36)  maxocc=1
+   global s= 7: classes=4194376  log2=22.00  (6s=42)  maxocc=1
+   global s= 8: classes=4194376  log2=22.00  (6s=48)  maxocc=1
+   caps=30  mean points=65.1
+     s=1: classes mean=20.4 max=37 | max-class-occ mean=9.67 max=32 | mean occ=3.18
+     s=2: classes mean=62.1 max=144 | max-class-occ mean=1.80 max=8 | mean occ=1.05
+     s=4: classes mean=65.1 max=160 | max-class-occ mean=1.00 max=1 | mean occ=1.00
+     s=6: classes mean=65.1 max=160 | max-class-occ mean=1.00 max=1 | mean occ=1.00
+     s=8: classes mean=65.1 max=160 | max-class-occ mean=1.00 max=1 | mean occ=1.00
+k=10  M=16777288  eps=0.00390625  1/eps=256.0  vol=64.00  (21.2s)
+   global s= 1: classes=54  log2=5.75  (6s=6)  maxocc=1048648
+   global s= 2: classes=3510  log2=11.78  (6s=12)  maxocc=65608
+   global s= 3: classes=224694  log2=17.78  (6s=18)  maxocc=4168
+   global s= 4: classes=9448118  log2=23.17  (6s=24)  maxocc=328
+   global s= 5: classes=16583461  log2=23.98  (6s=30)  maxocc=16
+   global s= 6: classes=16777284  log2=24.00  (6s=36)  maxocc=2
+   global s= 7: classes=16777288  log2=24.00  (6s=42)  maxocc=1
+   global s= 8: classes=16777288  log2=24.00  (6s=48)  maxocc=1
+   caps=30  mean points=80.0
+     s=1: classes mean=24.4 max=38 | max-class-occ mean=9.13 max=16 | mean occ=3.27
+     s=2: classes mean=75.9 max=148 | max-class-occ mean=2.17 max=8 | mean occ=1.05
+     s=4: classes mean=80.0 max=152 | max-class-occ mean=1.00 max=1 | mean occ=1.00
+     s=6: classes mean=80.0 max=152 | max-class-occ mean=1.00 max=1 | mean occ=1.00
+     s=8: classes mean=80.0 max=152 | max-class-occ mean=1.00 max=1 | mean occ=1.00
