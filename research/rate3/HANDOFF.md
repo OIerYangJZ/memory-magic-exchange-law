@@ -1,4 +1,4 @@
-# research/rate3: handoff (2026-10-02)
+# research/rate3: handoff (2026-10-02; updated 2026-11-30)
 
 The goal is to raise the paper's unconditional exchange rate (arXiv:2609.37368; v2 proves every α < 5/2) to α = 3,
 or to anything above 5/2.
@@ -6,6 +6,7 @@ or to anything above 5/2.
 **Status: not reached. The unconditional rate is still 5/2.** All reasoning is in `NOTES.md` §1–§15 and the numerics
 are in `numerics/RESULTS.md`. This file is a summary and an index. Read it first; then go to NOTES for proofs and
 exact statements. Per-round work log (from 2026-10-02 on): `PROGRESS.md`.
+**All stuck points in one place: PROGRESS round 20 (2026-11-30).**
 
 ## 1. Setting (one paragraph)
 
@@ -78,7 +79,7 @@ same exponent (§8(d)).
 | Rigid 1-dimensional analogues (Cilleruelo–Córdoba, three-gap) | no non-abelian analogue | §5(v), §7, §10(C) |
 | Sup-norm literature (Marshall, Blomer–Michel, Khayutin–Nelson–Steiner) | single-norm bounds are geometry of numbers only; one prime means no averaging | §6 |
 | Process-side loopholes; subspace theorem; expander mixing; Hecke-stable profiles | none / a₀ > 4 / worse than Ramanujan / impossible | §7 |
-| GRH, Lindelöf, Ramanujan, twisted Linnik, density hypothesis | rate ≤ 2 for tube upper bounds | §8(b), §9 |
+| GRH, Lindelöf, Ramanujan, twisted Linnik, density hypothesis | rate ≤ 2 for tube upper bounds. The RH + Dirichlet-GRH proof announced 2026-11-20 (Alpöge, Lean) changes nothing: PROGRESS 2026-11-23 | §8(b), §9 |
 | Decoupling and polynomial methods | window barrier: Archimedean methods see a norm window, one point per cell | §8(f), agent_decoupling |
 | Linnik basic lemma, entropy, flattening, Bourgain–Gamburd | L²/ball inputs are blind to one tube (rigorous no-go) | §8(f), agent_linnik, §13(c) |
 | Auxiliary-prime amplification; van der Corput (non-amenable); products of tube words; local spectral measures; random axes | as stated in §9 | §9 |
@@ -89,6 +90,9 @@ same exponent (§8(d)).
 | Residue classes mod P^τ (midpoints), Hecke-orbit unions, recursive splitting | localisation barrier | §13(c) |
 | Norm-averaged volume law made precise; sub-family {P^τl}; positivity; moments over norms | weight 2^{−τ}; orbit averaging is neutral; loses 2^τ | §15(a) |
 | 3-point correlation: prefix/slope/tree-distance/operator-norm forms; joint σ₁-cap × ∂tree-ball form | all return to depth-τ caps at depth-τ arithmetic points | §15(c) |
+| Uniform square-function targets (EP / SF for all pairs); diagonal Cauchy | probably false at the root (E/(NJ) grows along t ≤ 30); interval certificate against diagonal Cauchy | PROGRESS 16 |
+| δ-method with Voronoi + weight averaging (circle method, harmonic version) | no ε-gain for tubes even conditionally: the dual set is two-dimensional and the dual problem is the original one | PROGRESS 18, scratch/round18 |
+| Variance over almost all centres (BRS Thm 1.7) → sup | local constancy loses the whole gain | PROGRESS 17.3 |
 | Rarity + propagation; determinant + L² interpolation; two-embedding determinant; additive energy; circle method; genus-2 Siegel / Saito–Kurokawa; sieves; incidences; composite-norm lift; additive perturbation; random targets | as stated in §14(c) | §14(c) |
 
 Spectral form of the obstruction (§14(b)):
@@ -115,6 +119,35 @@ Spectral form of the obstruction (§14(b)):
 - **Minimal open problem (M₀)** (§16(i)): Σ_{j≤N^{2/5}}|Σ_x Y_{j0}(ẑ·x)|² ≤ N^{8/5−δ} — zonal Weyl sums of one orbit about the Clifford
   axis; implies the band asymptotic; spectrally it is vertical Sato–Tate at scale 1/log N. Use it as a test of technique: (M₀) is a diagnostic. It neither implies nor is implied by SA (SA needs only the band upper bound), and proving it would not move the rate (PROGRESS round 13).
 
+## 5d. Astra review materials and local rounds 14–19 (2026-10-06/07)
+
+- Astra: six external review bundles dated 2026-10-05, built on 75e8f8e. The first one carried out the task of the cloud
+  brief for rounds 14–17 (spectral data), so that brief was deleted in round 20. The raw folder `Astra/` stays local
+  (38 MB, gitignored); the organised copies are listed below.
+  - Notes: `astra_spectral_notes.md`, `astra_sf_proof.md`, `astra_offdiag.md`.
+  - Scripts and data: `numerics/` and `numerics/data/astra_*`; see `numerics/ASTRA_README.md`.
+- Proven by Astra and checked by us:
+  - SF_η ⇒ rate min(3, 2+2η), where SF_η is a uniform mean square over harmonic degrees;
+  - exact identities;
+  - the midpoint lemma, and short-quotient pairs (length ≤ ≈2t/3);
+  - exact equal-latitude fibres ≤ C_ρN^ρ for arbitrary axes (`astra_longpair.md`, Theorem 1);
+  - pairs with latitude difference ≥ J^{-9/14} (Theorem 2, double centering);
+  - tilted Kesten–McKay at ẑ.
+- Remaining: Astra's (8), (11), (19) and (4.3), i.e. long, close but unequal latitude pairs. They contain M₀ (x = y = ẑ).
+- Test G (`numerics/zonal.c`) shows the square function is at the random level at generic pairs. Its excess sits at
+  low-height arithmetic pairs, which is exactly where cap counts are already fine by the divisor bound.
+- An expert reply (2026-10-05, private) uses Deligne-level inputs; on our tubes this gives bound (R). The correspondence
+  stays local.
+- Status table ("how far from > 5/2"): PROGRESS round 15.
+- Rounds 16–19: the endpoint bundles (single-curve EP ⇒ any α < 3; microscopic strips) are correct but leave the same gap;
+  uniform EP/SF is probably the wrong target; the harmonic δ-method gives tubes nothing; openai/math 007/015/023 do not apply.
+
+## 5e. Stuck points (2026-11-30)
+
+One core gap: beyond-square-root cancellation for a single Hecke orbit at a single prime (A1). The geometric window barrier,
+the point-value weights on the spectral side, Astra's remaining long-pair terms and the absence of any conditional theorem
+are its faces on each route (A2–A5). Full table, dead targets, numerical blocks and open decisions: PROGRESS round 20.
+
 ## 6. Corrections inside NOTES (read the corrected versions)
 
 - The §6 side remark on multi-prime gate sets is corrected in §9.
@@ -134,6 +167,8 @@ Spectral form of the obstruction (§14(b)):
   - `orbit.c`: Hecke-ball orbits (Test C).
   - `brute.py`: brute-force check.
   - `analyze.py`: statistics.
+  - `zonal.c`: the zonal square function (Test G).
+  - Astra's scripts: see `numerics/ASTRA_README.md`.
 - **Earlier related work.**
   - `research/conditional3/`: Theorem 1 (H ⇒ 3), moments, Theorem U.
   - `research/uniform52/`: the 5/2 proof, continuum reduction plus z3.

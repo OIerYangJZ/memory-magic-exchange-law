@@ -94,7 +94,7 @@ the rate.
   provable by present methods; it amounts to effective equidistribution of the fluctuation density at a shrinking
   scale.
 
-## Test C: Hecke-ball tubes, rounds ≥ 3 (`orbit.c`, outputs `orbit_20_24.txt`, `orbit_28_30.txt`)
+## Test C: Hecke-ball tubes, rounds ≥ 3 (`orbit.c`, outputs `data/orbit_20_24.txt`, `data/orbit_28_30.txt`)
 
 For rounds t ≥ 2 the source is arithmetic: φ = V|0⟩, with V a Clifford+T word of T-count h (NOTES §7).
 
@@ -174,3 +174,82 @@ local relative std from neighbour differences (removes the smooth z-trend), L = 
 - *Independent recheck (2026-10-03, local session).* Recomputed from the stored server files `c12…c16_{A,L}.bin` with numpy: rows
   k = 12–15 reproduce to all printed digits; second differences give the same local std (0.0253, 0.0194, 0.0120, 0.0083, 0.0061);
   k = 16 added. rel. std·√L stays in 0.75–0.83 over a 20-fold range of L.
+
+## Test G: the zonal square function E_t(J;x,y) of `Astra/PROOF_STATUS.md` (2026-10-06, local; `zonal.c`)
+
+Definition (Astra (4), (6)):
+- G_t is the parity ball of projective Clifford+T words, of minimal T-count s ≤ t with s ≡ t (mod 2).
+  |G_t| = 24(2^{t+1} − 1), and the word totals are checked.
+- S_j = Σ_{g∈G_t} P_j(⟨x, R(g)y⟩).
+- E_t(J;x,y) = Σ_{2≤j≤J, j even} (2j+1) S_j²/576.
+- N = 2^t. Each S_j is computed exactly per word (Legendre recurrence, batched).
+
+**Reproduction.** At x = y = ẑ, E/(NJ) agrees with Astra's `root_energy_scaling.json` to all four printed digits.
+For example t = 12: 3.519, 4.787, 6.829, 8.013, 8.749, 9.351 for J = 100, 200, 400, 600, 800, 1000. The t = 16 values
+also agree.
+
+**Generic against arithmetic pairs.** E/(NJ) at J = 100 and J = 1000:
+
+| pair (x, y) | t = 20 | t = 24 |
+|---|---|---|
+| generic, generic | 0.03, 0.03 | 0.03, 0.04 |
+| ẑ, generic (the r = 2 case) | 0.38, 0.26 | – |
+| ẑ, ẑ (root) | 3.80, 8.72 | 3.26, 10.30 |
+
+- Generic pairs sit exactly at the random-phase prediction (|S_j|² ≈ |G_t|/(2j+1) gives E/(NJ) ≈ 0.04). They are
+  flat in J and t, which is η = 1/2 in SF_η.
+- At the root, E is ~300× larger, and its per-degree contribution grows with j: the means of (2j+1)S_j²/(576N)
+  over j ∈ [2, 50) and [700, 1000) are 4.4 and 26.3 at t = 24.
+  - Exact coincidences of latitudes explain the size. A latitude value about ẑ is shared by r(m)r(n − m) states,
+    about 130 words on average, with divisor-type variance.
+- **Decay with arithmetic height.** Take x_h = (HT)^h ẑ, at t = 20 and J = 100, 1000:
+
+  | h | E(x_h, x_h)/(NJ) | E(x_h, ẑ)/(NJ) |
+  |---|---|---|
+  | 0, 1 | 3.80, 8.72 | – |
+  | 2 | 1.31, 4.13 | 1.81, 5.05 |
+  | 3 | 0.65, 1.85 | 0.84, 2.99 |
+  | 4 | 0.21, 0.75 | 0.60, 1.73 |
+  | 5 | 0.14, 0.34 | 0.44, 0.98 |
+  | 6 | 0.10, 0.19 | 0.21, 0.66 |
+  | 8 | 0.09, 0.12 | 0.24, 0.40 |
+
+  - Moving 0.01 rad off ẑ gives E(x, x)/(NJ) = 2.62 at J = 100 (root-like, since 1/J = 0.01), but 0.66 at J = 1000.
+    So the excess is localised within ≈ 1/J of low-height arithmetic pairs.
+
+**Reading.**
+- The square function has a "major arc / minor arc" structure. It sits at the random level away from low-height
+  arithmetic pairs. It is larger, and grows slowly with J, near them.
+- At the doubly arithmetic pair (ẑ, ẑ), the case x = y = ẑ of SF is M₀ (NOTES §16(i)).
+- The cap counts at such pairs obey the volume law by the divisor bound (Thm. clifford, with loss 2^h). So the
+  uniform-in-(x,y) SF demands more at arithmetic pairs than the rate needs: Cauchy–Schwarz over j penalises exact
+  latitude coincidences that a linear cap sum does not see.
+- The growth at the root over J ≤ 1000 is ≈ ×2 per factor 12 in J along the critical curve. It is not resolved
+  whether this is a power (which would cap SF at the root at some η < 1/2) or a logarithm.
+
+### Test G, continued: along Astra's endpoint curve J = N^{1/3} (2026-10-07)
+
+E/(NJ) with the sharp cutoff j ≤ J, using `zonal.c`, exact per word. Astra's smoothed S satisfies E ≤ e·S.
+
+| t | J | root (ẑ, ẑ) | mixed (ẑ, generic) | generic pair |
+|---|---|---|---|---|
+| 12 | 16 | 0.914 | 0.110 | 0.008 |
+| 15 | 32 | 2.368 | 0.323 | 0.039 |
+| 18 | 64 | 2.646 | 0.237 | 0.018 |
+| 21 | 128 | 3.367 | 0.295 | 0.035 |
+| 24 | 256 | 5.874 | 0.395 | 0.037 |
+| 27 | 512 | 8.049 | 0.253 | 0.034 |
+| 30 | 1024 | 11.298 | – | – |
+
+The t = 30 root run enumerated 5.15·10^{10} words in 20 minutes.
+
+- Mixed and generic pairs are flat, i.e. at the random level.
+- At the root the ratio grows. From t = 18 to t = 30 it rises ×4.3 while J rises ×16, about J^{0.5} = N^{0.17}. The
+  factors per 3 steps of t are 1.27, 1.74, 1.37 and 1.40.
+- This range cannot tell a power from a polylogarithm such as t³.
+- If the growth is a power, Astra's EP (S ≤ C_η N^{4/3+η} for every η > 0, uniformly in x and y) is false at x = y = ẑ.
+  The cap counts there obey the volume law by the divisor bound, so in that case EP would demand strictly more than
+  the rate needs.
+- This matches Astra's Funk model, in which caps are optimal at every radius but S ≍ N^{5/3} at the Clifford pole.
+- The per-degree energy at the root depends on j mod 4: means 29.4 for j ≡ 0 and 16.2 for j ≡ 2 (mod 4), at t = 24.
+  This is the sign pattern of P_j(0), i.e. of the equatorial Clifford images of ẑ, the same mechanism as the model.

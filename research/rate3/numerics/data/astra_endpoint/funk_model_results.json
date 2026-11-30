@@ -1,0 +1,122 @@
+{
+  "scope": "Abstract positive-operator model, NOT the actual Clifford+T Hecke operator.",
+  "a": "1/16",
+  "exact_checks": {
+    "nmax": 1000,
+    "all_exact_inequalities_pass": true
+  },
+  "integral": "1/30",
+  "runs": [
+    {
+      "L": 8,
+      "N": 512,
+      "max_degree": 320,
+      "S_over_a2_N_L2_partial": 0.0031901209614646348,
+      "tail_bound_for_ratio": 3.432250653394929e-53,
+      "proved_limit": 0.00235785100876882,
+      "relative_difference_from_limit": 0.35297817784101393,
+      "max_abs_nonconstant_multiplier_without_a_sqrtN": 0.25312784245336345
+    },
+    {
+      "L": 16,
+      "N": 4096,
+      "max_degree": 640,
+      "S_over_a2_N_L2_partial": 0.0029647951591969886,
+      "tail_bound_for_ratio": 4.213072943451133e-53,
+      "proved_limit": 0.00235785100876882,
+      "relative_difference_from_limit": 0.25741412335679836,
+      "max_abs_nonconstant_multiplier_without_a_sqrtN": 0.2686534075624469
+    },
+    {
+      "L": 32,
+      "N": 32768,
+      "max_degree": 1280,
+      "S_over_a2_N_L2_partial": 0.002695021382656861,
+      "tail_bound_for_ratio": 4.647504485429488e-53,
+      "proved_limit": 0.00235785100876882,
+      "relative_difference_from_limit": 0.14299901589799724,
+      "max_abs_nonconstant_multiplier_without_a_sqrtN": 0.2742643455613785
+    },
+    {
+      "L": 64,
+      "N": 262144,
+      "max_degree": 2560,
+      "S_over_a2_N_L2_partial": 0.0025332742325341368,
+      "tail_bound_for_ratio": 4.875894800645332e-53,
+      "proved_limit": 0.00235785100876882,
+      "relative_difference_from_limit": 0.0743996219917713,
+      "max_abs_nonconstant_multiplier_without_a_sqrtN": 0.2775434623298301
+    },
+    {
+      "L": 128,
+      "N": 2097152,
+      "max_degree": 5120,
+      "S_over_a2_N_L2_partial": 0.0024471403053759125,
+      "tail_bound_for_ratio": 4.992894339250661e-53,
+      "proved_limit": 0.00235785100876882,
+      "relative_difference_from_limit": 0.037868930765780684,
+      "max_abs_nonconstant_multiplier_without_a_sqrtN": 0.2791239491887281
+    },
+    {
+      "L": 256,
+      "N": 16777216,
+      "max_degree": 10240,
+      "S_over_a2_N_L2_partial": 0.0024028801544677286,
+      "tail_bound_for_ratio": 5.052095877812216e-53,
+      "proved_limit": 0.00235785100876882,
+      "relative_difference_from_limit": 0.019097536498890566,
+      "max_abs_nonconstant_multiplier_without_a_sqrtN": 0.2799179226712541
+    },
+    {
+      "L": 512,
+      "N": 134217728,
+      "max_degree": 20480,
+      "S_over_a2_N_L2_partial": 0.0023804610136215717,
+      "tail_bound_for_ratio": 5.081872131571743e-53,
+      "proved_limit": 0.00235785100876882,
+      "relative_difference_from_limit": 0.009589242394309583,
+      "max_abs_nonconstant_multiplier_without_a_sqrtN": 0.2803207497218171
+    },
+    {
+      "L": 1024,
+      "N": 1073741824,
+      "max_degree": 40960,
+      "S_over_a2_N_L2_partial": 0.0023691798286717214,
+      "tail_bound_for_ratio": 5.096804132207047e-53,
+      "proved_limit": 0.00235785100876882,
+      "relative_difference_from_limit": 0.004804722546407625,
+      "max_abs_nonconstant_multiplier_without_a_sqrtN": 0.2805221999814752
+    },
+    {
+      "L": 2048,
+      "N": 8589934592,
+      "max_degree": 81920,
+      "S_over_a2_N_L2_partial": 0.0023635213721402344,
+      "tail_bound_for_ratio": 5.104281101128333e-53,
+      "proved_limit": 0.00235785100876882,
+      "relative_difference_from_limit": 0.0024048862079606437,
+      "max_abs_nonconstant_multiplier_without_a_sqrtN": 0.28062298012203274
+    },
+    {
+      "L": 4096,
+      "N": 68719476736,
+      "max_degree": 163840,
+      "S_over_a2_N_L2_partial": 0.002360687679091755,
+      "tail_bound_for_ratio": 5.108022327750183e-53,
+      "proved_limit": 0.00235785100876882,
+      "relative_difference_from_limit": 0.0012030744573703345,
+      "max_abs_nonconstant_multiplier_without_a_sqrtN": 0.2806733838598661
+    },
+    {
+      "L": 8192,
+      "N": 549755813888,
+      "max_degree": 327680,
+      "S_over_a2_N_L2_partial": 0.002359269716167247,
+      "tail_bound_for_ratio": 5.109893626602052e-53,
+      "proved_limit": 0.00235785100876882,
+      "relative_difference_from_limit": 0.0006016950999663262,
+      "max_abs_nonconstant_multiplier_without_a_sqrtN": 0.28069858913501583
+    }
+  ],
+  "status": "Auxiliary model theorem only; EP and equation (13) are not proved or disproved."
+}

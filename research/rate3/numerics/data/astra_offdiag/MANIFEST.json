@@ -1,0 +1,37 @@
+{
+  "status": "Full off-diagonal upper bound not proved; partial theorems and validations supplied.",
+  "files": {
+    "PROOF_UPDATE.md": {
+      "bytes": 15035,
+      "sha256": "28dc29e8859491c0441af0f78f580167cf36b1a0f0e5a3e6b3f6bc5bb80b9c4d"
+    },
+    "README.md": {
+      "bytes": 1000,
+      "sha256": "186f59e957f69c4ded2e56e13d981e77dfe7280e3918d0d11e2fd31ff17267c1"
+    },
+    "check_fusion.py": {
+      "bytes": 688,
+      "sha256": "382c87902d5cfad9fa9ed807ac0b169a5bdd47e6306bc17dbce40cdf7a080946"
+    },
+    "check_kernel.py": {
+      "bytes": 2332,
+      "sha256": "158a2018203f9d4217c32e121d16a54396269088f462ccfed7033fbe8fdc4e24"
+    },
+    "check_midpoints.py": {
+      "bytes": 3384,
+      "sha256": "ef3901647db2c97965f7ba460a35ebd376151e785056480a36388a65a592e01d"
+    },
+    "fusion_validation.json": {
+      "bytes": 224,
+      "sha256": "13bfa8c48f37edec0e44711b946a485eda45588b672a5e4bc61b9b1578533842"
+    },
+    "kernel_validation.json": {
+      "bytes": 3927,
+      "sha256": "93766b147ec8beb9b277a92e82c4ac43bed1914884ddc298981299c97f8ffc8e"
+    },
+    "midpoint_validation.json": {
+      "bytes": 404,
+      "sha256": "5dc6a0c5d4143160fc87aa7e64b8c9cee3a0d4cf3910ad1ffa5e5c91b9db869b"
+    }
+  }
+}

@@ -24,3 +24,8 @@ qip/
 arxiv/v*/
 .claude/settings.local.json
 research/colab/HOST
+
+# research/rate3: raw external review bundles and the regenerable spectral cache stay local
+research/rate3/Astra/
+research/rate3/numerics/data/astra_spectral/spectral_data/
+research/rate3/private/

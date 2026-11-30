@@ -1,0 +1,24 @@
+{
+  "exact_arithmetic": true,
+  "matrices_checked": 4560,
+  "intersection_set_checks": 72,
+  "pair_histograms": [
+    {
+      "t": 1,
+      "parity_ball_size": 72,
+      "quotient_histogram": {
+        "0": 1728,
+        "2": 3456
+      }
+    },
+    {
+      "t": 2,
+      "parity_ball_size": 168,
+      "quotient_histogram": {
+        "0": 4032,
+        "2": 10368,
+        "4": 13824
+      }
+    }
+  ]
+}
