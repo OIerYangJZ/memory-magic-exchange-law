@@ -1,0 +1,116 @@
+{
+  "status": "Identities verified numerically; requested uniform estimate not proved.",
+  "max_relative_error": 2.158876451431078e-14,
+  "records": [
+    {
+      "kind": "one_endpoint_integral",
+      "J": 20,
+      "t": 0,
+      "quadrature": 0.5949888433915743,
+      "spectral": 0.5949888433915748,
+      "relative_error": 4.440892098500626e-16,
+      "ramanujan_bound": 10.0
+    },
+    {
+      "kind": "one_endpoint_integral",
+      "J": 20,
+      "t": 5,
+      "quadrature": 47.440097164944056,
+      "spectral": 47.44009716494408,
+      "relative_error": 4.493304893261201e-16,
+      "ramanujan_bound": 11520.0
+    },
+    {
+      "kind": "one_endpoint_integral",
+      "J": 40,
+      "t": 12,
+      "quadrature": 9091.109216514393,
+      "spectral": 9091.10921651442,
+      "relative_error": 3.001266446521583e-15,
+      "ramanujan_bound": 13844480.0
+    },
+    {
+      "kind": "positive_product_formula",
+      "u": -0.32146441736983933,
+      "v": -0.1941135287481306,
+      "relative_error": 1.9928587694449674e-14
+    },
+    {
+      "kind": "positive_product_formula",
+      "u": -0.6259889874254827,
+      "v": -0.10365165451713354,
+      "relative_error": 7.882583474838611e-15
+    },
+    {
+      "kind": "positive_product_formula",
+      "u": 0.2558821683207013,
+      "v": 0.5225066010758384,
+      "relative_error": 1.545566355452744e-14
+    },
+    {
+      "kind": "positive_product_formula",
+      "u": 0.04101539562728318,
+      "v": -0.0056546509851080895,
+      "relative_error": 2.158876451431078e-14
+    },
+    {
+      "kind": "positive_product_formula",
+      "u": -0.4203025144322825,
+      "v": -0.540044032284291,
+      "relative_error": 1.6380297245852432e-14
+    },
+    {
+      "kind": "positive_product_formula",
+      "u": 0.20780591777003998,
+      "v": -0.9061554037930697,
+      "relative_error": 7.216449660063518e-16
+    },
+    {
+      "kind": "positive_product_formula",
+      "u": -0.5215065680210536,
+      "v": 0.6824899734960534,
+      "relative_error": 8.881784197001252e-16
+    },
+    {
+      "kind": "positive_product_formula",
+      "u": -0.8199833067684499,
+      "v": 0.9279382855424649,
+      "relative_error": 8.326672684688674e-17
+    },
+    {
+      "kind": "positive_product_formula",
+      "u": -0.9638750793815578,
+      "v": 0.7495262237001503,
+      "relative_error": 4.440892098500626e-16
+    },
+    {
+      "kind": "positive_product_formula",
+      "u": 0.23998493447824765,
+      "v": -0.5691816092554662,
+      "relative_error": 3.4416913763379853e-15
+    },
+    {
+      "kind": "positive_product_formula",
+      "u": 0.7118361853798159,
+      "v": -0.30930067094032965,
+      "relative_error": 1.5543122344752192e-15
+    },
+    {
+      "kind": "positive_product_formula",
+      "u": -0.08882986612065857,
+      "v": 0.4070890781791936,
+      "relative_error": 1.021405182655144e-14
+    },
+    {
+      "kind": "centered_positive_pair_identity",
+      "t": 2,
+      "r": 0.5,
+      "J": 100,
+      "word_count": 168,
+      "spectral": 0.001970552770951507,
+      "pair_minus_main": 0.001970552770949041,
+      "direct": 0.001970552770951516,
+      "error": 2.4659094211010313e-15
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "exact_matrix_checks": true,
+  "matrices_checked": 36816,
+  "matrix_rows": [
+    {
+      "t": 0,
+      "shell_size": 24,
+      "common_denominator": 1
+    },
+    {
+      "t": 1,
+      "shell_size": 72,
+      "common_denominator": 2
+    },
+    {
+      "t": 2,
+      "shell_size": 144,
+      "common_denominator": 2
+    },
+    {
+      "t": 3,
+      "shell_size": 288,
+      "common_denominator": 4
+    },
+    {
+      "t": 4,
+      "shell_size": 576,
+      "common_denominator": 4
+    },
+    {
+      "t": 5,
+      "shell_size": 1152,
+      "common_denominator": 8
+    },
+    {
+      "t": 6,
+      "shell_size": 2304,
+      "common_denominator": 8
+    },
+    {
+      "t": 7,
+      "shell_size": 4608,
+      "common_denominator": 16
+    },
+    {
+      "t": 8,
+      "shell_size": 9216,
+      "common_denominator": 16
+    },
+    {
+      "t": 9,
+      "shell_size": 18432,
+      "common_denominator": 32
+    }
+  ],
+  "kernel_checks_floating_point_only": true,
+  "warning": "Neither the microscopic sampling theorem nor the asymptotic supremum was numerically certified.",
+  "number_of_kernel_cases": 9,
+  "max_scaled_pair_discrepancy": 1.1890488593735427e-13,
+  "max_scaled_linear_discrepancy": 4.937612938284782e-15,
+  "min_grid_poisson_to_J_squared_ratio": 0.7071421385880752,
+  "kernel_rows": [
+    {
+      "t": 2,
+      "J": 2.0,
+      "axes_case": 0,
+      "parity_ball_size": 168,
+      "pair_square_function": 1.9292702381860138,
+      "legendre_square_function": 1.9292702381860283,
+      "scaled_pair_discrepancy": 7.481014859638008e-15,
+      "scaled_linear_discrepancy": 6.661338147750939e-16,
+      "cap_mass": 0.16666666666666666,
+      "poisson_majorant": 12.842764882902708,
+      "cauchy_schwarz_majorant": 25.111853816708752
+    },
+    {
+      "t": 2,
+      "J": 2.0,
+      "axes_case": 1,
+      "parity_ball_size": 168,
+      "pair_square_function": 0.04946520707429869,
+      "legendre_square_function": 0.04946520707430088,
+      "scaled_pair_discrepancy": 2.192690473634684e-15,
+      "scaled_linear_discrepancy": 8.465450562766819e-16,
+      "cap_mass": 0.375,
+      "poisson_majorant": 13.778138240198862,
+      "cauchy_schwarz_majorant": 15.779261996659042
+    },
+    {
+      "t": 2,
+      "J": 2.0,
+      "axes_case": 2,
+      "parity_ball_size": 168,
+      "pair_square_function": 0.062228923637185574,
+      "legendre_square_function": 0.0622289236371896,
+      "scaled_pair_discrepancy": 4.0245584642661925e-15,
+      "scaled_linear_discrepancy": 4.440892098500626e-16,
+      "cap_mass": 0.375,
+      "poisson_majorant": 13.439217993230836,
+      "cauchy_schwarz_majorant": 15.99565806509529
+    },
+    {
+      "t": 3,
+      "J": 2.0,
+      "axes_case": 0,
+      "parity_ball_size": 360,
+      "pair_square_function": 1.8785790800774294,
+      "legendre_square_function": 1.8785790800774738,
+      "scaled_pair_discrepancy": 2.363963351661236e-14,
+      "scaled_linear_discrepancy": 3.4277453581630825e-16,
+      "cap_mass": 0.16666666666666666,
+      "poisson_majorant": 27.408855306054306,
+      "cauchy_schwarz_majorant": 40.964901327643375
+    },
+    {
+      "t": 3,
+      "J": 2.0,
+      "axes_case": 1,
+      "parity_ball_size": 360,
+      "pair_square_function": 0.007998446193653308,
+      "legendre_square_function": 0.007998446193670199,
+      "scaled_pair_discrepancy": 1.689100248558617e-14,
+      "scaled_linear_discrepancy": 5.689893001203927e-16,
+      "cap_mass": 0.9583333333333334,
+      "poisson_majorant": 30.14589076353947,
+      "cauchy_schwarz_majorant": 30.715472261093197
+    },
+    {
+      "t": 3,
+      "J": 2.0,
+      "axes_case": 2,
+      "parity_ball_size": 360,
+      "pair_square_function": 0.11233356753720614,
+      "legendre_square_function": 0.11233356753723338,
+      "scaled_pair_discrepancy": 2.724209746673978e-14,
+      "scaled_linear_discrepancy": 1.27675647831893e-15,
+      "cap_mass": 0.7916666666666666,
+      "poisson_majorant": 29.083333452767913,
+      "cauchy_schwarz_majorant": 32.6812960154338
+    },
+    {
+      "t": 4,
+      "J": 2.5198420997897464,
+      "axes_case": 0,
+      "parity_ball_size": 744,
+      "pair_square_function": 6.102162119834475,
+      "legendre_square_function": 6.102162119834619,
+      "scaled_pair_discrepancy": 2.37248830116372e-14,
+      "scaled_linear_discrepancy": 1.6263298331051935e-15,
+      "cap_mass": 1.5,
+      "poisson_majorant": 41.29379187461734,
+      "cauchy_schwarz_majorant": 54.74269711568969
+    },
+    {
+      "t": 4,
+      "J": 2.5198420997897464,
+      "axes_case": 1,
+      "parity_ball_size": 744,
+      "pair_square_function": 0.5649513096567489,
+      "legendre_square_function": 0.5649513096568413,
+      "scaled_pair_discrepancy": 9.237055564881302e-14,
+      "scaled_linear_discrepancy": 4.937612938284782e-15,
+      "cap_mass": 1.0416666666666667,
+      "poisson_majorant": 37.754402718895335,
+      "cauchy_schwarz_majorant": 43.83012098632062
+    },
+    {
+      "t": 4,
+      "J": 2.5198420997897464,
+      "axes_case": 2,
+      "parity_ball_size": 744,
+      "pair_square_function": 0.7061575156500339,
+      "legendre_square_function": 0.7061575156501528,
+      "scaled_pair_discrepancy": 1.1890488593735427e-13,
+      "scaled_linear_discrepancy": 3.0661197882441533e-15,
+      "cap_mass": 1.0416666666666667,
+      "poisson_majorant": 37.506439821737466,
+      "cauchy_schwarz_majorant": 44.393326810358886
+    }
+  ]
+}

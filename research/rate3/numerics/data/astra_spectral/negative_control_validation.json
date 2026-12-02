@@ -1,0 +1,31 @@
+{
+  "arithmetic": "exact Fraction",
+  "a": "1/2",
+  "checks": [
+    {
+      "t": 2,
+      "matching_polynomial_degrees_through": 0,
+      "normalized_moving_shell_moment": "3/10"
+    },
+    {
+      "t": 4,
+      "matching_polynomial_degrees_through": 2,
+      "normalized_moving_shell_moment": "3/14"
+    },
+    {
+      "t": 8,
+      "matching_polynomial_degrees_through": 6,
+      "normalized_moving_shell_moment": "3/22"
+    },
+    {
+      "t": 12,
+      "matching_polynomial_degrees_through": 10,
+      "normalized_moving_shell_moment": "1/10"
+    },
+    {
+      "t": 20,
+      "matching_polynomial_degrees_through": 18,
+      "normalized_moving_shell_moment": "3/46"
+    }
+  ]
+}

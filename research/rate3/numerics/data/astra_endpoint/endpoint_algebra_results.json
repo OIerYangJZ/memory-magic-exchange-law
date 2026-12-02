@@ -1,0 +1,45 @@
+{
+  "exact_arithmetic": true,
+  "warning": "No endpoint or near-pair upper bound is assumed proved.",
+  "polynomial_variables": 8,
+  "polynomial_degree": 6,
+  "sampler_degree_parameter": 233846052,
+  "minimum_gap_exponent_slope": 215236129678111359048,
+  "minimum_gap_exponent_intercept": 17434126503999278512956,
+  "sufficient_micro_exponent": 8717063251999639256484,
+  "round_micro_exponent": 1000000000000000000000000,
+  "endpoint_power_budget": {
+    "N_2S": "11/9",
+    "NJ": "4/3",
+    "error_1": "4/3",
+    "error_2": "23/18",
+    "centered_far": "61/48",
+    "diagonal_spectral_error": "7/6"
+  },
+  "conditional_rate_margins": [
+    {
+      "alpha": "5/2",
+      "eta": "1/15",
+      "beta": "11/30",
+      "margin": "1/30"
+    },
+    {
+      "alpha": "11/4",
+      "eta": "1/33",
+      "beta": "23/66",
+      "margin": "1/66"
+    },
+    {
+      "alpha": "29/10",
+      "eta": "1/87",
+      "beta": "59/174",
+      "margin": "1/174"
+    },
+    {
+      "alpha": "299/100",
+      "eta": "1/897",
+      "beta": "599/1794",
+      "margin": "1/1794"
+    }
+  ]
+}

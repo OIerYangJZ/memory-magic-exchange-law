@@ -1,0 +1,95 @@
+{
+  "roundoff_certified": false,
+  "scope": "one fixed source and target",
+  "tail_uses": "Ramanujan and full harmonic evaluation norm",
+  "rows": [
+    {
+      "t": 3,
+      "J": 2.0,
+      "cutoff": 1000,
+      "truncated_S_over_NJ": 0.11741119250484196,
+      "spectral_diagonal_over_NJ": 0.11092089455084381,
+      "spectral_cross_over_NJ": 0.00649029795399815,
+      "tail_upper_over_NJ": 6.65844720404307e-214,
+      "full_root_upper_including_tail_over_NJ": 0.11741119250484196,
+      "square_weight_sum_over_J": 0.2612629098116474
+    },
+    {
+      "t": 6,
+      "J": 4.0,
+      "cutoff": 1000,
+      "truncated_S_over_NJ": 0.43283373445363216,
+      "spectral_diagonal_over_NJ": 0.46159444346375084,
+      "spectral_cross_over_NJ": -0.02876070901011868,
+      "tail_upper_over_NJ": 1.0136905271456783e-104,
+      "full_root_upper_including_tail_over_NJ": 0.43283373445363216,
+      "square_weight_sum_over_J": 0.5567685205704911
+    },
+    {
+      "t": 9,
+      "J": 8.0,
+      "cutoff": 1000,
+      "truncated_S_over_NJ": 1.0546864591064904,
+      "spectral_diagonal_over_NJ": 1.0664929657577276,
+      "spectral_cross_over_NJ": -0.01180650665123717,
+      "tail_upper_over_NJ": 4.5908890243851285e-50,
+      "full_root_upper_including_tail_over_NJ": 1.0546864591064904,
+      "square_weight_sum_over_J": 0.9117309850312293
+    },
+    {
+      "t": 12,
+      "J": 16.0,
+      "cutoff": 1000,
+      "truncated_S_over_NJ": 1.753935103692509,
+      "spectral_diagonal_over_NJ": 1.706789168253826,
+      "spectral_cross_over_NJ": 0.04714593543868295,
+      "tail_upper_over_NJ": 1.1603761162060688e-22,
+      "full_root_upper_including_tail_over_NJ": 1.753935103692509,
+      "square_weight_sum_over_J": 1.3397537573574299
+    },
+    {
+      "t": 15,
+      "J": 32.0,
+      "cutoff": 1000,
+      "truncated_S_over_NJ": 2.5724727060488943,
+      "spectral_diagonal_over_NJ": 2.9191733686885843,
+      "spectral_cross_over_NJ": -0.34670066263969,
+      "tail_upper_over_NJ": 6.874005535730688e-09,
+      "full_root_upper_including_tail_over_NJ": 2.5724727129228997,
+      "square_weight_sum_over_J": 1.8472827643950958
+    },
+    {
+      "t": 18,
+      "J": 64.0,
+      "cutoff": 1000,
+      "truncated_S_over_NJ": 3.3105445153043256,
+      "spectral_diagonal_over_NJ": 3.7775580755364713,
+      "spectral_cross_over_NJ": -0.4670135602321457,
+      "tail_upper_over_NJ": 0.062002325173987204,
+      "full_root_upper_including_tail_over_NJ": 3.372546840478313,
+      "square_weight_sum_over_J": 2.4383877123192574
+    },
+    {
+      "t": 21,
+      "J": 128.0,
+      "cutoff": 1000,
+      "truncated_S_over_NJ": 4.920990797292331,
+      "spectral_diagonal_over_NJ": 4.686565349926365,
+      "spectral_cross_over_NJ": 0.2344254473659655,
+      "tail_upper_over_NJ": 219.48741054005345,
+      "full_root_upper_including_tail_over_NJ": 224.40840133734577,
+      "square_weight_sum_over_J": 3.123814678357509
+    },
+    {
+      "t": 24,
+      "J": 256.0,
+      "cutoff": 1000,
+      "truncated_S_over_NJ": 6.949394967655624,
+      "spectral_diagonal_over_NJ": 6.927892806033127,
+      "spectral_cross_over_NJ": 0.02150216162249663,
+      "tail_upper_over_NJ": 15748.096724022167,
+      "full_root_upper_including_tail_over_NJ": 15755.046118989823,
+      "square_weight_sum_over_J": 3.7791338446512586
+    }
+  ]
+}

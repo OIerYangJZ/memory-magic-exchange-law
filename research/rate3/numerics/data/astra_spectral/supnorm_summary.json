@@ -1,0 +1,122 @@
+[
+  {
+    "j": 200,
+    "t": 19,
+    "source": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "grid_points": 911360,
+    "grid_max": 21575.727386126284,
+    "mesh_only_upper_factor": 1.3054655858743227,
+    "maximum_location_polar_azimuth_value": [
+      1.5707963267948966,
+      0.0,
+      -21575.727386126284
+    ],
+    "L2_norm": 5453.506074652653,
+    "sup_over_L2_grid": 3.9563039062903202,
+    "square_root_baseline": 10466.568079750872,
+    "max_over_baseline_grid": 2.061394644522279,
+    "max_over_baseline_mesh_upper": 2.691079767329468,
+    "roundoff_certified": false,
+    "elapsed_seconds": 0.09318963300006544
+  },
+  {
+    "j": 400,
+    "t": 22,
+    "source": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "grid_points": 3643392,
+    "grid_max": 174604.92307508603,
+    "mesh_only_upper_factor": 1.3054655858743227,
+    "maximum_location_polar_azimuth_value": [
+      0.841056300961047,
+      0.46479617872934925,
+      -174604.92307508603
+    ],
+    "L2_norm": 35324.483805208656,
+    "sup_over_L2_grid": 4.942886753502687,
+    "square_root_baseline": 41412.16803993761,
+    "max_over_baseline_grid": 4.2162709980964586,
+    "max_over_baseline_mesh_upper": 5.5041966887349085,
+    "roundoff_certified": false,
+    "elapsed_seconds": 0.6653019210000366
+  },
+  {
+    "j": 800,
+    "t": 24,
+    "source": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "grid_points": 14565376,
+    "grid_max": 3563715.1566266543,
+    "mesh_only_upper_factor": 1.3055295561391103,
+    "maximum_location_polar_azimuth_value": [
+      0.0,
+      0.0,
+      3563715.1566266543
+    ],
+    "L2_norm": 567525.8533572799,
+    "sup_over_L2_grid": 6.279388217373694,
+    "square_root_baseline": 116725.76015071155,
+    "max_over_baseline_grid": 30.530665656195602,
+    "max_over_baseline_mesh_upper": 39.858686382764624,
+    "roundoff_certified": false,
+    "elapsed_seconds": 2.4455917830000544
+  },
+  {
+    "j": 1000,
+    "t": 25,
+    "source": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "grid_points": 36405248,
+    "grid_max": 3297903.8078705533,
+    "mesh_only_upper_factor": 1.2517169431213802,
+    "maximum_location_polar_azimuth_value": [
+      0.0,
+      0.0,
+      3297903.8078705533
+    ],
+    "L2_norm": 189631.27121841008,
+    "sup_over_L2_grid": 17.39113905992938,
+    "square_root_baseline": 184271.2551752466,
+    "max_over_baseline_grid": 17.89700626250233,
+    "max_over_baseline_mesh_upper": 22.401985969923615,
+    "roundoff_certified": false,
+    "elapsed_seconds": 4.684839366000006
+  },
+  {
+    "j": 400,
+    "t": 22,
+    "source": [
+      0.3101122809722477,
+      0.4701702324417949,
+      0.8262991744615373
+    ],
+    "grid_points": 3643392,
+    "grid_max": 126666.07627074666,
+    "mesh_only_upper_factor": 1.3054655858743227,
+    "maximum_location_polar_azimuth_value": [
+      1.1617531888274966,
+      0.44868938045655005,
+      -126666.07627074666
+    ],
+    "L2_norm": 25531.167194478337,
+    "sup_over_L2_grid": 4.961233276406608,
+    "square_root_baseline": 41412.16803993761,
+    "max_over_baseline_grid": 3.058668074286542,
+    "max_over_baseline_mesh_upper": 3.992985909593567,
+    "roundoff_certified": false,
+    "elapsed_seconds": 0.6708975760000158
+  }
+]

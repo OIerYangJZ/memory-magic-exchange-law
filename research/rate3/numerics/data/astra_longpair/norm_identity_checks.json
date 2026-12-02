@@ -1,0 +1,12 @@
+{
+  "arithmetic": "exact symbolic polynomial identities",
+  "fixed_field_polynomial": "a**4 - 4*a**2 + 2",
+  "gate_unit_norm_checks": 3,
+  "quaternion_norm_multiplicativity": true,
+  "axis_lift_norm_and_rotation": true,
+  "two_relative_norm_splitting": true,
+  "does_not_verify": [
+    "bounded algebraic sampling theorem",
+    "the asymptotic uniform pair bound (H)"
+  ]
+}

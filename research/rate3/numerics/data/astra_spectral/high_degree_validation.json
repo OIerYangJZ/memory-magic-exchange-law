@@ -1,0 +1,35 @@
+{
+  "roundoff_certified": false,
+  "records": [
+    {
+      "j": 100,
+      "projector_diagonal_scaled_error": 1.8014202136228905e-12,
+      "Gauss_exact_degree_norm_error": 5.262457136723242e-14,
+      "exact_first_moment_error": 1.2434497875801753e-14
+    },
+    {
+      "j": 400,
+      "projector_diagonal_scaled_error": 2.2777219445276408e-11,
+      "Gauss_exact_degree_norm_error": 1.9867441025667176e-12,
+      "exact_first_moment_error": 2.4424906541753444e-14
+    },
+    {
+      "j": 600,
+      "projector_diagonal_scaled_error": 4.1128927424483104e-11,
+      "Gauss_exact_degree_norm_error": 4.795497332565901e-12,
+      "exact_first_moment_error": 2.3092638912203256e-14
+    },
+    {
+      "j": 800,
+      "projector_diagonal_scaled_error": 7.389251185657936e-11,
+      "Gauss_exact_degree_norm_error": 4.342748383123762e-12,
+      "exact_first_moment_error": 2.220446049250313e-16
+    },
+    {
+      "j": 1000,
+      "projector_diagonal_scaled_error": 9.647142838429247e-11,
+      "Gauss_exact_degree_norm_error": 2.4688029398589606e-11,
+      "exact_first_moment_error": 2.5757174171303632e-14
+    }
+  ]
+}

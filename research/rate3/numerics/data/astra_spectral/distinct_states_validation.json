@@ -1,0 +1,106 @@
+{
+  "exact_integer_deduplication": true,
+  "states_formula": "12*2**t-6",
+  "distinct_state_operator": "6 Q_t(A)",
+  "max_scaled_spectral_error": 2.1255209553416823e-14,
+  "rows": [
+    {
+      "t": 0,
+      "distinct_states": 6,
+      "outer_states": 6,
+      "word_multiplicities": {
+        "4": 6
+      }
+    },
+    {
+      "t": 1,
+      "distinct_states": 18,
+      "outer_states": 12,
+      "word_multiplicities": {
+        "8": 6,
+        "4": 12
+      }
+    },
+    {
+      "t": 2,
+      "distinct_states": 42,
+      "outer_states": 24,
+      "word_multiplicities": {
+        "8": 18,
+        "4": 24
+      }
+    },
+    {
+      "t": 3,
+      "distinct_states": 90,
+      "outer_states": 48,
+      "word_multiplicities": {
+        "8": 42,
+        "4": 48
+      }
+    },
+    {
+      "t": 4,
+      "distinct_states": 186,
+      "outer_states": 96,
+      "word_multiplicities": {
+        "8": 90,
+        "4": 96
+      }
+    },
+    {
+      "t": 5,
+      "distinct_states": 378,
+      "outer_states": 192,
+      "word_multiplicities": {
+        "8": 186,
+        "4": 192
+      }
+    },
+    {
+      "t": 6,
+      "distinct_states": 762,
+      "outer_states": 384,
+      "word_multiplicities": {
+        "8": 378,
+        "4": 384
+      }
+    },
+    {
+      "t": 7,
+      "distinct_states": 1530,
+      "outer_states": 768,
+      "word_multiplicities": {
+        "8": 762,
+        "4": 768
+      }
+    },
+    {
+      "t": 8,
+      "distinct_states": 3066,
+      "outer_states": 1536,
+      "word_multiplicities": {
+        "8": 1530,
+        "4": 1536
+      }
+    },
+    {
+      "t": 9,
+      "distinct_states": 6138,
+      "outer_states": 3072,
+      "word_multiplicities": {
+        "8": 3066,
+        "4": 3072
+      }
+    },
+    {
+      "t": 10,
+      "distinct_states": 12282,
+      "outer_states": 6144,
+      "word_multiplicities": {
+        "8": 6138,
+        "4": 6144
+      }
+    }
+  ]
+}

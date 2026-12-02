@@ -1,0 +1,24 @@
+{
+  "j": 1000,
+  "t": 25,
+  "source": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "grid_points": 36405248,
+  "grid_max": 3297903.8078705533,
+  "mesh_only_upper_factor": 1.2517169431213802,
+  "maximum_location_polar_azimuth_value": [
+    0.0,
+    0.0,
+    3297903.8078705533
+  ],
+  "L2_norm": 189631.27121841008,
+  "sup_over_L2_grid": 17.39113905992938,
+  "square_root_baseline": 184271.2551752466,
+  "max_over_baseline_grid": 17.89700626250233,
+  "max_over_baseline_mesh_upper": 22.401985969923615,
+  "roundoff_certified": false,
+  "elapsed_seconds": 4.684839366000006
+}

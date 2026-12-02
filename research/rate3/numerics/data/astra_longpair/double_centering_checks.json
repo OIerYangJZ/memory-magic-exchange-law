@@ -1,0 +1,72 @@
+{
+  "scope": "Floating-point consistency checks, not interval certificates.",
+  "norm_rows": [
+    {
+      "J": 4,
+      "a": 0.5,
+      "quadrature_nodes": 700,
+      "L2_norm": 0.04797673688242522,
+      "scaled_L2_norm_J_a_to_3_over_2": 0.06784935197753124,
+      "far_mass": 0.015838659230609523,
+      "largest_sampled_marginal": 0.05085397111336451,
+      "scaled_max_marginal_J_a": 0.10170794222672902
+    },
+    {
+      "J": 8,
+      "a": 0.3535533905932738,
+      "quadrature_nodes": 700,
+      "L2_norm": 0.0642396356849285,
+      "scaled_L2_norm_J_a_to_3_over_2": 0.10803775872932198,
+      "far_mass": 0.03349924911033777,
+      "largest_sampled_marginal": 0.0699184388360699,
+      "scaled_max_marginal_J_a": 0.19775920892384755
+    },
+    {
+      "J": 16,
+      "a": 0.25,
+      "quadrature_nodes": 700,
+      "L2_norm": 0.060272491394054356,
+      "scaled_L2_norm_J_a_to_3_over_2": 0.12054498278810871,
+      "far_mass": 0.03866004182265933,
+      "largest_sampled_marginal": 0.06558536510322198,
+      "scaled_max_marginal_J_a": 0.2623414604128879
+    },
+    {
+      "J": 32,
+      "a": 0.1767766952966369,
+      "quadrature_nodes": 700,
+      "L2_norm": 0.05150677053054189,
+      "scaled_L2_norm_J_a_to_3_over_2": 0.1225044359714658,
+      "far_mass": 0.035900589117646174,
+      "largest_sampled_marginal": 0.05402103577443985,
+      "scaled_max_marginal_J_a": 0.30558912578262
+    },
+    {
+      "J": 64,
+      "a": 0.125,
+      "quadrature_nodes": 700,
+      "L2_norm": 0.042701395828039126,
+      "scaled_L2_norm_J_a_to_3_over_2": 0.12077778622454967,
+      "far_mass": 0.03000306316442197,
+      "largest_sampled_marginal": 0.04187583300218961,
+      "scaled_max_marginal_J_a": 0.3350066640175169
+    }
+  ],
+  "largest_relative_change_400_to_700_nodes": 5.304615698590808e-09,
+  "centering_check": {
+    "t": 2,
+    "J": 4,
+    "word_count": 168,
+    "direct_S": 0.08976616919233038,
+    "independent_Legendre_S": 0.08976616919232873,
+    "spectral_relative_or_absolute_error": 1.6514567491299204e-15,
+    "raw_far": 0.7605901214043516,
+    "raw_near": 48.32917604778798,
+    "row_far": 0.10975275995518276,
+    "far_Haar_mass": 0.015838659230609526,
+    "centered_far": 0.00014578433165968185,
+    "centered_near": 0.08962038486066604,
+    "centering_identity_scaled_error": 4.6629367034256575e-15,
+    "quadrature_nodes": 700
+  }
+}

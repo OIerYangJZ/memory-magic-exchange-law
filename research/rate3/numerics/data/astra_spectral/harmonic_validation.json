@@ -1,0 +1,58 @@
+[
+  {
+    "j": 0,
+    "scipy_nonfinite": 0,
+    "max_scaled_difference_on_finite": 5.551115123125783e-17,
+    "elapsed": 0.0005179089998819109,
+    "max_value": 1.0
+  },
+  {
+    "j": 4,
+    "scipy_nonfinite": 0,
+    "max_scaled_difference_on_finite": 1.2001985394514418e-15,
+    "elapsed": 0.00010189299996454793,
+    "max_value": 2.9999999999999996
+  },
+  {
+    "j": 40,
+    "scipy_nonfinite": 0,
+    "max_scaled_difference_on_finite": 4.920378027549398e-14,
+    "elapsed": 0.0006850599997960671,
+    "max_value": 9.000000000000124
+  },
+  {
+    "j": 100,
+    "scipy_nonfinite": 0,
+    "max_scaled_difference_on_finite": 1.0222206025164641e-13,
+    "elapsed": 0.0034969960001944855,
+    "max_value": 14.177446878757456
+  },
+  {
+    "j": 400,
+    "scipy_nonfinite": 0,
+    "max_scaled_difference_on_finite": 5.717663166799333e-13,
+    "elapsed": 0.05289753100009875,
+    "max_value": 28.301943396171573
+  },
+  {
+    "j": 600,
+    "scipy_nonfinite": 0,
+    "max_scaled_difference_on_finite": 5.610967532474013e-13,
+    "elapsed": 0.12287260800007971,
+    "max_value": 34.65544690238265
+  },
+  {
+    "j": 800,
+    "scipy_nonfinite": 20200,
+    "max_scaled_difference_on_finite": 4.451754853622454e-15,
+    "elapsed": 0.2320345709999856,
+    "max_value": 40.012498047661666
+  },
+  {
+    "j": 1000,
+    "scipy_nonfinite": 25250,
+    "max_scaled_difference_on_finite": 5.336657087880165e-15,
+    "elapsed": 0.37829905600005986,
+    "max_value": 44.73253849306972
+  }
+]

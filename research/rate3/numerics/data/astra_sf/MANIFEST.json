@@ -1,0 +1,26 @@
+{
+  "PROOF_STATUS.md": {
+    "bytes": 11748,
+    "sha256": "c7741edd40b57377b5ce937aaec98279b88cc7282061a5ef3906483a99fd936f"
+  },
+  "verification_stdout.txt": {
+    "bytes": 3149,
+    "sha256": "7129e97a04735f06ddee6ffd3c08aef0651f218fe218571a990247559308eb17"
+  },
+  "root_energy.npz": {
+    "bytes": 2410686,
+    "sha256": "8df3b5b60866c9e6b547876153f12c7d6820ec43258793a41900fd6994383ae7"
+  },
+  "identity_validation.json": {
+    "bytes": 3148,
+    "sha256": "75d75ad911c592f53fad1b2bbfe225529e41f681573b59b714a2420efc5272e9"
+  },
+  "root_energy.py": {
+    "bytes": 1072,
+    "sha256": "f5406a3efc215d2e16bd18028b2496fb4ea1a6e42991fe18592afa71f1774312"
+  },
+  "verify_identities.py": {
+    "bytes": 3636,
+    "sha256": "4869f7adb1fb90b4e1817c3fa11f8290f2d9258fe677d6672406e1adbe3dcdc3"
+  }
+}
