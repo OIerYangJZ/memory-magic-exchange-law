@@ -233,6 +233,12 @@ are its faces on each route (A2–A5). Full table, dead targets, numerical block
   - R2 checked S4al: C_t(N^{−2/5}) ≤ N^{31/80}, so the **r = 2 rate is ≥ 81/32** (`astra_r28/R2/`). One overbroad statement
     in algebra.md (A) is false for surfaces inside {x₀ = 0}. Those surfaces have no affine points, and R2 proves the
     restricted version (A2), so the conclusion stands.
+  - Round 29f R9 checked H1 (`astra_r29/R9/`): 121/47 for r = 2 and all rounds, with no fix. Superseded by 106/41, but it
+    is an independent checked route.
+  - Round 29f R11 checked J3 (joint phase frequency, `astra_r29/R11/`): **r = 2 and all rounds ≥ 106/41**. J3 is
+    independent of H1 and I8. One wording fix is needed, in the obstruction part only (state A_j asymptotically).
+  - Round 29f R10 checked I8 (phase frequency, `astra_r29/R10/`): **r = 2 and all rounds ≥ 80/31**. No fix needed, and it
+    does not depend on H1.
   - Round 29c R8 checked G1 (`astra_r29/R8/`): **all rounds ≥ 28/11** given S4al, and 1548/613 from checked inputs. The
     8/3 ceiling of the scalar framework holds. R8 corrected G1's abstract model (|X₁| = 2), and the corrected model
     still reaches 8/3.
