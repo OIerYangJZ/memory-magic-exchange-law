@@ -233,6 +233,15 @@ are its faces on each route (A2–A5). Full table, dead targets, numerical block
   - R2 checked S4al: C_t(N^{−2/5}) ≤ N^{31/80}, so the **r = 2 rate is ≥ 81/32** (`astra_r28/R2/`). One overbroad statement
     in algebra.md (A) is false for surfaces inside {x₀ = 0}. Those surfaces have no affine points, and R2 proves the
     restricted version (A2), so the conclusion stands.
+  - Round 29c R8 checked G1 (`astra_r29/R8/`): **all rounds ≥ 28/11** given S4al, and 1548/613 from checked inputs. The
+    8/3 ceiling of the scalar framework holds. R8 corrected G1's abstract model (|X₁| = 2), and the corrected model
+    still reaches 8/3.
+  - Round 29c R7 checked F3 (long packets η < 28/335, `astra_r29/R7/`): **r = 2 ≥ 171/67** from checked inputs. One wording
+    fix: the Gibbs tail must be truncated at s_* rather than summed over all lengths.
+  - Round 29 R5 checked F1 (`astra_r29/R5/`): coset depth splitting, packets and sections for arbitrary great circles.
+    This gives all rounds ≥ 4551/1808 from checked inputs, and **all rounds ≥ 81/32** given S4al.
+  - Round 29 R6 checked F4 (scale profile, `astra_r29/R6/`): r = 2 ≥ 1548/613 from checked inputs, and **r = 2 ≥ 28/11**
+    given S4al (R2-checked). Each link has been checked by its claimant and one referee.
   - Round 29 (`astra_r29/`, five ultra tracks F1–F5) is running.
 - Consistency: S4b, S4d and S4e prove that coefficient-blind, local-only and old-ingredient methods stop exactly at 7/15
   (random or non-integral models). The S2 tracks all failed, each with a black-box insufficiency model.
